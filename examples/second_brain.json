@@ -1,0 +1,14 @@
+{
+ "title": "Your second brain", "slug": "second-brain",
+ "caption": "You have a second brain, and it is not in your head.", "hashtags": ["#onceyouwonder", "#whatif"],
+ "sources": [{"title": "Johns Hopkins Medicine: The Brain-Gut Connection", "url": "https://www.hopkinsmedicine.org/health/healthy_aging/healthy_body/the-brain-gut-connection"}],
+ "cast": {"A": {"skin": "#e2b48c", "hair": "#2a2019", "cloth": "#c9772e", "style": "long"}, "B": {"skin": "#8d5a3c", "hair": "#17130f", "cloth": "#3f7a66", "style": "short"}},
+ "scenes": [
+  {"lines": ["What if you had a second brain, hidden in your belly?", "You do."], "bg": "city", "title": ["WHAT IF YOU HAD", "A SECOND BRAIN?"], "layout": "hero", "hero": {"emoji": "🧠", "char": "A", "expr": "wow", "say": "WAIT...", "cue": "second"}, "tag": {"text": "You do.", "cue": "do"}},
+  {"lines": ["More than 100 million nerve cells line your gut."], "bg": "body", "title": ["IN YOUR GUT"], "badge": "REAL", "layout": "number", "number": {"value": 100, "suffix": "M+", "label": "nerve cells", "cue": "100", "char": "B", "emoji": "⚡"}},
+  {"lines": ["Its main job is running your digestion.", "But it talks back and forth with your brain."], "bg": "lab", "title": ["BRAIN AND GUT"], "layout": "talk", "talk": {"left": {"emoji": "🧠", "say": "HEY!"}, "right": {"char": "B", "expr": "happy", "say": "HEY YOU!"}}},
+  {"lines": ["And 90% of your serotonin, a chemical linked to mood, is made in your gut."], "bg": "body", "title": ["SEROTONIN"], "badge": "REAL", "layout": "versus", "versus": {"a": {"label": "Made in the gut", "value": 90, "emoji": "🌀", "cue": "90%"}, "b": {"label": "Elsewhere", "value": 10, "emoji": "🧠", "cue": "gut"}, "unit": "%", "char": "A"}},
+  {"lines": ["It cannot think.", "But it may change how you feel."], "bg": "night", "title": ["WHAT IT CAN DO"], "layout": "list", "list": {"items": [{"text": "Can't think", "emoji": "🚫", "cue": "think"}, {"text": "Runs digestion", "emoji": "🍎"}, {"text": "Changes your mood", "emoji": "🎭", "cue": "feel"}], "char": "A"}},
+  {"lines": ["So, which brain is watching this?"], "bg": "space", "title": ["WHICH BRAIN", "IS WATCHING THIS?"], "layout": "talk", "talk": {"left": {"emoji": "🧠", "say": "ME!"}, "right": {"char": "B", "expr": "smirk", "say": "NO, ME!"}}, "emojis": ["✨"]}
+ ]
+}

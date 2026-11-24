@@ -1,19 +1,17 @@
 # onceyouwonder video factory
 
-Makes one finished vertical video (voice, captions, animation, sound) with one command, on a computer or on GitHub's cloud.
+From an idea to a finished vertical video, online, with no computer left on.
 
-    ./make_video.sh episodes/portal 35.2 37
+- `brain/` asks Claude to choose a subject, check it on the web and write the story (`brain.py`, rules in `rules.md`).
+- `engine/` turns a story into a video: voice, captions, animated scenes, sound (`make_video.sh story.json`).
+- `stories/` keeps every story that was made, with its caption, hashtags, sources and cost.
 
-Arguments: the episode folder, the second where the voice must end, the film length in seconds.
-The result is in `episodes/<name>/out/deliver/<name>.mp4`, with a word check in `out/words_check.txt`.
+## Make one video by hand
 
-## Test on GitHub (no posting, no keys)
+Tab **Actions**, workflow **Make a video (brain + factory, no posting)**, button **Run workflow**.
+Leave the subject empty to let the brain choose, or type one. The video, caption and a contact sheet are in the run's **Artifacts**.
 
-Open the repository on github.com, tab **Actions**, choose **Test video (no posting)**, press **Run workflow**.
-After about 15 minutes, open the finished run and download **test-video**.
+## Not here yet
 
-## What is not here yet
-
-- Automatic ideas and scripts (needs a Claude API key).
-- Automatic posting (needs a Metricool key).
-- A daily timer.
+- Automatic posting (Metricool).
+- The daily timer.

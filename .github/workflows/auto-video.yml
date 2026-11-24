@@ -1,0 +1,70 @@
+name: Make a video (brain + factory, no posting)
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: 'Subject (leave empty to let the brain choose)'
+        required: false
+        default: ''
+permissions:
+  contents: write
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install tools
+        run: |
+          sudo apt-get update -y && sudo apt-get install -y ffmpeg libsndfile1 fonts-noto-color-emoji
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Voice models (kept between runs)
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: models-kokoro-v1.0-parakeet-v2
+      - name: Brain writes the story
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TOPIC: ${{ inputs.topic }}
+        run: python3 brain/brain.py work/story.json "$TOPIC"
+      - name: Factory makes the video
+        run: ./make_video.sh work/story.json
+      - name: Quality gate (voice must match the script)
+        run: |
+          python3 - <<'PY'
+          import glob, re, sys
+          t = open(glob.glob('out/*/words_check.txt')[0]).read()
+          m = re.search(r'\): (\d+) matched: (\d+)', t); total, ok = int(m.group(1)), int(m.group(2))
+          print(f'{ok} of {total} words matched')
+          sys.exit(0 if ok / total >= 0.9 else 1)
+          PY
+      - name: Keep the story in the repository
+        run: |
+          python3 - <<'PY'
+          import glob, json, os, shutil
+          d = glob.glob('out/*/')[0]; s = json.load(open(d + 'story.json')); slug = os.path.basename(d.rstrip('/'))
+          os.makedirs('stories/' + slug, exist_ok=True)
+          for f in ('story.json', 'caption.txt', 'sources.txt', 'words_check.txt'): shutil.copy(d + f, 'stories/' + slug + '/' + f)
+          p = 'stories/history.json'; h = json.load(open(p)) if os.path.exists(p) else []
+          h.append({'date': s['made']['date'], 'title': s['title'], 'slug': slug, 'cost_usd': s['made']['estimated_cost_usd']})
+          json.dump(h, open(p, 'w'), indent=1)
+          PY
+          git config user.name "onceyouwonder-factory"
+          git config user.email "factory@users.noreply.github.com"
+          git add stories
+          git commit -m "Story: $(ls out)" || true
+          git push || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: |
+            out/*/*.mp4
+            out/*/caption.txt
+            out/*/sources.txt
+            out/*/contact_sheet.jpg
+            out/*/words_check.txt

@@ -160,8 +160,9 @@ def add(x, t, gl=1.0, gr=1.0):
 def midi(m): return 440 * 2 ** ((m - 69) / 12)
 nk = int(0.3 * SR); kick = fade(sweep(nk, 95, 52, 0.05) * dec(nk, 0.085)) * 0.5
 nh = int(0.05 * SR); hat = fade(band(noise(nh), 7000, 11500) * dec(nh, 0.011)) * 0.05
-t_last = C['follow']; t_wide = C['f1']
-SECT = [(0, 'pulse'), (C['a1'] - 0.1, 'low'), (C['b1'] - 0.1, 'pulse'), (C['c1'] - 0.2, 'low'), (C['d1'] - 0.1, 'pulse'), (C['e1'] - 0.1, 'pulse'), (C['f1'] - 0.1, 'low')]
+t_last = C['follow']; t_wide = C['lastScene']
+SECT = [(max(0.0, C[k] - 0.1), 'pulse' if i % 2 == 0 else 'low') for i, k in enumerate(sorted([k for k in C if k.startswith('sc') and k[2:].isdigit()], key=lambda k: int(k[2:])))]
+SECT[0] = (0, 'pulse')
 def mode(t):
     m = 'low'
     for t0, k in SECT:

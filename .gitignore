@@ -1,6 +1,6 @@
 models/
+work/
+out/
 __pycache__/
 *.pyc
-episodes/*/out/
-episodes/*/audio/
-episodes/*/project/data/timing.js
+run.log
