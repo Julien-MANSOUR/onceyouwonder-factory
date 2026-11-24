@@ -1,0 +1,9 @@
+kokoro-onnx==0.6.1
+sherpa-onnx==2.0.1
+onnxruntime
+numpy
+scipy
+soundfile
+pyloudnorm
+pillow
+playwright
