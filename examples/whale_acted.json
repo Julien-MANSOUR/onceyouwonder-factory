@@ -1,0 +1,238 @@
+{
+ "title": "The Whale With a Sideways Face",
+ "slug": "whale-acted",
+ "caption": "Imagine a face so lopsided that scientists first thought the fossil was damaged. This tiny whale lived off Peru about 6 million years ago, and its nostrils were both on one side. Would you swap faces with it?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#whale",
+  "#fossil",
+  "#prehistoric",
+  "#animals",
+  "#science",
+  "#didyouknow",
+  "#paleontology",
+  "#ocean",
+  "#weirdanimals"
+ ],
+ "sources": [
+  {
+   "title": "This 6-million-year-old whale may have had the most crooked face in mammal history (ScienceDaily)",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261118065528.htm"
+  },
+  {
+   "title": "Prehistoric whale reveals extreme skull asymmetry (Phys.org)",
+   "url": "https://phys.org/news/2026-11-prehistoric-whale-reveals-extreme-skull.html"
+  },
+  {
+   "title": "A fossil pygmy sperm whale discovered in Peru might hold the record for the most uneven face (Earth.com)",
+   "url": "https://www.earth.com/animals/scaphokogia-huachafo-pygmy-sperm-whale-crooked-skull/"
+  },
+  {
+   "title": "Meet huachafo, the ancient whale with a wildly crooked face (Techlicious)",
+   "url": "https://www.techlicious.com/blog/huachafo-ancient-whale-crooked-face/"
+  },
+  {
+   "title": "6-Million-Year-Old Bizarre Whale Swam Ancient Oceans With Nostrils on One Side of Its Face (Discover Magazine)",
+   "url": "https://www.discovermagazine.com/6-million-year-old-bizarre-whale-swam-ancient-oceans-with-nostrils-on-one-side-of-its-face-49977"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#f0c8a0",
+   "hair": "#6b3b1e",
+   "cloth": "#2f6fb0",
+   "style": "hood"
+  },
+  "B": {
+   "skin": "#a8693f",
+   "hair": "#1d1a2b",
+   "cloth": "#d1495b",
+   "style": "long",
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "What if both your nostrils sat on the left side of your face?"
+   ],
+   "bg": "underwater",
+   "title": [
+    "NOSE ON THE LEFT?"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "emojis": [],
+   "act": {
+    "char": "A",
+    "do": "swim",
+    "thing": "🐋",
+    "thingDo": "swim",
+    "cue": "nostrils",
+    "then": "scared",
+    "expr": "wow",
+    "say": "Wait, what?"
+   }
+  },
+  {
+   "lines": [
+    "A whale like that lived off Peru 6 million years ago."
+   ],
+   "bg": "map",
+   "title": [
+    "A REAL WHALE",
+    "FROM PERU"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 6,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "M YEARS",
+    "label": "years ago",
+    "cue": "6",
+    "char": "B",
+    "emoji": "🦴"
+   },
+   "emojis": [
+    "🇵🇪"
+   ]
+  },
+  {
+   "lines": [
+    "Its skull looked so crooked, scientists thought rock crushed it.",
+    "They checked. It was real."
+   ],
+   "bg": "desert",
+   "title": [
+    "CRUSHED SKULL?",
+    "NOPE!"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "tag": {
+    "text": "THE FACE WAS REALLY TWISTED",
+    "cue": "real"
+   },
+   "act": {
+    "char": "B",
+    "do": "dig",
+    "cue": "crooked",
+    "reveal": "💀",
+    "then": "think",
+    "expr": "worried"
+   }
+  },
+  {
+   "lines": [
+    "Both nostrils sat on the left.",
+    "The snout pointed down at 31 degrees."
+   ],
+   "bg": "rays",
+   "title": [
+    "A FACE LIKE NO",
+    "OTHER WHALE"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "Nostrils all left",
+      "emoji": "👃",
+      "cue": "nostrils"
+     },
+     {
+      "text": "Snout points down",
+      "emoji": "⬇️",
+      "cue": "31"
+     }
+    ],
+    "char": "B"
+   },
+   "tag": {
+    "text": "31 DEGREES DOWN",
+    "cue": "31"
+   }
+  },
+  {
+   "lines": [
+    "About 9 feet long, like 1 and a half tall adults."
+   ],
+   "bg": "room",
+   "title": [
+    "ONLY 9 FEET LONG"
+   ],
+   "badge": "REAL",
+   "layout": "versus",
+   "versus": {
+    "a": {
+     "label": "TALL ADULT",
+     "value": 6,
+     "emoji": "🧍",
+     "cue": "adults"
+    },
+    "b": {
+     "label": "THIS WHALE",
+     "value": 9,
+     "emoji": "🐋",
+     "cue": "9"
+    },
+    "unit": "FEET",
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "Scientists think it fed near the seafloor.",
+    "Its snout pointed down to find food."
+   ],
+   "bg": "underwater",
+   "title": [
+    "WHY SO ODD?",
+    "A SEAFLOOR HUNTER"
+   ],
+   "badge": "THEORY",
+   "layout": "act",
+   "emojis": [],
+   "act": {
+    "char": "B",
+    "do": "swim",
+    "thing": "🐋",
+    "thingDo": "sink",
+    "cue": "seafloor",
+    "thingThen": "walk",
+    "then": "swim",
+    "expr": "smirk",
+    "say": "Mud hunter"
+   }
+  },
+  {
+   "lines": [
+    "Its name, huachafo, means odd in Peru.",
+    "Would you swap faces with it?"
+   ],
+   "bg": "night",
+   "title": [
+    "SWAP FACES?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "happy",
+     "say": "Swap faces?"
+    },
+    "right": {
+     "emoji": "🐋",
+     "say": "Deal?"
+    }
+   },
+   "emojis": [
+    "🤔"
+   ]
+  }
+ ]
+}

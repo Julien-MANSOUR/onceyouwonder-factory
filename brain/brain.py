@@ -47,6 +47,10 @@ Subjects already used (do not repeat them): {json.dumps([h['title'] for h in his
 Write one story as JSON, exactly in the format of the rules, between <story> and </story>."""
 
 
+ACTS = ['stand', 'walk', 'run', 'swim', 'dig', 'lift', 'type', 'point', 'look', 'jump', 'cheer', 'fall', 'sleep', 'think', 'float', 'climb', 'eat', 'push', 'dance', 'wave', 'hide', 'scared']
+THINGS = ['float', 'swim', 'fly', 'fall', 'rise', 'bounce', 'spin', 'grow', 'shrink', 'shake', 'drive', 'chase', 'orbit', 'sink', 'zoom', 'walk']
+
+
 def check(s):
     errs = []
     sc = s.get('scenes') or []
@@ -55,7 +59,7 @@ def check(s):
     if not 55 <= words <= 95: errs.append(f'spoken words must be 55 to 95, got {words}')
     for i, x in enumerate(sc):
         L = x.get('layout')
-        if L not in ('hero', 'number', 'list', 'versus', 'talk'): errs.append(f'scene {i}: unknown layout {L}'); continue
+        if L not in ('hero', 'number', 'list', 'versus', 'talk', 'act'): errs.append(f'scene {i}: unknown layout {L}'); continue
         if not isinstance(x.get(L), dict): errs.append(f'scene {i}: missing "{L}" object')
         if not x.get('lines'): errs.append(f'scene {i}: no lines')
         for l in x.get('lines', []):
@@ -67,8 +71,16 @@ def check(s):
         if L == 'versus':
             for k in 'ab':
                 if not isinstance(((x.get('versus') or {}).get(k) or {}).get('value'), (int, float)): errs.append(f'scene {i}: versus.{k}.value must be a number')
+        if L == 'act':
+            c = x.get('act') or {}
+            if not (c.get('char') or c.get('thing')): errs.append(f'scene {i}: act needs a "char" or a "thing"')
+            for k in ('do', 'then'):
+                if c.get(k) and c[k] not in ACTS: errs.append(f'scene {i}: act.{k} "{c[k]}" is not in the list of actions')
+            for k in ('thingDo', 'thingThen'):
+                if c.get(k) and c[k] not in THINGS: errs.append(f'scene {i}: act.{k} "{c[k]}" is not in the list of thing moves')
         if L == 'list' and not 2 <= len((x.get('list') or {}).get('items') or []) <= 4: errs.append(f'scene {i}: list needs 2 to 4 items')
-    if sc and not (sc[0].get('title') and sc[0]['layout'] == 'hero'): errs.append('scene 0 must be a hero scene with a title: it is the hook')
+    if sc and not (sc[0].get('title') and sc[0].get('layout') in ('hero', 'act')): errs.append('scene 0 must be a hero or act scene with a title: it is the hook')
+    if sum(1 for x in sc if x.get('layout') == 'act') < 3: errs.append('need at least 3 "act" scenes: people and things must move and do something')
     if not s.get('caption') or len(s['caption']) > 400: errs.append('caption missing or over 400 characters')
     if not 5 <= len(s.get('hashtags') or []) <= 12: errs.append('need 5 to 12 hashtags')
     if not s.get('sources'): errs.append('no sources')
