@@ -1,0 +1,30 @@
+name: Make the voice (ElevenLabs)
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Script file, for example voice/jan_koum.txt"
+        required: true
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Speak the script
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+          SCRIPT: ${{ inputs.script }}
+        run: python3 engine/eleven_voice.py "$SCRIPT"
+      - name: Save the mp3 in the repository
+        env:
+          SCRIPT: ${{ inputs.script }}
+        run: |
+          git config user.name "onceyouwonder-factory"
+          git config user.email "factory@users.noreply.github.com"
+          git add "${SCRIPT%.*}.mp3"
+          git commit -m "Voice: ${SCRIPT}"
+          git push
