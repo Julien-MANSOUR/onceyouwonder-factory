@@ -19,7 +19,7 @@ if mode == 'check':
         print(' - brand:', b.get('label') or b.get('title') or '?', '| blogId matches secret:', str(b.get('id')) == str(BLOG), '| networks seen:', ', '.join(nets) or 'none found in the answer')
 elif mode == 'post':
     if not BLOG: sys.exit('Missing secret: METRICOOL_BLOG_ID')
-    url, capfile, title, when = sys.argv[2:6]; nets = (sys.argv[6] if len(sys.argv) > 6 else 'instagram,tiktok,youtube,facebook').split(',')
+    url, capfile, title, when = sys.argv[2:6]; nets = (sys.argv[6] if len(sys.argv) > 6 else 'instagram,tiktok,youtube').split(',')
     body = {'publicationDate': {'dateTime': when + ':00', 'timezone': os.environ.get('POST_TIMEZONE', 'Europe/Paris')}, 'text': open(capfile, encoding='utf-8').read().strip(), 'providers': [{'network': n} for n in nets],
             'media': [url], 'saveExternalMediaFiles': True, 'autoPublish': True}
     if 'instagram' in nets: body['instagramData'] = {'type': 'REEL'}

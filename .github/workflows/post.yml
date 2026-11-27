@@ -23,7 +23,7 @@ on:
       networks:
         description: "Where to post"
         required: false
-        default: "instagram,tiktok,youtube,facebook"
+        default: "instagram,tiktok,youtube"
 permissions:
   contents: read
 jobs:
