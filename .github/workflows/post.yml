@@ -1,0 +1,65 @@
+name: Post a video (Metricool)
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check = only test the connection, post = really schedule the video"
+        required: true
+        default: check
+        type: choice
+        options: [check, post]
+      video:
+        description: "Video file in this repository, for example out/final/my_video.mp4"
+        required: false
+      caption:
+        description: "Caption file, for example out/final/my_video.txt"
+        required: false
+      title:
+        description: "Title for YouTube"
+        required: false
+      when:
+        description: "Date and time, Paris time, for example 2026-11-28T18:30"
+        required: false
+      networks:
+        description: "Where to post"
+        required: false
+        default: "instagram,tiktok,youtube,facebook"
+permissions:
+  contents: read
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      METRICOOL_TOKEN: ${{ secrets.METRICOOL_TOKEN }}
+      METRICOOL_USER_ID: ${{ secrets.METRICOOL_USER_ID }}
+      METRICOOL_BLOG_ID: ${{ secrets.METRICOOL_BLOG_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test the connection (posts nothing)
+        if: inputs.mode == 'check'
+        run: python3 engine/metricool.py check
+      - name: Put the video at a public address
+        if: inputs.mode == 'post'
+        env:
+          VIDEOS_TOKEN: ${{ secrets.VIDEOS_TOKEN }}
+          VIDEOS_REPO: ${{ vars.VIDEOS_REPO }}
+          VIDEO: ${{ inputs.video }}
+        run: |
+          test -n "$VIDEOS_TOKEN" && test -n "$VIDEOS_REPO" || { echo "Missing VIDEOS_TOKEN secret or VIDEOS_REPO variable"; exit 1; }
+          git clone -q "https://x-access-token:${VIDEOS_TOKEN}@github.com/${VIDEOS_REPO}.git" pub
+          NAME="$(date +%Y%m%d-%H%M%S)-$(basename "$VIDEO")"
+          cp "$VIDEO" "pub/$NAME"
+          cd pub && git config user.name "onceyouwonder-factory" && git config user.email "factory@users.noreply.github.com"
+          git add "$NAME" && git commit -q -m "Video: $NAME" && git push -q
+          echo "VIDEO_URL=https://raw.githubusercontent.com/${VIDEOS_REPO}/main/${NAME}" >> "$GITHUB_ENV"
+      - name: Schedule the post
+        if: inputs.mode == 'post'
+        env:
+          CAPTION: ${{ inputs.caption }}
+          TITLE: ${{ inputs.title }}
+          WHEN: ${{ inputs.when }}
+          NETWORKS: ${{ inputs.networks }}
+        run: |
+          sleep 20
+          python3 engine/metricool.py post "$VIDEO_URL" "$CAPTION" "$TITLE" "$WHEN" "$NETWORKS"
