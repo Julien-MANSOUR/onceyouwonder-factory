@@ -1,4 +1,4 @@
-name: Make a video (brain + factory, no posting)
+name: Make a video (brain + factory, optional posting)
 on:
   workflow_dispatch:
     inputs:
@@ -6,6 +6,15 @@ on:
         description: 'Subject (leave empty to let the brain choose)'
         required: false
         default: ''
+      post:
+        description: 'Post it on Instagram, TikTok and YouTube when it is ready'
+        type: boolean
+        default: false
+  schedule:
+    # three videos a day, at 14:17, 19:17 and 00:47 Paris winter time (US morning, midday and evening)
+    - cron: '17 13 * * *'
+    - cron: '17 18 * * *'
+    - cron: '47 23 * * *'
 permissions:
   contents: write
 jobs:
@@ -13,28 +22,43 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
+      - name: Timer safety (the timer only runs when the repository is public, because posting needs a public video address)
+        id: gate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          PRIVATE=$(gh api repos/${{ github.repository }} --jq .private)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$PRIVATE" = "true" ]; then echo "go=no" >> "$GITHUB_OUTPUT"; echo "Repository is private: the timer does nothing."; else echo "go=yes" >> "$GITHUB_OUTPUT"; fi
+          echo "private=$PRIVATE" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
+        if: steps.gate.outputs.go == 'yes'
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.go == 'yes'
         with:
           python-version: '3.12'
       - name: Install tools
+        if: steps.gate.outputs.go == 'yes'
         run: |
           sudo apt-get update -y && sudo apt-get install -y ffmpeg libsndfile1 fonts-noto-color-emoji
           pip install -r requirements.txt
           python -m playwright install --with-deps chromium
       - name: Voice models (kept between runs)
+        if: steps.gate.outputs.go == 'yes'
         uses: actions/cache@v4
         with:
           path: models
           key: models-kokoro-v1.0-parakeet-v2
       - name: Brain writes the story
+        if: steps.gate.outputs.go == 'yes'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           TOPIC: ${{ inputs.topic }}
         run: python3 brain/brain.py work/story.json "$TOPIC"
       - name: Factory makes the video
+        if: steps.gate.outputs.go == 'yes'
         run: ./make_video.sh work/story.json
       - name: Quality gate (voice must match the script)
+        if: steps.gate.outputs.go == 'yes'
         run: |
           python3 - <<'PY'
           import glob, re, sys
@@ -44,6 +68,7 @@ jobs:
           sys.exit(0 if ok / total >= 0.9 else 1)
           PY
       - name: Keep the story in the repository
+        if: steps.gate.outputs.go == 'yes'
         run: |
           python3 - <<'PY'
           import glob, json, os, shutil
@@ -59,7 +84,23 @@ jobs:
           git add stories
           git commit -m "Story: $(ls out)" || true
           git push || true
+      - name: Post it (Instagram, TikTok, YouTube)
+        if: steps.gate.outputs.go == 'yes' && (github.event_name == 'schedule' || inputs.post)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          METRICOOL_TOKEN: ${{ secrets.METRICOOL_TOKEN }}
+          METRICOOL_USER_ID: ${{ secrets.METRICOOL_USER_ID }}
+          METRICOOL_BLOG_ID: ${{ secrets.METRICOOL_BLOG_ID }}
+        run: |
+          if [ "${{ steps.gate.outputs.private }}" = "true" ]; then echo "Repository is private: there is no public address for the video, so nothing is posted."; exit 1; fi
+          SLUG=$(ls out); TITLE=$(python3 -c "import json,glob;print(json.load(open(glob.glob('out/*/story.json')[0]))['title'])")
+          gh release create "v-$SLUG" "out/$SLUG/$SLUG.mp4" --title "$TITLE" --notes-file "out/$SLUG/caption.txt"
+          URL="https://github.com/${{ github.repository }}/releases/download/v-$SLUG/$SLUG.mp4"
+          curl -sIL -o /dev/null -w "video address answers: %{http_code}\n" "$URL"
+          WHEN=$(TZ=Europe/Paris date -d '+4 minutes' +%Y-%m-%dT%H:%M)
+          python3 engine/metricool.py post "$URL" "out/$SLUG/caption.txt" "$TITLE" "$WHEN" "instagram,tiktok,youtube"
       - uses: actions/upload-artifact@v4
+        if: steps.gate.outputs.go == 'yes'
         with:
           name: video
           path: |

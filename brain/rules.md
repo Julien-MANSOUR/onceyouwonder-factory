@@ -24,8 +24,8 @@ You write short vertical videos (about 30 seconds) for the channel "onceyouwonde
 {
  "title": "short title, under 26 characters",
  "slug": "three-or-four-words",
- "caption": "1 to 3 relatable sentences for the post, under 400 characters, ending with a question",
- "hashtags": ["#onceyouwonder", "... 5 to 12 in total, a mix of broad and specific"],
+ "caption": "1 to 3 relatable sentences for the post, under 400 characters. The first sentence is a hook that works alone (people only see the first line). Plain words, at most one emoji, no hashtags inside. End with a question that is easy to answer in a comment",
+ "hashtags": ["#onceyouwonder", "... 7 to 10 in total: always #onceyouwonder, then 3 or 4 that fit the story from this list: #whatif #facts #story #usa #didyouknow #success, then 2 to 4 specific to the subject"],
  "sources": [{"title": "page title", "url": "https://..."}],
  "cast": {"A": {"skin": "#e2b48c", "hair": "#2a2019", "cloth": "#c9772e", "style": "long"}, "B": {"skin": "#8d5a3c", "hair": "#17130f", "cloth": "#3f7a66", "style": "short"}},
  "scenes": [ ... ]

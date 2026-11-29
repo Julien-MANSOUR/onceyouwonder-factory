@@ -30,6 +30,7 @@ function inView(cam, b, m = 90) { const hw = (540 + m) / cam.z, up = (745 + m) /
 
 /* ---------- desk prop: a wooden ruler under each row, it slides past when the camera moves ---------- */
 function drawProps(g, cam) {
+  return;   /* the ruler is switched off: it sat in the area the apps cover and added nothing */
   const half = 720 / cam.z, xa = Math.floor((cam.x - half) / 100) * 100, xb = cam.x + half, h = 96, far = cam.z < 0.6;
   for (const ry of ROW) {
     const y0 = ry + 806; if (!inView(cam, [xa, y0, xb, y0 + h], 40)) continue;

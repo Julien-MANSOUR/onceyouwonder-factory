@@ -9,7 +9,7 @@ function glowC(g, s, y, size, col, a, maxW) { let z = size; if (maxW) z = size *
 drawCaptions = function (g, t) {
   const c = TM.captions.find(c => t >= c.start && t < c.end); if (!c) return;
   const size = 60, lh = 78, font = `800 ${size}px ${F_UI}`; g.save(); g.font = font; g.textBaseline = 'alphabetic'; g.lineJoin = 'round';
-  const sp = g.measureText(' ').width, n = c.lines.length, top = 1490 - n * lh / 2, a = ramp(t, c.start, c.start + 0.06); g.globalAlpha = a;
+  const sp = g.measureText(' ').width, n = c.lines.length, top = 1330 - n * lh / 2, a = ramp(t, c.start, c.start + 0.06); g.globalAlpha = a;
   c.lines.forEach((_, li) => {
     const ws = c.words.filter(w => w.line === li), widths = ws.map(w => g.measureText(w.w).width), tot = widths.reduce((p, q) => p + q, 0) + sp * (ws.length - 1); let x = 540 - tot / 2; const y = top + li * lh + lh * 0.74;
     ws.forEach((w, i) => {
@@ -336,12 +336,12 @@ function person(g, s, o) {
   function stFollow(g, t) {
     showCard(g, K.follow, t, () => {
       const press = ramp(t, T.fClick, T.fClick + 0.07) - ramp(t, T.fClick + 0.09, T.fClick + 0.22), k = 1 - 0.1 * press, on = t >= T.fClick + 0.1;
-      g.save(); g.translate(110, -95); const ru = ramp(t, T.fClick, T.fClick + 0.5); if (ru > 0 && ru < 1) { g.strokeStyle = `rgba(255,198,77,${1 - ru})`; g.lineWidth = 10; rr(g, -260 - ru * 50, -90 - ru * 50, 520 + ru * 100, 180 + ru * 100, 50); g.stroke(); }
+      g.save(); g.translate(70, -215); const ru = ramp(t, T.fClick, T.fClick + 0.5); if (ru > 0 && ru < 1) { g.strokeStyle = `rgba(255,198,77,${1 - ru})`; g.lineWidth = 10; rr(g, -260 - ru * 50, -90 - ru * 50, 520 + ru * 100, 180 + ru * 100, 50); g.stroke(); }
       g.scale(k, k); g.save(); g.shadowColor = GOLD; g.shadowBlur = 30 + 20 * Math.sin(t * 6); g.fillStyle = on ? GREEN : GOLD; rr(g, -260, -90, 520, 180, 40); g.fill(); g.restore(); g.strokeStyle = P.ink; g.lineWidth = 6; rr(g, -260, -90, 520, 180, 40); g.stroke(); const s = on ? 'FOLLOWING' : 'FOLLOW', z = Math.min(130, 130 * (on ? 380 : 440) / wAt(s, 130)); txt(g, s, on ? -24 : 0, capH(z) / 2, { ...HEAD, size: z, color: P.ink, align: 'center' });
       if (on) { g.strokeStyle = P.ink; g.lineWidth = 12; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath(); g.moveTo(186, 0); g.lineTo(204, 22); g.lineTo(238, -26); g.stroke(); } g.restore();
-      const b = t < T.fClick ? Math.abs(Math.sin(t * 7)) * 34 : 0; g.save(); g.translate(-185 - b, -95); g.fillStyle = P.red; g.strokeStyle = '#ffffff'; g.lineWidth = 7; g.lineJoin = 'round'; g.beginPath(); g.moveTo(0, 0); g.lineTo(-90, -74); g.lineTo(-90, -30); g.lineTo(-240, -30); g.lineTo(-240, 30); g.lineTo(-90, 30); g.lineTo(-90, 74); g.closePath(); g.fill(); g.stroke(); g.restore();
-      mono(g, 'INSTAGRAM  ·  YOUTUBE  ·  FACEBOOK', 0, 58, 30, { color: PALE, alpha: 0.98, align: 'center', track: 3 });
-      const kk = 1 + 0.06 * Math.sin((t - T.fClick) * 5) * ramp(t, T.fClick + 0.3, T.fClick + 0.5); g.save(); g.translate(0, 158); g.scale(kk, kk); glowC(g, '@onceyouwonder', 0, 124, GOLD, 1, 840); g.restore();
+      const b = t < T.fClick ? Math.abs(Math.sin(t * 7)) * 34 : 0; g.save(); g.translate(-225 - b, -215); g.fillStyle = P.red; g.strokeStyle = '#ffffff'; g.lineWidth = 7; g.lineJoin = 'round'; g.beginPath(); g.moveTo(0, 0); g.lineTo(-90, -74); g.lineTo(-90, -30); g.lineTo(-240, -30); g.lineTo(-240, 30); g.lineTo(-90, 30); g.lineTo(-90, 74); g.closePath(); g.fill(); g.stroke(); g.restore();
+      mono(g, 'INSTAGRAM  ·  YOUTUBE  ·  FACEBOOK', 0, -62, 30, { color: PALE, alpha: 0.98, align: 'center', track: 3 });
+      const kk = 1 + 0.06 * Math.sin((t - T.fClick) * 5) * ramp(t, T.fClick + 0.3, T.fClick + 0.5); g.save(); g.translate(0, 38); g.scale(kk, kk); glowC(g, '@onceyouwonder', 0, 124, GOLD, 1, 780); g.restore();
     });
   }
   for (let i = 0; i < NS; i++) station({ id: 'S' + i, from: i ? t0s[i] - 0.5 : 0, box: [XS(i) - 640, R - 760, XS(i) + 640, R + 800], draw: (g, t) => { showCard(g, K.sc[i], t, () => scene(g, () => drawScene(g, t, i))); if (i === NS - 1) stFollow(g, t); } });
