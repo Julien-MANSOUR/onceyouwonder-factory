@@ -1,0 +1,253 @@
+{
+ "title": "Text Voyager 1",
+ "slug": "2026-11-29-text-voyager-one",
+ "series": "WHAT IF?",
+ "caption": "What if you sent a text to Voyager 1 right now? It would take a full day just to arrive. 🛰️ NASA's probe just passed one light-day from Earth. What would you text it?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#whatif",
+  "#facts",
+  "#didyouknow",
+  "#space",
+  "#voyager1",
+  "#nasa",
+  "#astronomy"
+ ],
+ "sources": [
+  {
+   "title": "Voyager One Light-Day Downloads - NASA Science",
+   "url": "https://science.nasa.gov/resource/voyager-one-light-day-downloads/"
+  },
+  {
+   "title": "Voyager 1 reaches 1 light-day from Earth! - EarthSky",
+   "url": "https://earthsky.org/space/voyager-1-1-light-day-from-earth-november-17-18-2026/"
+  },
+  {
+   "title": "1 light-day from Earth! NASA's Voyager 1 probe hits huge milestone - Space.com",
+   "url": "https://www.space.com/space-exploration/voyager/1-light-day-from-earth-nasas-voyager-1-probe-hits-huge-milestone-in-interstellar-space"
+  },
+  {
+   "title": "NASA's Voyager 1 is about to reach a historic one-light-day milestone - ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261103003152.htm"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#c68642",
+   "hair": "#1d1a2b",
+   "cloth": "#5b6fd6",
+   "style": "hood"
+  },
+  "B": {
+   "skin": "#f1c9a5",
+   "hair": "#6b3a1e",
+   "cloth": "#d4513d",
+   "style": "cap",
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "What if you sent a text to Voyager 1 right now?",
+    "Bad news. It would not arrive today."
+   ],
+   "bg": "night",
+   "title": [
+    "TEXT VOYAGER 1",
+    "RIGHT NOW?"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "type",
+    "thing": "📱",
+    "thingDo": "fly",
+    "cue": "text",
+    "then": "jump",
+    "thingThen": "zoom",
+    "reveal": "🛰️",
+    "expr": "wow",
+    "say": "Hello?"
+   },
+   "emojis": [
+    "💬",
+    "🛰️"
+   ]
+  },
+  {
+   "lines": [
+    "It is 16 billion miles from Earth.",
+    "No other human-made object has ever gone this far."
+   ],
+   "bg": "space",
+   "title": [
+    "FARTHEST EVER"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 16,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "B MILES",
+    "label": "farthest human-made object",
+    "cue": "16",
+    "char": "B",
+    "emoji": "🛰️"
+   },
+   "tag": {
+    "text": "FIRST OF ITS KIND",
+    "cue": "object"
+   }
+  },
+  {
+   "lines": [
+    "Radio waves travel at the speed of light.",
+    "Even so, your message needs 24 hours."
+   ],
+   "bg": "rays",
+   "title": [
+    "SPEED OF LIGHT",
+    "STILL TOO SLOW"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "float",
+    "thing": "💬",
+    "thingDo": "fly",
+    "cue": "24",
+    "then": "look",
+    "thingThen": "zoom",
+    "reveal": "⏰",
+    "expr": "worried",
+    "say": "Whole day?"
+   },
+   "tag": {
+    "text": "1 LIGHT-DAY",
+    "cue": "24"
+   }
+  },
+  {
+   "lines": [
+    "Then the reply takes another day.",
+    "A quick hi means 48 hours."
+   ],
+   "bg": "lab",
+   "title": [
+    "ONE REPLY",
+    "TWO DAYS"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 48,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "HRS",
+    "label": "for one quick hi and back",
+    "cue": "48",
+    "char": "B",
+    "emoji": "⏳"
+   }
+  },
+  {
+   "lines": [
+    "It left Earth in 1977.",
+    "Nearly 50 years later, it still talks to us."
+   ],
+   "bg": "map",
+   "title": [
+    "STILL ALIVE",
+    "AFTER 50 YEARS"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "Launched 1977",
+      "emoji": "🚀",
+      "cue": "1977"
+     },
+     {
+      "text": "Nearly 50 years old",
+      "emoji": "🎂",
+      "cue": "50"
+     },
+     {
+      "text": "Still talking",
+      "emoji": "📡",
+      "cue": "talks"
+     }
+    ],
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "Voyager 2 will not get this far until 2035."
+   ],
+   "bg": "space",
+   "title": [
+    "ITS TWIN IS",
+    "STILL BEHIND"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "look",
+    "thing": "🛰️",
+    "thingDo": "float",
+    "cue": "2035",
+    "then": "wave",
+    "thingThen": "zoom",
+    "reveal": "⏳",
+    "expr": "calm",
+    "say": "Be patient"
+   },
+   "tag": {
+    "text": "NOT UNTIL 2035",
+    "cue": "2035"
+   }
+  },
+  {
+   "lines": [
+    "So what would you text Voyager 1?"
+   ],
+   "bg": "night",
+   "title": [
+    "WHAT WOULD",
+    "YOU SAY?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "happy",
+     "say": "Hi, Voyager!"
+    },
+    "right": {
+     "emoji": "🛰️",
+     "say": "Hi in 2 days"
+    }
+   },
+   "emojis": [
+    "✨"
+   ]
+  }
+ ],
+ "made": {
+  "date": "2026-11-29",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 63635,
+  "output_tokens": 7816,
+  "searches": 3,
+  "estimated_cost_usd": 0.235
+ }
+}
