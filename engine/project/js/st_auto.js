@@ -9,7 +9,7 @@ function glowC(g, s, y, size, col, a, maxW) { let z = size; if (maxW) z = size *
 drawCaptions = function (g, t) {
   const c = TM.captions.find(c => t >= c.start && t < c.end); if (!c) return;
   const size = 60, lh = 78, font = `800 ${size}px ${F_UI}`; g.save(); g.font = font; g.textBaseline = 'alphabetic'; g.lineJoin = 'round';
-  const sp = g.measureText(' ').width, n = c.lines.length, top = 1330 - n * lh / 2, a = ramp(t, c.start, c.start + 0.06); g.globalAlpha = a;
+  const sp = g.measureText(' ').width, n = c.lines.length, top = 1295 - n * lh / 2, a = ramp(t, c.start, c.start + 0.06); g.globalAlpha = a;
   c.lines.forEach((_, li) => {
     const ws = c.words.filter(w => w.line === li), widths = ws.map(w => g.measureText(w.w).width), tot = widths.reduce((p, q) => p + q, 0) + sp * (ws.length - 1); let x = 540 - tot / 2; const y = top + li * lh + lh * 0.74;
     ws.forEach((w, i) => {
