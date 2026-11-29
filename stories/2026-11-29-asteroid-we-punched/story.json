@@ -1,0 +1,231 @@
+{
+ "title": "The Asteroid We Punched",
+ "slug": "2026-11-29-asteroid-we-punched",
+ "caption": "What if you smashed a spacecraft into an asteroid and then went back to look? 🚀 NASA did it in 2022, and new photos this week show a stadium-size crater and hundreds of flying boulders. Would you trust this plan to save Earth?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#whatif",
+  "#facts",
+  "#didyouknow",
+  "#story",
+  "#asteroid",
+  "#nasa",
+  "#space",
+  "#hera"
+ ],
+ "sources": [
+  {
+   "title": "New images reveal stadium-size crater left by humanity's first planetary defense test (CNN)",
+   "url": "https://www.cnn.com/2026/11/25/science/hera-mission-dimorphos-asteroid-arrival-images"
+  },
+  {
+   "title": "NASA's DART mission left a stadium-size crater on asteroid Dimorphos (Live Science)",
+   "url": "https://www.livescience.com/space/asteroids/nasa-flattened-half-of-asteroid-dimorphos-and-left-a-big-surprise-in-space-long-awaited-images-reveal-space-photo-of-the-week"
+  },
+  {
+   "title": "Hera reveals stadium-sized asteroid crater from spacecraft impact (YubaNet, ESA statement)",
+   "url": "https://yubanet.com/scitech/hera-reveals-stadium-sized-asteroid-crater-from-spacecraft-impact/"
+  },
+  {
+   "title": "Hera's first close-up images of Didymos and Dimorphos (The Planetary Society)",
+   "url": "https://www.planetary.org/articles/heras-first-close-up-images-of-didymos-and-dimorphos"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#c68642",
+   "hair": "#1c1c24",
+   "cloth": "#5b6fd6",
+   "style": "hood"
+  },
+  "B": {
+   "skin": "#f1c9a5",
+   "hair": "#8a4b2a",
+   "cloth": "#d9534f",
+   "style": "short",
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "What if you smashed a spacecraft into an asteroid?",
+    "NASA really did, in 2022."
+   ],
+   "bg": "space",
+   "title": [
+    "WHAT IF YOU SMASHED",
+    "INTO AN ASTEROID?"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "point",
+    "thing": "🚀",
+    "thingDo": "zoom",
+    "cue": "smashed",
+    "then": "jump",
+    "thingThen": "shake",
+    "reveal": "☄️",
+    "expr": "wow",
+    "say": "Boom!"
+   },
+   "emojis": [
+    "☄️",
+    "💥"
+   ]
+  },
+  {
+   "lines": [
+    "It hit at 14,000 miles per hour."
+   ],
+   "bg": "rays",
+   "title": [
+    "FASTER THAN ANY",
+    "BULLET TRAIN"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 14,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "K MPH",
+    "label": "speed of the crash",
+    "cue": "14,000",
+    "char": "B",
+    "emoji": "🚀"
+   }
+  },
+  {
+   "lines": [
+    "This week, Europe's Hera probe showed us the result."
+   ],
+   "bg": "night",
+   "title": [
+    "HERA GOES BACK",
+    "TO LOOK"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "look",
+    "thing": "🛰️",
+    "thingDo": "orbit",
+    "cue": "Hera",
+    "then": "wave",
+    "thingThen": "orbit",
+    "reveal": "📸",
+    "expr": "happy",
+    "say": "Photos!"
+   },
+   "emojis": [
+    "🛰️"
+   ]
+  },
+  {
+   "lines": [
+    "A crater as big as a stadium.",
+    "One whole side is flat now.",
+    "And the rock is tumbling."
+   ],
+   "bg": "lab",
+   "title": [
+    "WHAT HERA FOUND"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "Stadium-size crater",
+      "emoji": "🏟️",
+      "cue": "stadium"
+     },
+     {
+      "text": "One side flattened",
+      "emoji": "🪨",
+      "cue": "side"
+     },
+     {
+      "text": "Wild tumbling",
+      "emoji": "🌀",
+      "cue": "tumbling"
+     }
+    ],
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "Then came a big surprise.",
+    "Hundreds of boulders, flying around it."
+   ],
+   "bg": "space",
+   "title": [
+    "HUNDREDS OF",
+    "FLYING BOULDERS"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "scared",
+    "thing": "🪨",
+    "thingDo": "orbit",
+    "cue": "Hundreds",
+    "then": "hide",
+    "thingThen": "orbit",
+    "reveal": "🪨",
+    "expr": "worried",
+    "say": "Whoa!"
+   },
+   "tag": {
+    "text": "BIG SURPRISE",
+    "cue": "surprise"
+   },
+   "emojis": [
+    "🪨",
+    "✨"
+   ]
+  },
+  {
+   "lines": [
+    "Nobody knows where they came from yet.",
+    "Would you trust this plan to save Earth?"
+   ],
+   "bg": "night",
+   "title": [
+    "CAN WE STOP AN",
+    "ASTEROID?"
+   ],
+   "badge": "REAL",
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "B",
+     "expr": "worried",
+     "say": "Trust it?"
+    },
+    "right": {
+     "emoji": "🌍",
+     "say": "Save Earth?"
+    }
+   },
+   "tag": {
+    "text": "ORIGIN STILL UNKNOWN",
+    "cue": "Nobody"
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-11-29",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 82976,
+  "output_tokens": 5683,
+  "searches": 5,
+  "estimated_cost_usd": 0.273
+ }
+}
