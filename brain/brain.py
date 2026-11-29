@@ -46,7 +46,7 @@ KINDS = ['WHAT IF?', 'TRUE STORY', 'GOOD TO KNOW']; kind = KINDS[len(history) % 
 KIND_HINT = {'WHAT IF?': 'a surprising, verified story from the last 7 days if you find a strong one, otherwise a timeless one',
              'TRUE STORY': 'one successful person who started from nothing or failed first. It does not need to be recent. Pick someone not used before',
              'GOOD TO KNOW': 'one useful, verified fact that helps people in daily life. It does not need to be recent'}[kind]
-if not topic: subject = f'Kind of video today: "{kind}". Choose the subject yourself: search the web for {KIND_HINT}. It must make someone stop scrolling.'
+if not TOPIC: subject = f'Kind of video today: "{kind}". Choose the subject yourself: search the web for {KIND_HINT}. It must make someone stop scrolling.'
 prompt = f"""Today is {today}. {subject}
 Subjects already used (do not repeat them): {json.dumps([h['title'] for h in history[-60:]])}
 Write one story as JSON, exactly in the format of the rules, between <story> and </story>."""
