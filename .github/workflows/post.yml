@@ -43,7 +43,7 @@ jobs:
         if: inputs.mode == 'post'
         env:
           VIDEOS_TOKEN: ${{ secrets.VIDEOS_TOKEN }}
-          VIDEOS_REPO: ${{ vars.VIDEOS_REPO }}
+          VIDEOS_REPO: ${{ vars.VIDEOS_REPO || 'Julien-MANSOUR/onceyouwonder-videos' }}
           VIDEO: ${{ inputs.video }}
         run: |
           test -n "$VIDEOS_TOKEN" && test -n "$VIDEOS_REPO" || { echo "Missing VIDEOS_TOKEN secret or VIDEOS_REPO variable"; exit 1; }
