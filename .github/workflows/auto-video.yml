@@ -15,6 +15,7 @@ on:
         type: boolean
         default: false
   schedule:
+    # TIMER OWNER LINE: Julien, change the number at the end of this line and save, so GitHub starts the timer under your name: 1
     # three videos a day, at 14:17, 19:17 and 00:47 Paris winter time (US morning, midday and evening)
     - cron: '17 13 * * *'
     - cron: '17 18 * * *'

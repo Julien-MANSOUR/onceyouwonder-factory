@@ -46,7 +46,7 @@ function drawProps(g, cam) {
 }
 
 /* ---------- screen layer: series chip with the current chapter, captions with a moving word highlight ---------- */
-const SERIES = 'WHAT IF?';
+const SERIES = (window.STORY && window.STORY.series) || 'WHAT IF?';
 let CHIP_OUT = 1e9;                                       // the chip fades from this time on (set for the last wide shot)
 function drawChip(g, t) {
   const ca = 1 - ramp(t, CHIP_OUT, CHIP_OUT + 0.35); if (ca <= 0) return;
