@@ -6,6 +6,10 @@ on:
         description: 'Subject (leave empty to let the brain choose)'
         required: false
         default: ''
+      story:
+        description: 'Reuse a story already written (folder name in stories/). Skips the brain, costs nothing'
+        required: false
+        default: ''
       post:
         description: 'Post it on Instagram, TikTok and YouTube when it is ready'
         type: boolean
@@ -53,7 +57,10 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           TOPIC: ${{ inputs.topic }}
-        run: python3 brain/brain.py work/story.json "$TOPIC"
+          STORY: ${{ inputs.story }}
+        run: |
+          mkdir -p work
+          if [ -n "$STORY" ]; then cp "stories/$STORY/story.json" work/story.json; echo "Reusing story $STORY"; else python3 brain/brain.py work/story.json "$TOPIC"; fi
       - name: Factory makes the video
         if: steps.gate.outputs.go == 'yes'
         run: ./make_video.sh work/story.json
