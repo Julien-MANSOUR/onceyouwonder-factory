@@ -15,11 +15,12 @@ on:
         type: boolean
         default: false
   schedule:
-    # TIMER OWNER LINE: Julien, change the number at the end of this line and save, so GitHub starts the timer under your name: 1
-    # three videos a day, at 14:17, 19:17 and 00:47 Paris winter time (US morning, midday and evening)
-    - cron: '17 13 * * *'
-    - cron: '17 18 * * *'
-    - cron: '47 23 * * *'
+    # Four videos a day. Each run starts about 6 hours before its posting time, because GitHub's timer can be hours late.
+    # The post itself is scheduled in Metricool for the exact time (Paris): 13:00, 17:00, 21:00 and 01:00.
+    - cron: '23 5 * * *'
+    - cron: '23 9 * * *'
+    - cron: '23 13 * * *'
+    - cron: '23 17 * * *'
 permissions:
   contents: write
 jobs:
@@ -105,7 +106,17 @@ jobs:
           gh release create "v-$SLUG" "out/$SLUG/$SLUG.mp4" --title "$TITLE" --notes-file "out/$SLUG/caption.txt"
           URL="https://github.com/${{ github.repository }}/releases/download/v-$SLUG/$SLUG.mp4"
           curl -sIL -o /dev/null -w "video address answers: %{http_code}\n" "$URL"
-          WHEN=$(TZ=Europe/Paris date -d '+4 minutes' +%Y-%m-%dT%H:%M)
+          # posting time: the slot that belongs to this timer, or in 4 minutes if the slot has already passed (or for a manual run)
+          SOON=$(TZ=Europe/Paris date -d '+4 minutes' +%Y-%m-%dT%H:%M); HNOW=$(TZ=Europe/Paris date +%H); TODAY=$(TZ=Europe/Paris date +%Y-%m-%d); TOMORROW=$(TZ=Europe/Paris date -d '+1 day' +%Y-%m-%d)
+          case "${{ github.event.schedule }}" in
+            "23 5 * * *") SLOT="${TODAY}T13:00";;
+            "23 9 * * *") SLOT="${TODAY}T17:00";;
+            "23 13 * * *") SLOT="${TODAY}T21:00";;
+            "23 17 * * *") if [ "$HNOW" -ge 12 ]; then SLOT="${TOMORROW}T01:00"; else SLOT="${TODAY}T01:00"; fi;;
+            *) SLOT="";;
+          esac
+          if [ -n "$SLOT" ] && [[ "$SLOT" > "$SOON" ]]; then WHEN="$SLOT"; else WHEN="$SOON"; fi
+          echo "posting time: $WHEN (Paris)"
           python3 engine/metricool.py post "$URL" "out/$SLUG/caption.txt" "$TITLE" "$WHEN" "instagram,tiktok,youtube,facebook"
       - uses: actions/upload-artifact@v4
         if: steps.gate.outputs.go == 'yes'
