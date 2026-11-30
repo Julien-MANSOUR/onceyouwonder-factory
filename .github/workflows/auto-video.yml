@@ -16,7 +16,7 @@ on:
         default: false
   schedule:
     # Four videos a day. Each run starts about 6 hours before its posting time, because GitHub's timer can be hours late.
-    # The post itself is scheduled in Metricool for the exact time (Paris): 13:00, 17:00, 21:00 and 01:00.
+    # The post itself is scheduled in Metricool for the exact time (New York clock): 08:00, 12:00, 17:00 and 20:00.
     - cron: '23 5 * * *'
     - cron: '23 9 * * *'
     - cron: '23 13 * * *'
@@ -107,16 +107,17 @@ jobs:
           URL="https://github.com/${{ github.repository }}/releases/download/v-$SLUG/$SLUG.mp4"
           curl -sIL -o /dev/null -w "video address answers: %{http_code}\n" "$URL"
           # posting time: the slot that belongs to this timer, or in 4 minutes if the slot has already passed (or for a manual run)
-          SOON=$(TZ=Europe/Paris date -d '+4 minutes' +%Y-%m-%dT%H:%M); HNOW=$(TZ=Europe/Paris date +%H); TODAY=$(TZ=Europe/Paris date +%Y-%m-%d); TOMORROW=$(TZ=Europe/Paris date -d '+1 day' +%Y-%m-%d)
-          case "${{ github.event.schedule }}" in
-            "23 5 * * *") SLOT="${TODAY}T13:00";;
-            "23 9 * * *") SLOT="${TODAY}T17:00";;
-            "23 13 * * *") SLOT="${TODAY}T21:00";;
-            "23 17 * * *") if [ "$HNOW" -ge 12 ]; then SLOT="${TOMORROW}T01:00"; else SLOT="${TODAY}T01:00"; fi;;
+          SOON=$(TZ=America/New_York date -d '+4 minutes' +%Y-%m-%dT%H:%M); TODAY=$(TZ=America/New_York date +%Y-%m-%d)
+          case "$TIMER" in
+            "23 5 * * *") SLOT="${TODAY}T08:00";;
+            "23 9 * * *") SLOT="${TODAY}T12:00";;
+            "23 13 * * *") SLOT="${TODAY}T17:00";;
+            "23 17 * * *") SLOT="${TODAY}T20:00";;
             *) SLOT="";;
           esac
           if [ -n "$SLOT" ] && [[ "$SLOT" > "$SOON" ]]; then WHEN="$SLOT"; else WHEN="$SOON"; fi
-          echo "posting time: $WHEN (Paris)"
+          echo "posting time: $WHEN (New York)"
+          export POST_TIMEZONE=America/New_York
           python3 engine/metricool.py post "$URL" "out/$SLUG/caption.txt" "$TITLE" "$WHEN" "instagram,tiktok,youtube,facebook"
       - uses: actions/upload-artifact@v4
         if: steps.gate.outputs.go == 'yes'
