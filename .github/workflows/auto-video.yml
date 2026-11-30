@@ -108,7 +108,7 @@ jobs:
           curl -sIL -o /dev/null -w "video address answers: %{http_code}\n" "$URL"
           # posting time: the slot that belongs to this timer, or in 4 minutes if the slot has already passed (or for a manual run)
           SOON=$(TZ=America/New_York date -d '+4 minutes' +%Y-%m-%dT%H:%M); TODAY=$(TZ=America/New_York date +%Y-%m-%d)
-          case "$TIMER" in
+          case "${{ github.event.schedule }}" in
             "23 5 * * *") SLOT="${TODAY}T08:00";;
             "23 9 * * *") SLOT="${TODAY}T12:00";;
             "23 13 * * *") SLOT="${TODAY}T17:00";;
