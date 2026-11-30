@@ -1,0 +1,28 @@
+name: Make AI video clips (Zhipu CogVideoX-Flash)
+on:
+  workflow_dispatch:
+    inputs:
+      shots:
+        description: "Shot list, for example clips/test/shots.json"
+        required: true
+permissions:
+  contents: write
+jobs:
+  clips:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate the clips
+        env:
+          ZHIPU_API_KEY: ${{ secrets.ZHIPU_API_KEY }}
+          SHOTS: ${{ inputs.shots }}
+        run: python3 engine/zhipu_video.py "$SHOTS"
+      - name: Save the clips in the repository
+        env:
+          SHOTS: ${{ inputs.shots }}
+        run: |
+          git config user.name "onceyouwonder-factory"
+          git config user.email "factory@users.noreply.github.com"
+          git add "$(dirname "$SHOTS")"
+          git commit -m "Clips: $SHOTS" && git push
