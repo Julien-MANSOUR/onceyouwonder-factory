@@ -92,7 +92,7 @@ jobs:
           git add stories
           git commit -m "Story: $(ls out)" || true
           git push || true
-      - name: Post it (Instagram, TikTok, YouTube)
+      - name: Post it (Instagram, TikTok, YouTube, Facebook)
         if: steps.gate.outputs.go == 'yes' && (github.event_name == 'schedule' || inputs.post)
         env:
           GH_TOKEN: ${{ github.token }}
@@ -106,7 +106,7 @@ jobs:
           URL="https://github.com/${{ github.repository }}/releases/download/v-$SLUG/$SLUG.mp4"
           curl -sIL -o /dev/null -w "video address answers: %{http_code}\n" "$URL"
           WHEN=$(TZ=Europe/Paris date -d '+4 minutes' +%Y-%m-%dT%H:%M)
-          python3 engine/metricool.py post "$URL" "out/$SLUG/caption.txt" "$TITLE" "$WHEN" "instagram,tiktok,youtube"
+          python3 engine/metricool.py post "$URL" "out/$SLUG/caption.txt" "$TITLE" "$WHEN" "instagram,tiktok,youtube,facebook"
       - uses: actions/upload-artifact@v4
         if: steps.gate.outputs.go == 'yes'
         with:
