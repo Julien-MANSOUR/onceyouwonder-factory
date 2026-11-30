@@ -1,0 +1,241 @@
+{
+ "title": "You Stopped Blinking",
+ "slug": "2026-11-30-screen-blink-20-20-20",
+ "series": "GOOD TO KNOW",
+ "caption": "You blink about 3 times less when you stare at a screen. 👀 There is a free, easy habit that gives your eyes a break. Did you blink just now?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#facts",
+  "#didyouknow",
+  "#usa",
+  "#eyehealth",
+  "#screentime",
+  "#lifehack",
+  "#blink"
+ ],
+ "sources": [
+  {
+   "title": "Blinking Causes - Cleveland Clinic",
+   "url": "https://my.clevelandclinic.org/health/articles/blinking"
+  },
+  {
+   "title": "20-20-20 rule: How to prevent eye strain - Medical News Today",
+   "url": "https://www.medicalnewstoday.com/articles/321536"
+  },
+  {
+   "title": "Digital Eye Strain - A Comprehensive Review - PMC (NIH)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9434525/"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#f1c27d",
+   "hair": "#5b3a29",
+   "cloth": "#3b6ea8",
+   "style": "long"
+  },
+  "B": {
+   "skin": "#8d5a3c",
+   "hair": "#17130f",
+   "cloth": "#d9534f",
+   "style": "short",
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "You are doing this right now.",
+    "Your eyes are forgetting something."
+   ],
+   "bg": "room",
+   "title": [
+    "YOUR EYES ARE",
+    "FORGETTING THIS"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "👀",
+    "char": "B",
+    "expr": "wow",
+    "say": "Wait, what?",
+    "cue": "forgetting"
+   },
+   "emojis": [
+    "📱"
+   ]
+  },
+  {
+   "lines": [
+    "Normally, you blink about 15 times every minute."
+   ],
+   "bg": "body",
+   "title": [
+    "NORMAL BLINKING"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "stand",
+    "thing": "👁️",
+    "thingDo": "bounce",
+    "cue": "15",
+    "then": "dance",
+    "thingThen": "spin",
+    "reveal": "✨",
+    "expr": "happy",
+    "say": "Blink blink!"
+   },
+   "tag": {
+    "text": "15 BLINKS A MINUTE",
+    "cue": "minute"
+   }
+  },
+  {
+   "lines": [
+    "But on a screen, it drops to about 5."
+   ],
+   "bg": "lab",
+   "title": [
+    "ON A SCREEN"
+   ],
+   "badge": "REAL",
+   "layout": "versus",
+   "versus": {
+    "a": {
+     "label": "Normal",
+     "value": 15,
+     "emoji": "😌",
+     "cue": "But"
+    },
+    "b": {
+     "label": "On a screen",
+     "value": 5,
+     "emoji": "📱",
+     "cue": "5"
+    },
+    "unit": "BLINKS",
+    "char": "B"
+   },
+   "tag": {
+    "text": "3 TIMES FEWER",
+    "cue": "drops"
+   }
+  },
+  {
+   "lines": [
+    "Less blinking means dry, tired, stinging eyes."
+   ],
+   "bg": "night",
+   "title": [
+    "DRY, TIRED EYES"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "type",
+    "thing": "💧",
+    "thingDo": "shrink",
+    "cue": "tired",
+    "then": "scared",
+    "reveal": "😫",
+    "expr": "worried",
+    "say": "Ouch!"
+   }
+  },
+  {
+   "lines": [
+    "Try the 20-20-20 rule.",
+    "Every 20 minutes, look 20 feet away for 20 seconds."
+   ],
+   "bg": "city",
+   "title": [
+    "THE 20-20-20 RULE"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "Every 20 minutes",
+      "emoji": "⏰",
+      "cue": "minutes"
+     },
+     {
+      "text": "Look 20 feet away",
+      "emoji": "🌳",
+      "cue": "feet"
+     },
+     {
+      "text": "For 20 seconds",
+      "emoji": "⏱️",
+      "cue": "seconds"
+     }
+    ],
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "Eye doctor groups recommend it.",
+    "Looking far rests your eyes. Blink too.",
+    "Little research tests it, but it's free."
+   ],
+   "bg": "rays",
+   "title": [
+    "FREE AND EASY"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "look",
+    "thing": "🪟",
+    "thingDo": "float",
+    "cue": "free",
+    "then": "cheer",
+    "reveal": "🌳",
+    "expr": "happy",
+    "say": "Ahh!"
+   },
+   "tag": {
+    "text": "A SIMPLE HABIT",
+    "cue": "recommend"
+   }
+  },
+  {
+   "lines": [
+    "When did you last blink on purpose?",
+    "Tell me below."
+   ],
+   "bg": "room",
+   "title": [
+    "BLINK CHECK"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "happy",
+     "say": "Just now?"
+    },
+    "right": {
+     "emoji": "👁️",
+     "say": "Blink!"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-11-30",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 33153,
+  "output_tokens": 7266,
+  "searches": 2,
+  "estimated_cost_usd": 0.159
+ }
+}
