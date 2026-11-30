@@ -1,0 +1,4 @@
+script words (after splitting hyphens): 90 matched: 86
+  replace  script: best seller                        heard: bestseller
+  replace  script: 2                                  heard: two
+  replace  script: onceyouwonder                      heard: once you wonder

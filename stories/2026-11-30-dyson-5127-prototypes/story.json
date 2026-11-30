@@ -1,0 +1,233 @@
+{
+ "title": "5,127 Failed Vacuums",
+ "slug": "2026-11-30-dyson-5127-prototypes",
+ "series": "TRUE STORY",
+ "caption": "He failed 5,126 times and still built number 5,127. 🧹 James Dyson was fed up with a vacuum that kept losing power, so he made his own, and big companies said no. What is one thing you refuse to quit?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#story",
+  "#success",
+  "#facts",
+  "#didyouknow",
+  "#dyson",
+  "#inventor",
+  "#neverquit"
+ ],
+ "sources": [
+  {
+   "title": "James Dyson: 'Never Be Afraid to Fail' (NBC News)",
+   "url": "https://www.nbcnews.com/news/amp/wbna55396218"
+  },
+  {
+   "title": "James Dyson Built 5,127 Prototypes Over 15 Years (Project Never Give Up)",
+   "url": "https://projectnevergiveup.com/james-dyson-5127-prototypes/"
+  },
+  {
+   "title": "James Dyson and the Prototypes That Failed (Motiwait)",
+   "url": "https://motiwait.com/motivation-stories/james-dyson-prototypes/"
+  },
+  {
+   "title": "Dyson story: cyclone tower and 5,127 prototypes",
+   "url": "https://www.newegg.com/Seller-Store/Dyson"
+  }
+ ],
+ "cast": {
+  "A": {
+   "name": "James Dyson",
+   "skin": "#e2b48c",
+   "hair": "#cfc8bd",
+   "cloth": "#3f6f8f",
+   "style": "short"
+  },
+  "B": {
+   "skin": "#8d5a3c",
+   "hair": "#17130f",
+   "cloth": "#c9772e",
+   "style": "hood"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "Imagine you fail 5,126 times.",
+    "Would you try one more?"
+   ],
+   "bg": "rays",
+   "title": [
+    "FAILED 5,126 TIMES",
+    "WOULD YOU GO ON?"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "🧹",
+    "char": "B",
+    "expr": "worried",
+    "say": "Again?",
+    "cue": "more"
+   },
+   "emojis": [
+    "😓"
+   ]
+  },
+  {
+   "lines": [
+    "James Dyson hated his vacuum.",
+    "The longer he used it, the weaker it got."
+   ],
+   "bg": "room",
+   "title": [
+    "HE HATED",
+    "HIS VACUUM"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "push",
+    "thing": "💨",
+    "thingDo": "shrink",
+    "cue": "weaker",
+    "then": "think",
+    "hold": "🧹",
+    "expr": "stern"
+   }
+  },
+  {
+   "lines": [
+    "The dust clogged the bag. So he built one with no bag.",
+    "By his own count, it took 5,127 prototypes."
+   ],
+   "bg": "lab",
+   "title": [
+    "5,127",
+    "PROTOTYPES"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 5127,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "",
+    "label": "hand-made tries to get it right",
+    "cue": "5,127",
+    "char": "A",
+    "emoji": "🔧"
+   },
+   "tag": {
+    "text": "NO BAG AT ALL",
+    "cue": "built"
+   }
+  },
+  {
+   "lines": [
+    "Big companies turned him down.",
+    "He kept going."
+   ],
+   "bg": "city",
+   "title": [
+    "BIG COMPANIES",
+    "SAID NO"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "walk",
+    "thing": "🏢",
+    "thingDo": "shake",
+    "cue": "down",
+    "then": "think",
+    "reveal": "🚫",
+    "expr": "worried"
+   }
+  },
+  {
+   "lines": [
+    "It took 15 years from idea to shop shelf.",
+    "Then his vacuum became Britain's best seller in 2 years."
+   ],
+   "bg": "map",
+   "title": [
+    "15 YEARS.",
+    "THEN BOOM."
+   ],
+   "badge": "REAL",
+   "layout": "versus",
+   "versus": {
+    "a": {
+     "label": "To build it",
+     "value": 15,
+     "emoji": "🛠️",
+     "cue": "15"
+    },
+    "b": {
+     "label": "To top the UK",
+     "value": 2,
+     "emoji": "🏆",
+     "cue": "2"
+    },
+    "unit": "YEARS",
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "Dyson built his own company.",
+    "Soon he outsold the giants."
+   ],
+   "bg": "night",
+   "title": [
+    "HE OUTSOLD",
+    "THE GIANTS"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "cheer",
+    "thing": "📈",
+    "thingDo": "rise",
+    "cue": "outsold",
+    "then": "jump",
+    "reveal": "🏆",
+    "expr": "happy"
+   },
+   "tag": {
+    "text": "5,126 FAILS. 1 WIN.",
+    "cue": "giants"
+   }
+  },
+  {
+   "lines": [
+    "What would you never give up on?"
+   ],
+   "bg": "rays",
+   "title": [
+    "YOUR TURN"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "B",
+     "expr": "happy",
+     "say": "Never quit!"
+    },
+    "right": {
+     "emoji": "🧹",
+     "say": "Try 5,127"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-11-30",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 20921,
+  "output_tokens": 5178,
+  "searches": 1,
+  "estimated_cost_usd": 0.104
+ }
+}
