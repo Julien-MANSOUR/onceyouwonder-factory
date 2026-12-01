@@ -1,0 +1,240 @@
+{
+ "title": "The Tiny Record Flyer",
+ "slug": "2026-12-01-hummingbird-record-flight",
+ "series": "WHAT IF?",
+ "caption": "A bird that weighs a few grams just flew from Alabama to Alaska. 🐦 Scientists followed it with a solar tag as light as a grain of rice. Would you have bet on this tiny flyer?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#whatif",
+  "#facts",
+  "#didyouknow",
+  "#usa",
+  "#hummingbird",
+  "#migration",
+  "#animals",
+  "#wildlife"
+ ],
+ "sources": [
+  {
+   "title": "Tiny tracker reveals the longest ever recorded hummingbird migration (Phys.org)",
+   "url": "https://phys.org/news/2026-11-tiny-tracker-reveals-longest-hummingbird.html"
+  },
+  {
+   "title": "Tiny tracking device documents a record-breaking hummingbird journey (Science)",
+   "url": "https://www.science.org/content/article/tiny-tracking-device-documents-record-breaking-hummingbird-journey"
+  },
+  {
+   "title": "Tiny Tracker Logs Record Hummingbird Flight (Technology.org)",
+   "url": "https://www.technology.org/2026/11/29/hummingbird-longest-recorded-migration-solar-bluetooth-tracker/"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#f1c9a5",
+   "hair": "#6b3e1e",
+   "cloth": "#2f6fa3",
+   "style": "short",
+   "glasses": true
+  },
+  "B": {
+   "skin": "#a86f4a",
+   "hair": "#1c1712",
+   "cloth": "#d4513b",
+   "style": "hood"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "What if you weighed just a few grams?",
+    "And had to fly across a continent?"
+   ],
+   "bg": "rays",
+   "title": [
+    "A BIRD FLIES",
+    "4,055 MILES"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "🐦",
+    "char": "A",
+    "expr": "wow",
+    "say": "So tiny!",
+    "cue": "grams"
+   },
+   "emojis": [
+    "✨"
+   ]
+  },
+  {
+   "lines": [
+    "One hummingbird just did it.",
+    "4,055 miles, from Alabama to Alaska."
+   ],
+   "bg": "map",
+   "title": [
+    "ALABAMA",
+    "TO ALASKA"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 4055,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "MI",
+    "label": "one tiny flyer",
+    "cue": "4,055",
+    "char": "B",
+    "emoji": "🐦"
+   }
+  },
+  {
+   "lines": [
+    "It took 38 days.",
+    "That is the longest hummingbird trip ever recorded."
+   ],
+   "bg": "city",
+   "title": [
+    "ONLY 38 DAYS"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "walk",
+    "thing": "🐦",
+    "thingDo": "fly",
+    "cue": "38",
+    "then": "cheer",
+    "thingThen": "zoom",
+    "reveal": "🏆",
+    "expr": "wow",
+    "say": "Record!"
+   },
+   "tag": {
+    "text": "LONGEST EVER RECORDED",
+    "cue": "longest"
+   }
+  },
+  {
+   "lines": [
+    "Old trackers were too heavy for birds this small.",
+    "So scientists built one weighing 0.06 grams, like a grain of rice."
+   ],
+   "bg": "lab",
+   "title": [
+    "TOO HEAVY?",
+    "NOT ANYMORE"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "lift",
+    "thing": "📡",
+    "thingDo": "shrink",
+    "cue": "0.06",
+    "then": "cheer",
+    "hold": "🍚",
+    "reveal": "📡",
+    "expr": "happy",
+    "say": "Tiny tag!"
+   },
+   "tag": {
+    "text": "0.06 GRAMS",
+    "cue": "0.06"
+   }
+  },
+  {
+   "lines": [
+    "It runs on sunlight. It sends Bluetooth signals.",
+    "Nearby phones pass them on."
+   ],
+   "bg": "night",
+   "title": [
+    "HOW IT WORKS"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "Sunlight",
+      "emoji": "☀️",
+      "cue": "sunlight"
+     },
+     {
+      "text": "Bluetooth",
+      "emoji": "📶",
+      "cue": "Bluetooth"
+     },
+     {
+      "text": "Nearby phones",
+      "emoji": "📱",
+      "cue": "phones"
+     }
+    ],
+    "char": "B"
+   }
+  },
+  {
+   "lines": [
+    "One bird even flew a 345 kilometer loop."
+   ],
+   "bg": "map",
+   "title": [
+    "A SURPRISE",
+    "LOOP"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "look",
+    "thing": "🐦",
+    "thingDo": "fly",
+    "cue": "345",
+    "then": "think",
+    "thingThen": "spin",
+    "reveal": "🔄",
+    "expr": "wow",
+    "say": "Why a loop?"
+   },
+   "emojis": [
+    "🗺️"
+   ]
+  },
+  {
+   "lines": [
+    "Would you cross a continent that small?"
+   ],
+   "bg": "rays",
+   "title": [
+    "WOULD YOU?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "happy",
+     "say": "Too tiny?"
+    },
+    "right": {
+     "emoji": "🐦",
+     "say": "Not for me!"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-01",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 53515,
+  "output_tokens": 5224,
+  "searches": 3,
+  "estimated_cost_usd": 0.189
+ }
+}
