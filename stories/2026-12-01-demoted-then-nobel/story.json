@@ -1,0 +1,252 @@
+{
+ "title": "Demoted, Then Nobel",
+ "slug": "2026-12-01-demoted-then-nobel",
+ "series": "TRUE STORY",
+ "caption": "Your boss says give up your big idea or take a lower job. What do you do? 🧪 Katalin Karikó chose the lower job and kept working on mRNA. Years later, she won a Nobel Prize. Have you ever kept going when nobody believed in you?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#story",
+  "#success",
+  "#didyouknow",
+  "#usa",
+  "#nobelprize",
+  "#mrna",
+  "#scientist",
+  "#neverquit"
+ ],
+ "sources": [
+  {
+   "title": "Katalin Karikó - Women who changed science (NobelPrize.org)",
+   "url": "https://www.nobelprize.org/stories/women-who-changed-science/katalin-kariko/"
+  },
+  {
+   "title": "Katalin Karikó - Facts (NobelPrize.org)",
+   "url": "https://www.nobelprize.org/prizes/medicine/2023/kariko/facts/"
+  },
+  {
+   "title": "Press release: The Nobel Prize in Physiology or Medicine 2023",
+   "url": "https://www.nobelprize.org/prizes/medicine/2023/press-release/"
+  },
+  {
+   "title": "Katalin Karikó was demoted by Penn before winning a Nobel (Inside Higher Ed)",
+   "url": "https://www.insidehighered.com/news/quick-takes/2023/10/04/katalin-kariko-was-demoted-penn-winning-nobel"
+  },
+  {
+   "title": "From Not Good Enough to Nobel Prize Winner (Yale Scientific)",
+   "url": "https://www.yalescientific.org/2024/02/from-not-good-enough-to-nobel-prize-winner/"
+  },
+  {
+   "title": "Nobel Prize winner for mRNA vaccines discusses being demoted by UPenn (The Hill)",
+   "url": "https://thehill.com/homenews/education/4234061-nobel-prize-winner-for-mrna-vaccines-discusses-being-demoted-by-upenn/"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#f0c8a0",
+   "hair": "#5a4636",
+   "cloth": "#3f7a66",
+   "style": "short",
+   "name": "Katalin Karikó"
+  },
+  "B": {
+   "skin": "#8d5a3c",
+   "hair": "#17130f",
+   "cloth": "#c9772e",
+   "style": "hood"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "Your boss says: give up your big idea, or take a lower job.",
+    "What do you do?"
+   ],
+   "bg": "room",
+   "title": [
+    "GIVE UP YOUR IDEA?",
+    "OR TAKE A DEMOTION?"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "think",
+    "thing": "💼",
+    "thingDo": "shake",
+    "cue": "idea",
+    "then": "look",
+    "thingThen": "bounce",
+    "reveal": "💡",
+    "expr": "worried"
+   },
+   "emojis": [
+    "❓"
+   ]
+  },
+  {
+   "lines": [
+    "In 1995, scientist Katalin Karikó faced that choice.",
+    "She took the demotion and a pay cut."
+   ],
+   "bg": "lab",
+   "title": [
+    "1995:",
+    "THE BIG CHOICE"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 1995,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "",
+    "label": "the year she took the pay cut",
+    "cue": "1995",
+    "char": "A",
+    "emoji": "📅"
+   },
+   "tag": {
+    "text": "SHE STAYED",
+    "cue": "demotion"
+   }
+  },
+  {
+   "lines": [
+    "Money was hard to find.",
+    "Even after her 2005 paper, she said nobody was interested."
+   ],
+   "bg": "city",
+   "title": [
+    "NOBODY WANTED",
+    "HER IDEA"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "NO MONEY",
+      "emoji": "💸",
+      "cue": "Money"
+     },
+     {
+      "text": "NO INTEREST",
+      "emoji": "🙁",
+      "cue": "interested"
+     }
+    ],
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "With Drew Weissman, she found a fix.",
+    "Small changes to mRNA stopped the unwanted immune reaction."
+   ],
+   "bg": "lab",
+   "title": [
+    "THE FIX"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "type",
+    "thing": "🧬",
+    "thingDo": "spin",
+    "cue": "fix",
+    "then": "cheer",
+    "thingThen": "bounce",
+    "reveal": "✅",
+    "expr": "wow"
+   },
+   "tag": {
+    "text": "TINY TWEAK, HUGE WIN",
+    "cue": "changes"
+   }
+  },
+  {
+   "lines": [
+    "In 2023, she won the Nobel Prize.",
+    "Her work helped make COVID-19 vaccines possible."
+   ],
+   "bg": "rays",
+   "title": [
+    "2023:",
+    "NOBEL PRIZE"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 2023,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "",
+    "label": "Nobel Prize in Medicine",
+    "cue": "2023",
+    "char": "A",
+    "emoji": "🏅"
+   },
+   "tag": {
+    "text": "FROM DEMOTED TO NOBEL",
+    "cue": "Nobel"
+   },
+   "emojis": [
+    "🏆"
+   ]
+  },
+  {
+   "lines": [
+    "Her ignored idea helped protect millions."
+   ],
+   "bg": "map",
+   "title": [
+    "IGNORED THEN,",
+    "PROTECTING MILLIONS"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "lift",
+    "thing": "🌍",
+    "thingDo": "spin",
+    "cue": "millions",
+    "then": "wave",
+    "thingThen": "orbit",
+    "expr": "happy"
+   }
+  },
+  {
+   "lines": [
+    "Would you have kept going?"
+   ],
+   "bg": "night",
+   "title": [
+    "WOULD YOU",
+    "KEEP GOING?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "B",
+     "expr": "happy",
+     "say": "Keep going?"
+    },
+    "right": {
+     "emoji": "🧪",
+     "say": "Your turn!"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-01",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 33553,
+  "output_tokens": 10932,
+  "searches": 2,
+  "estimated_cost_usd": 0.196
+ }
+}
