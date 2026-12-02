@@ -233,13 +233,15 @@ box('rug', (1.2, 0.9, 0.012), (0.2, -1.2, 0.006), mat('rug', (0.35, 0.2, 0.16), 
 root = empty('nora', (0, 0.78, 0))
 torso = empty('torso', (0, 0, 0.56), root)
 def torso_shape(x, y, z):
-    k = max(0, -z); return x * (1 - 0.18 * k), y * (1 - 0.1 * k), z
-shaped_ball('body', (0.185, 0.125, 0.27), (0, 0, 0.2), PJ, torso, torso_shape, seg=48)
-sphere('shL', 0.068, (-0.155, 0, 0.385), PJ, torso); sphere('shR', 0.068, (0.155, 0, 0.385), PJ, torso)
-torus('collar', 0.062, 0.018, (0, -0.012, 0.455), PJ_D, torso, rot=(R(-12), 0, 0))
-for i in range(3): sphere('button', 0.011, (0, -0.118 + i * 0.004, 0.33 - i * 0.085), PJ_D, torso, scale=(1, 0.5, 1), seg=12)
-cyl('neck', 0.047, 0.16, (0, 0.006, 0.49), SKIN_D, torso)
-head = empty('head', (0, 0.005, 0.54), torso)
+    # shoulders wide, flatter top, a waist, so the body reads as a person and not a ball
+    w = 1.0 - 0.22 * max(0, -z) + 0.10 * max(0, z - 0.2)
+    top = z if z < 0.55 else 0.55 + (z - 0.55) * 0.55
+    return x * w, y * (1 - 0.12 * max(0, -z)), top
+shaped_ball('body', (0.158, 0.096, 0.265), (0, 0, 0.2), PJ, torso, torso_shape, seg=48)
+sphere('shL', 0.054, (-0.145, 0, 0.368), PJ, torso); sphere('shR', 0.054, (0.145, 0, 0.368), PJ, torso)
+torus('collar', 0.06, 0.02, (0, -0.008, 0.418), PJ_D, torso, rot=(R(-12), 0, 0))
+cyl('neck', 0.044, 0.14, (0, 0.006, 0.46), SKIN_D, torso)
+head = empty('head', (0, 0.005, 0.508), torso)
 HC = Vector((0, -0.012, 0.185))
 def head_shape(x, y, z):
     if z < 0:
@@ -293,7 +295,7 @@ for i, (x, tilt, ln) in enumerate([(-0.115, -40, 0.05), (-0.065, -32, 0.05), (-0
     z = 0.142 - abs(x) * 0.2
     sphere('fringe%d' % i, 1, HC + Vector((x, surf(x, z) - 0.012, z)), HAIR, head, scale=(0.034, 0.02, ln), rot=(R(-14), R(tilt), 0), seg=24)
 # arms, hands, phone
-armL = tube('armL', 3, 0.05, PJ); armR = tube('armR', 3, 0.05, PJ)
+armL = tube('armL', 3, 0.037, PJ); armR = tube('armR', 3, 0.037, PJ)
 def hand(name):
     h = empty(name)
     sphere(name + 'palm', 1, (0, 0, 0), SKIN, h, scale=(0.04, 0.05, 0.022), seg=28)
@@ -441,7 +443,7 @@ def pose(t):
         hl = PHONE.matrix_world @ Vector((-0.012, -0.022, -0.035))
         grip = sm(v2['t0'] + 1.2, v2['t0'] + 2.2, t)
         hr = Vector((0.2, 0.36, 0.69)).lerp(Vector((0.13, 0.42, 0.75)), grip)
-    shL = TM @ Vector((-0.17, -0.01, 0.36)); shR = TM @ Vector((0.17, -0.01, 0.36))
+    shL = TM @ Vector((-0.152, -0.005, 0.365)); shR = TM @ Vector((0.152, -0.005, 0.365))
     elL = Vector((-0.33, 0.6, 0.72)); elR = Vector((0.36, 0.62, 0.74))
     if lying: elL = TM @ Vector((-0.24, -0.06, 0.2)); elR = TM @ Vector((0.24, -0.06, 0.2))
     set_tube(armL, [shL, elL, hl + (elL - hl).normalized() * 0.05]); set_tube(armR, [shR, elR, hr + (elR - hr).normalized() * 0.05])
