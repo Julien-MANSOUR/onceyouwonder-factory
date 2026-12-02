@@ -1,0 +1,230 @@
+{
+ "title": "Fell In Cold Water?",
+ "slug": "2026-12-02-cold-water-float-first",
+ "series": "GOOD TO KNOW",
+ "caption": "If you fall into cold water, your first move matters more than you think. 🌊 Your body gasps and loses control of its breathing, but it passes in under a minute. Floating first buys you time. Have you ever tried floating on your back?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#facts",
+  "#didyouknow",
+  "#whatif",
+  "#watersafety",
+  "#floattolive",
+  "#coldwater",
+  "#safety"
+ ],
+ "sources": [
+  {
+   "title": "Float To Live - RNLI",
+   "url": "https://rnli.org/water-safety/float"
+  },
+  {
+   "title": "RNLI Water Safety - The Dangers Of Cold Water Shock",
+   "url": "https://rnli.org/water-safety/know-the-risks/cold-water-shock"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#c68642",
+   "hair": "#3b2a20",
+   "cloth": "#2f6fb0",
+   "style": "hood"
+  },
+  "B": {
+   "skin": "#f1c9a5",
+   "hair": "#b5532a",
+   "cloth": "#8a4fb3",
+   "style": "long"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "You fall into a cold lake.",
+    "Your instinct says swim hard.",
+    "Don't!"
+   ],
+   "bg": "sea",
+   "title": [
+    "FELL IN COLD WATER?",
+    "DON'T SWIM YET"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "swim",
+    "cue": "Don't!",
+    "then": "scared",
+    "expr": "worried",
+    "say": "Help!"
+   },
+   "emojis": [
+    "🌊"
+   ]
+  },
+  {
+   "lines": [
+    "Water under 15 degrees shocks your body.",
+    "You gasp. You lose control of your breathing."
+   ],
+   "bg": "underwater",
+   "title": [
+    "COLD WATER SHOCK"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "float",
+    "cue": "gasp",
+    "then": "scared",
+    "reveal": "💨",
+    "expr": "wow",
+    "say": "Gasp!"
+   },
+   "tag": {
+    "text": "YOU LOSE BREATH CONTROL",
+    "cue": "control"
+   }
+  },
+  {
+   "lines": [
+    "It can speed up to 10 times faster."
+   ],
+   "bg": "body",
+   "title": [
+    "YOUR BREATHING",
+    "GOES WILD"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 10,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "X",
+    "label": "faster breathing at most",
+    "cue": "10",
+    "char": "A",
+    "emoji": "🫁"
+   }
+  },
+  {
+   "lines": [
+    "The good news?",
+    "The worst passes in under a minute."
+   ],
+   "bg": "night",
+   "title": [
+    "THE SHOCK FADES"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 1,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " MIN",
+    "label": "and the worst is over",
+    "cue": "minute",
+    "char": "B",
+    "emoji": "⏱️"
+   },
+   "tag": {
+    "text": "UNDER A MINUTE",
+    "cue": "minute"
+   }
+  },
+  {
+   "lines": [
+    "So take a minute.",
+    "Lean back. Tilt your head, ears in the water.",
+    "Float."
+   ],
+   "bg": "sea",
+   "title": [
+    "TAKE A MINUTE",
+    "FLOAT FIRST"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "float",
+    "cue": "Float.",
+    "then": "wave",
+    "reveal": "🛟",
+    "expr": "calm",
+    "say": "Relax"
+   },
+   "emojis": [
+    "🌊"
+   ]
+  },
+  {
+   "lines": [
+    "Head back.",
+    "Breathe slowly.",
+    "Then call for help or swim to safety."
+   ],
+   "bg": "lab",
+   "title": [
+    "YOUR 3 STEPS"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "Head back",
+      "emoji": "🙆",
+      "cue": "back"
+     },
+     {
+      "text": "Breathe slowly",
+      "emoji": "😮‍💨",
+      "cue": "slowly"
+     },
+     {
+      "text": "Call for help",
+      "emoji": "📣",
+      "cue": "help"
+     }
+    ],
+    "char": "B"
+   }
+  },
+  {
+   "lines": [
+    "Practise floating in a supervised pool.",
+    "Would you have swum or floated?"
+   ],
+   "bg": "city",
+   "title": [
+    "SWIM OR FLOAT?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "B",
+     "expr": "smirk",
+     "say": "I'd float!"
+    },
+    "right": {
+     "emoji": "🏊",
+     "say": "I'd swim!"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-02",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 30419,
+  "output_tokens": 4521,
+  "searches": 2,
+  "estimated_cost_usd": 0.126
+ }
+}
