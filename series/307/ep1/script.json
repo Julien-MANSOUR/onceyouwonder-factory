@@ -1,0 +1,10 @@
+{"title": "3:07", "part": 1, "start": 3.3, "buzz1": 1.5,
+ "lines": [
+  {"id": "n1", "who": "NORA", "voice": "af_heart", "speed": 0.9, "text": "Three oh seven. Again.", "text_say": "Three oh seven... Again.", "gap": 0.0, "gain": 0.9},
+  {"id": "n2", "who": "NORA", "voice": "af_heart", "speed": 0.92, "text": "From my own number.", "gap": 0.9, "gain": 0.9},
+  {"id": "v1", "who": "VOICE", "voice": "af_heart", "speed": 1.0, "text": "Hi Nora. It's you. Monday, I told you about the bus. Tuesday, the keys. I was right both times.", "gap": 1.2},
+  {"id": "n3", "who": "NORA", "voice": "af_heart", "speed": 0.95, "text": "How do you know that?", "gap": 0.35, "gain": 0.8},
+  {"id": "v2", "who": "VOICE", "voice": "af_heart", "speed": 0.9, "text": "Listen carefully. Tonight is different. Whatever he says, don't get in the car.", "text_say": "Listen carefully. Tonight is different. Whatever he says... don't get in the car.", "gap": 0.45},
+  {"id": "n4", "who": "NORA", "voice": "af_heart", "speed": 0.9, "text": "Adam?", "text_say": "Adam?", "gap": 3.0, "gain": 0.85},
+  {"id": "end", "who": "END", "voice": "am_michael", "speed": 1.0, "text": "Follow once you wonder for part two.", "text_say": "Follow, once you wonder, for part two.", "gap": 1.0}
+ ]}

@@ -1,16 +1,31 @@
-name: 3D film test (Blender, many machines in parallel)
+name: 3D render (Blender, 20 machines in parallel)
 on:
   workflow_dispatch:
     inputs:
+      scene:
+        description: "Scene script"
+        default: "series/307/scene307.py"
+      timing:
+        description: "Timing file of the part"
+        default: "series/307/ep1/timing.json"
+      frames:
+        description: "Number of frames"
+        default: "683"
+      percent:
+        description: "Size in percent of 1080 x 1920"
+        default: "75"
       samples:
-        description: "Quality (light samples per pixel)"
-        default: "64"
+        description: "Light samples per pixel"
+        default: "56"
+      name:
+        description: "Name of the raw video"
+        default: "307_part01_raw"
 permissions:
   contents: write
 jobs:
   frames:
     runs-on: ubuntu-latest
-    timeout-minutes: 170
+    timeout-minutes: 240
     strategy:
       fail-fast: false
       matrix:
@@ -20,18 +35,26 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      - name: Install Blender
+      - name: Install Blender (tries again by itself if the download fails)
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq libxrender1 libxi6 libxkbcommon0 libsm6 libgl1 libxfixes3 libxxf86vm1 libegl1 > /dev/null
-          pip install -q bpy numpy
-      - name: Render 12 frames
+          for i in 1 2 3 4; do
+            sudo apt-get update -qq && sudo apt-get install -y -qq libxrender1 libxi6 libxkbcommon0 libsm6 libgl1 libxfixes3 libxxf86vm1 > /dev/null && pip install -q bpy numpy && break
+            echo "install failed, try $i"; sleep 20
+          done
+          python3 -c "import bpy; print(bpy.app.version_string)"
+      - name: Render my share of the frames
         env:
           CHUNK: ${{ matrix.chunk }}
+          SCENE: ${{ inputs.scene }}
+          TIMING: ${{ inputs.timing }}
+          FRAMES: ${{ inputs.frames }}
+          PCT: ${{ inputs.percent }}
           SAMPLES: ${{ inputs.samples }}
         run: |
-          A=$((CHUNK * 12)); B=$((A + 11))
-          python3 blender/scene.py $A $B frames 100 "$SAMPLES" 2>&1 | grep -E "FRAME DONE|Error|Traceback" 
-          ls frames | wc -l
+          PER=$(( (FRAMES + 19) / 20 )); A=$((CHUNK * PER)); B=$((A + PER - 1)); if [ $B -ge $FRAMES ]; then B=$((FRAMES - 1)); fi
+          echo "frames $A to $B"
+          if [ $A -lt $FRAMES ]; then python3 "$SCENE" $A $B frames "$PCT" "$SAMPLES" "$TIMING" 2>&1 | grep -E "FRAME DONE|Error|Traceback" ; fi
+          mkdir -p frames; ls frames | wc -l
       - uses: actions/upload-artifact@v4
         with:
           name: frames-${{ matrix.chunk }}
@@ -47,15 +70,15 @@ jobs:
           pattern: frames-*
           path: frames
           merge-multiple: true
-      - name: Assemble the film
+      - name: Join the frames into one raw video (no sound, no captions yet)
         env:
           GH_TOKEN: ${{ github.token }}
+          NAME: ${{ inputs.name }}
+          FRAMES: ${{ inputs.frames }}
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
-          pip install -q numpy
-          ls frames | wc -l
-          python3 blender/sound.py sound.wav
-          ffmpeg -y -loglevel error -framerate 24 -i frames/f%04d.png -i sound.wav -filter_complex "[0:v]split[a][b];[b]gblur=sigma=22,eq=brightness=-0.04[g];[a][g]blend=all_mode=screen:all_opacity=0.28,vignette=PI/5,noise=alls=5:allf=t,format=yuv420p[v]" -map "[v]" -map 1:a -r 24 -c:v libx264 -crf 16 -preset slow -c:a aac -b:a 192k -shortest the_signal_3d_test.mp4
-          TAG="b3d-$(date +%m%d-%H%M)"
-          gh release create "$TAG" the_signal_3d_test.mp4 --title "3D test $TAG" --notes "Blender test render"
+          N=$(ls frames | wc -l); echo "frames found: $N of $FRAMES"; [ "$N" = "$FRAMES" ]
+          ffmpeg -y -loglevel error -framerate 24 -i frames/f%04d.png -c:v libx264 -crf 12 -preset medium -pix_fmt yuv420p "$NAME.mp4"
+          TAG="raw-$NAME-$(date +%m%d-%H%M)"
+          gh release create "$TAG" "$NAME.mp4" --title "$TAG" --notes "Raw 3D frames, not a finished video" --prerelease
           echo "release: $TAG"
