@@ -1,0 +1,245 @@
+{
+ "title": "Toyota Said No",
+ "slug": "2026-12-02-toyota-said-no-honda",
+ "series": "TRUE STORY",
+ "caption": "Toyota rejected his first order. Years later, Toyota's money helped him start Honda. 🏍️ What was the last big no you got?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#story",
+  "#success",
+  "#didyouknow",
+  "#honda",
+  "#soichirohonda",
+  "#toyota",
+  "#motorcycles",
+  "#neverquit"
+ ],
+ "sources": [
+  {
+   "title": "Soichiro Honda - ASME",
+   "url": "https://www.asme.org/topics-resources/content/soichiro-honda"
+  },
+  {
+   "title": "Soichiro Honda - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Soichiro_Honda"
+  },
+  {
+   "title": "Honda - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Honda"
+  }
+ ],
+ "cast": {
+  "A": {
+   "name": "Soichiro Honda",
+   "skin": "#e2b48c",
+   "hair": "#17130f",
+   "cloth": "#3f6fa6",
+   "style": "short"
+  },
+  "B": {
+   "skin": "#8d5a3c",
+   "hair": "#2a2019",
+   "cloth": "#c9772e",
+   "style": "hood"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "Toyota said no to this man.",
+    "Later, Toyota money helped start Honda."
+   ],
+   "bg": "city",
+   "title": [
+    "TOYOTA SAID NO",
+    "HONDA WAS BORN"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "🔧",
+    "char": "A",
+    "expr": "stern",
+    "cue": "Toyota"
+   },
+   "tag": {
+    "text": "FROM NO TO HONDA",
+    "cue": "Honda"
+   },
+   "emojis": [
+    "🏍️",
+    "🚗"
+   ]
+  },
+  {
+   "lines": [
+    "At 15, he left home to work in a garage.",
+    "He only had elementary school."
+   ],
+   "bg": "room",
+   "title": [
+    "HE LEFT HOME",
+    "WITH NOTHING"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 15,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " YRS",
+    "label": "old when he left to learn car repair",
+    "cue": "15",
+    "char": "A",
+    "emoji": "🧰"
+   }
+  },
+  {
+   "lines": [
+    "By day, he fixed cars.",
+    "By night, he made piston rings."
+   ],
+   "bg": "night",
+   "title": [
+    "DAY: FIX CARS",
+    "NIGHT: MAKE RINGS"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "lift",
+    "hold": "🔧",
+    "cue": "night",
+    "then": "type",
+    "reveal": "⚙️",
+    "expr": "calm"
+   }
+  },
+  {
+   "lines": [
+    "Toyota rejected his first order.",
+    "He did not quit. He kept improving."
+   ],
+   "bg": "lab",
+   "title": [
+    "FIRST ORDER",
+    "REJECTED"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "look",
+    "cue": "rejected",
+    "then": "think",
+    "reveal": "❌",
+    "expr": "worried"
+   },
+   "tag": {
+    "text": "TOYOTA SAID NO",
+    "cue": "rejected"
+   }
+  },
+  {
+   "lines": [
+    "He earned 100 patents in his life."
+   ],
+   "bg": "rays",
+   "title": [
+    "HE KEPT INVENTING"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 100,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "",
+    "label": "patents in his lifetime",
+    "cue": "100",
+    "char": "A",
+    "emoji": "💡"
+   }
+  },
+  {
+   "lines": [
+    "After the war, he sold what was left of his company to Toyota."
+   ],
+   "bg": "map",
+   "title": [
+    "THE TWIST",
+    "HE SOLD TO TOYOTA"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "walk",
+    "cue": "sold",
+    "then": "wave",
+    "reveal": "💴",
+    "expr": "calm"
+   }
+  },
+  {
+   "lines": [
+    "That money started Honda in 1946.",
+    "Honda made the best-selling motorcycles in the world."
+   ],
+   "bg": "city",
+   "title": [
+    "A NO BECAME",
+    "A GLOBAL BRAND"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "Honda starts, 1946",
+      "emoji": "🏁",
+      "cue": "1946"
+     },
+     {
+      "text": "Top-selling bikes",
+      "emoji": "🏍️",
+      "cue": "motorcycles"
+     }
+    ],
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "What was your last big no?",
+    "Tell me below."
+   ],
+   "bg": "night",
+   "title": [
+    "YOUR TURN"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "B",
+     "expr": "smirk",
+     "say": "Mine was..."
+    },
+    "right": {
+     "emoji": "💬",
+     "say": "Tell us!"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-02",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 30735,
+  "output_tokens": 6243,
+  "searches": 2,
+  "estimated_cost_usd": 0.144
+ }
+}
