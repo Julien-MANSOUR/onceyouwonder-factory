@@ -1,0 +1,220 @@
+{
+ "title": "Ride Toward The Sun?",
+ "slug": "2026-12-02-ride-toward-the-sun",
+ "series": "WHAT IF?",
+ "caption": "What if you rode a spacecraft that could cross the USA in 20 seconds? 🚀 NASA's Parker Solar Probe flies at 430,000 miles per hour, the fastest speed humans have ever reached. Would you ride along?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#whatif",
+  "#facts",
+  "#didyouknow",
+  "#space",
+  "#nasa",
+  "#parkersolarprobe",
+  "#sun"
+ ],
+ "sources": [
+  {
+   "title": "Sun news: Tonight, a NASA spacecraft dives past the sun - EarthSky",
+   "url": "https://earthsky.org/sun/sun-news-activity-solar-flare-cme-aurora-updates/"
+  },
+  {
+   "title": "This is how close NASA's Parker Solar Probe will fly by the sun - ABC News",
+   "url": "https://abcnews.com/Technology/nasa-parker-solar-probe-sun/story?id=116905468"
+  },
+  {
+   "title": "Touching the Sun with the Parker Solar Probe - Draper",
+   "url": "https://www.draper.com/media-center/featured-stories/detail/27373/touching-the-sun-with-the-parker-solar-probe"
+  },
+  {
+   "title": "The Parker Solar Probe is still flying through the Sun's corona at 430,000 miles per hour - Space Daily",
+   "url": "https://spacedaily.com/sd-the-parker-solar-probe-flies-through-the-suns-corona-at-430-000-miles-per-hour-fast-enough-to-cross-the-continental-united-states-in-20-seconds-and-the-heat-shield-protecting-it-is-just-4-5-inches/"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#c68642",
+   "hair": "#1b1b1b",
+   "cloth": "#4a6fd1",
+   "style": "hood"
+  },
+  "B": {
+   "skin": "#ffdbac",
+   "hair": "#a0522d",
+   "cloth": "#d94f70",
+   "style": "long",
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "What if you rode a spacecraft straight at the Sun?"
+   ],
+   "bg": "space",
+   "title": [
+    "WHAT IF YOU RODE",
+    "STRAIGHT AT THE SUN?"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "float",
+    "thing": "☀️",
+    "thingDo": "grow",
+    "cue": "Sun",
+    "then": "scared",
+    "thingThen": "shake",
+    "expr": "wow",
+    "say": "Whoa!"
+   },
+   "emojis": [
+    "🚀"
+   ]
+  },
+  {
+   "lines": [
+    "NASA's Parker Solar Probe does it at 430,000 miles per hour.",
+    "That is the fastest speed humans ever reached."
+   ],
+   "bg": "rays",
+   "title": [
+    "FASTEST THING",
+    "HUMANS EVER BUILT"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 430,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "K MPH",
+    "label": "fastest human-made object",
+    "cue": "430,000",
+    "char": "B",
+    "emoji": "🚀"
+   },
+   "tag": {
+    "text": "NEW SPEED RECORD",
+    "cue": "fastest"
+   }
+  },
+  {
+   "lines": [
+    "At that speed, you would cross the United States in about 20 seconds."
+   ],
+   "bg": "map",
+   "title": [
+    "COAST TO COAST",
+    "IN 20 SECONDS"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "run",
+    "thing": "🚀",
+    "thingDo": "zoom",
+    "cue": "20",
+    "then": "cheer",
+    "thingThen": "fly",
+    "reveal": "🇺🇸",
+    "expr": "happy",
+    "say": "Blink!"
+   },
+   "emojis": [
+    "⚡"
+   ]
+  },
+  {
+   "lines": [
+    "Its front shield faces about 2,500 degrees Fahrenheit."
+   ],
+   "bg": "rays",
+   "title": [
+    "THE SHIELD FACES",
+    "2,500 DEGREES"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 2500,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "°F",
+    "label": "heat on the front shield",
+    "cue": "2,500",
+    "char": "A",
+    "emoji": "🔥"
+   },
+   "emojis": [
+    "🥵"
+   ]
+  },
+  {
+   "lines": [
+    "The shield is only 4.5 inches thick.",
+    "Behind it, the instruments stay at room temperature."
+   ],
+   "bg": "space",
+   "title": [
+    "ONLY 4.5 INCHES",
+    "OF SHIELD"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "hide",
+    "thing": "🛡️",
+    "thingDo": "float",
+    "cue": "4.5",
+    "then": "think",
+    "thingThen": "shake",
+    "reveal": "🧊",
+    "expr": "smirk",
+    "say": "Stay cool"
+   },
+   "tag": {
+    "text": "ROOM TEMPERATURE",
+    "cue": "room"
+   }
+  },
+  {
+   "lines": [
+    "This week, Parker made its 30th close pass of the Sun.",
+    "Would you ride along?"
+   ],
+   "bg": "night",
+   "title": [
+    "30TH CLOSE PASS",
+    "WOULD YOU GO?"
+   ],
+   "badge": "REAL",
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "B",
+     "expr": "happy",
+     "say": "Ride along?"
+    },
+    "right": {
+     "emoji": "🚀",
+     "say": "Hold on!"
+    }
+   },
+   "emojis": [
+    "☀️"
+   ]
+  }
+ ],
+ "made": {
+  "date": "2026-12-02",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 57780,
+  "output_tokens": 5007,
+  "searches": 3,
+  "estimated_cost_usd": 0.196
+ }
+}
