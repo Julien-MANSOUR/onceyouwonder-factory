@@ -14,8 +14,12 @@ on:
         description: 'Post it on Instagram, TikTok and YouTube when it is ready'
         type: boolean
         default: false
+      series:
+        description: 'Only post the next waiting part of the 3D series (20:00 New York today, or now if that time has passed)'
+        type: boolean
+        default: false
   schedule:
-    # Four videos a day. Each run starts about 6 hours before its posting time, because GitHub's timer can be hours late.
+    # Four posts a day: three automatic videos, and the evening slot for the 3D series when a part is ready (see the series job). Each run starts about 6 hours before its posting time, because GitHub's timer can be hours late.
     # The post itself is scheduled in Metricool for the exact time (New York clock): 08:00, 12:00, 17:00 and 20:00.
     - cron: '23 5 * * *'
     - cron: '23 9 * * *'
@@ -24,7 +28,46 @@ on:
 permissions:
   contents: write
 jobs:
+  # The evening slot (20:00 New York) belongs to the 3D series. If a finished part is waiting in series/queue, it is posted
+  # and no automatic video is made for that slot. If nothing is waiting, the automatic video is made as usual.
+  series:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      posted: ${{ steps.go.outputs.posted }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post the next part of the series, if one is ready
+        id: go
+        env:
+          GH_TOKEN: ${{ github.token }}
+          METRICOOL_TOKEN: ${{ secrets.METRICOOL_TOKEN }}
+          METRICOOL_USER_ID: ${{ secrets.METRICOOL_USER_ID }}
+          METRICOOL_BLOG_ID: ${{ secrets.METRICOOL_BLOG_ID }}
+          TIMER: ${{ github.event.schedule }}
+          MANUAL: ${{ inputs.series }}
+        run: |
+          echo "posted=no" >> "$GITHUB_OUTPUT"
+          if [ "$TIMER" != "23 17 * * *" ] && [ "$MANUAL" != "true" ]; then echo "Not the series slot."; exit 0; fi
+          touch series/posted.txt; NEXT=""
+          for f in $(ls series/queue/*.mp4 2>/dev/null | sort); do n=$(basename "$f" .mp4); if ! grep -qx "$n" series/posted.txt; then NEXT="$n"; break; fi; done
+          if [ -z "$NEXT" ]; then echo "No part is waiting."; exit 0; fi
+          if [ "$(gh api repos/${{ github.repository }} --jq .private)" = "true" ]; then echo "Repository is private: nothing is posted."; exit 0; fi
+          TITLE=$(cat "series/queue/$NEXT.title.txt")
+          gh release create "s-$NEXT" "series/queue/$NEXT.mp4" --title "$TITLE" --notes-file "series/queue/$NEXT.caption.txt"
+          URL="https://github.com/${{ github.repository }}/releases/download/s-$NEXT/$NEXT.mp4"
+          curl -sIL -o /dev/null -w "video address answers: %{http_code}\n" "$URL"
+          SOON=$(TZ=America/New_York date -d '+4 minutes' +%Y-%m-%dT%H:%M); SLOT="$(TZ=America/New_York date +%Y-%m-%d)T20:00"
+          if [[ "$SLOT" > "$SOON" ]]; then WHEN="$SLOT"; else WHEN="$SOON"; fi
+          echo "posting time: $WHEN (New York)"; export POST_TIMEZONE=America/New_York
+          python3 engine/metricool.py post "$URL" "series/queue/$NEXT.caption.txt" "$TITLE" "$WHEN" "instagram,tiktok,youtube,facebook"
+          echo "$NEXT" >> series/posted.txt
+          git config user.name "onceyouwonder-factory"; git config user.email "factory@users.noreply.github.com"
+          git add series/posted.txt; git commit -m "Series: $NEXT scheduled"; git push
+          echo "posted=yes" >> "$GITHUB_OUTPUT"
   make:
+    needs: series
+    if: ${{ always() && needs.series.outputs.posted != 'yes' && !inputs.series }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
