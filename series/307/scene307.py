@@ -209,7 +209,23 @@ DIG = emit('digits', (1.0, 0.16, 0.05), 7.0)
 clock_txt = text('3:06', 0.062, (0, -0.037, 0), DIG, CLOCK, rot=(R(90), 0, 0))
 cyl('lampbase', 0.06, 0.02, (1.14, 1.42, 0.56), METAL); cyl('lamppole', 0.008, 0.25, (1.14, 1.42, 0.69), METAL)
 bpy.ops.mesh.primitive_cone_add(radius1=0.1, radius2=0.06, depth=0.14, location=(1.14, 1.42, 0.86)); finish(bpy.context.object, mat('shade', (0.5, 0.45, 0.38), 0.8))
-cyl('glass', 0.03, 0.09, (0.9, 1.4, 0.595), mat('water', (0.5, 0.6, 0.65), 0.05, coat=1.0))
+# framed photo of Nora and Adam: the film opens on it
+FRAME = empty('frame', (0.87, 1.4, 0.628)); FRAME.rotation_euler = (R(-8), 0, R(8))
+box('fr_wood', (0.125, 0.012, 0.155), (0, 0, 0), mat('fr_wood', (0.07, 0.04, 0.025), 0.35), FRAME, bevel=0.004)
+box('fr_photo', (0.105, 0.004, 0.135), (0, -0.006, 0), mat('fr_bg', (0.55, 0.42, 0.26), 0.6), FRAME, bevel=0)
+box('fr_sea', (0.105, 0.0042, 0.045), (0, -0.0062, -0.045), mat('fr_sea', (0.12, 0.3, 0.42), 0.6), FRAME, bevel=0)
+FY = -0.009
+sphere('fn_hair', 0.021, (-0.022, FY, 0.004), HAIR, FRAME, scale=(1, 0.05, 1.3), seg=24)
+sphere('fn_face', 0.0155, (-0.022, FY - 0.001, 0.006), SKIN, FRAME, scale=(1, 0.05, 1.08), seg=24)
+sphere('fn_body', 0.022, (-0.023, FY - 0.0005, -0.043), PJ, FRAME, scale=(1, 0.05, 1.0), seg=24)
+sphere('fa_body', 0.026, (0.022, FY - 0.0005, -0.04), mat('fa_shirt', (0.08, 0.16, 0.3), 0.8), FRAME, scale=(1, 0.05, 1.05), seg=24)
+sphere('fa_hair', 0.0185, (0.022, FY - 0.0008, 0.03), DARK, FRAME, scale=(1, 0.05, 0.95), seg=24)
+sphere('fa_face', 0.017, (0.022, FY - 0.0014, 0.022), SKIN_D, FRAME, scale=(1, 0.05, 1.08), seg=24)
+sphere('fa_beard', 0.0125, (0.022, FY - 0.0018, 0.008), mat('beard', (0.05, 0.03, 0.02), 0.8), FRAME, scale=(1.1, 0.05, 0.42), seg=24)
+for sx_ in (-1, 1):
+    sphere('fn_eye', 0.002, (-0.022 + sx_ * 0.0055, FY - 0.0022, 0.008), DARK, FRAME, scale=(1, 0.3, 1), seg=10)
+    sphere('fa_eye', 0.0021, (0.022 + sx_ * 0.006, FY - 0.0026, 0.026), DARK, FRAME, scale=(1, 0.3, 1), seg=10)
+sphere('fn_smile', 0.004, (-0.022, FY - 0.0022, -0.001), LIP, FRAME, scale=(1.3, 0.3, 0.35), seg=12)
 # the phone lying on the nightstand (first shot only)
 PH_TABLE = empty('ph_table', (0.9, 1.13, 0.556)); PH_TABLE.rotation_euler = (0, 0, R(28))
 box('pt_body', (0.075, 0.155, 0.009), (0, 0, 0), DARK, PH_TABLE, bevel=0.003)
@@ -325,17 +341,18 @@ ZUI = 0.0054
 ui1 = empty('ui1', (0, 0, 0), RP); ui2 = empty('ui2', (0, 0, 0), RP)
 text('3:07', 0.0062, (-0.026, 0.0685, ZUI), UIW, ui1); text('5G', 0.0045, (0.027, 0.0685, ZUI), UIG, ui1)
 cyl('avatar', 0.0125, 0.0006, (0, 0.04, ZUI), UIV, ui1); text('N', 0.012, (0, 0.04, ZUI + 0.0006), UIW, ui1)
-text('You', 0.0105, (0, 0.019, ZUI), UIW, ui1); text('your own number', 0.0046, (0, 0.009, ZUI), UIG, ui1)
-text('Voice message   3:07 AM', 0.0044, (0, -0.004, ZUI), UIG, ui1)
+text('Nora (me)', 0.0092, (0, 0.019, ZUI), UIW, ui1); text('your own number', 0.0046, (0, 0.009, ZUI), UIG, ui1)
+call_txt = text('Incoming call...', 0.0048, (0, -0.004, ZUI), UIGR, ui1)
 BARS = []
 for i in range(28):
     b_ = box('bar', (0.0012, 1, 0.0004), (-0.027 + i * 0.002, -0.026, ZUI), UIW, ui1, bevel=0); BARS.append(b_)
 BARG = []
 for i in range(28):
     b_ = box('barg', (0.0012, 1, 0.0005), (-0.027 + i * 0.002, -0.026, ZUI + 0.0002), UIGR, ui1, bevel=0); BARG.append(b_)
-cyl('playbtn', 0.008, 0.0006, (0, -0.052, ZUI), UIW, ui1)
-box('pause1', (0.0018, 0.007, 0.0004), (-0.002, -0.052, ZUI + 0.0006), DARK, ui1, bevel=0); box('pause2', (0.0018, 0.007, 0.0004), (0.002, -0.052, ZUI + 0.0006), DARK, ui1, bevel=0)
-tcount = text('0:00', 0.0046, (0.024, -0.038, ZUI), UIG, ui1)
+cyl('playbtn', 0.0095, 0.0006, (0.017, -0.05, ZUI), UIGR, ui1); cyl('nobtn', 0.0095, 0.0006, (-0.017, -0.05, ZUI), emit('ui_r', (1.0, 0.15, 0.12), 3.0), ui1)
+
+tcount = text('', 0.0046, (0.024, -0.038, ZUI), UIG, ui1)
+L_key = light_area('L_key', (1.5, 0.7, 1.0), (1.2, 1.12, 0.63), 0.0, (0.55, 0.68, 1.0), 0.5)
 text('3:07', 0.024, (0, 0.04, ZUI), UIW, ui2); text('Thursday', 0.0052, (0, 0.021, ZUI), UIG, ui2)
 card = empty('card', (0, -0.012, 0), ui2)
 box('cardbg', (0.064, 0.026, 0.0005), (0, 0, ZUI), UIC, card, bevel=0)
@@ -361,35 +378,47 @@ def aim(o, loc, target):
     o.location = loc; o.rotation_euler = (Vector(target) - Vector(loc)).to_track_quat('-Z', 'Y').to_euler()
 
 # ---------- the film ----------
+T_A0 = LN['a1']['t1'] + 0.1           # end of the photo shot
+T_FLIP = EV['buzz1'] - 0.45           # the clock turns to 3:07
 T_A = LN['n1']['t0'] - 0.3            # end of the clock shot
-T_PLAY = EV['play'] + 0.1             # she taps play: cut to her screen
-T_C2 = LN['v1']['t0'] + 2.15          # back to her face
-T_D = LN['n3']['t1'] + 0.25           # the warning: slow push on her eyes
+T_C1 = LN['n2']['t0'] - 0.25          # her screen: the caller is herself
+T_PLAY = EV['play']                   # she answers
+T_C2 = LN['n3']['t0'] - 0.12          # her face for the call
+T_B2 = LN['n4']['t0'] - 0.1           # front view when she gets angry
+T_C3 = LN['v1b']['t0'] + 0.1          # close again for the secret
+T_D = LN['v2']['t0'] + 0.2            # the warning: slow push on her eyes
 T_E1 = EV['buzz2'] - 0.05             # the text from Adam
-T_E2 = T_E1 + 1.15                    # wide shot, the car arrives
+T_E2 = T_E1 + 1.25                    # wide shot, the car arrives
 T_CAR = T_E2 + 0.1
+T_E3 = LN['n6']['t0'] - 0.15          # her face in the headlights
+T_E4 = EV['end'] - 0.35               # wide again for the ending
 
 def shot_of(t):
+    if t < T_A0: return 'A0'
     if t < T_A: return 'A'
-    if t < T_PLAY: return 'B'
+    if t < T_C1: return 'B'
     if t < T_C2: return 'C1'
+    if t < T_B2: return 'C2'
+    if t < T_C3: return 'B'
     if t < T_D: return 'C2'
     if t < T_E1: return 'D'
     if t < T_E2: return 'E1'
+    if t < T_E3: return 'E2'
+    if t < T_E4: return 'E3'
     return 'E2'
 
 def pose(t):
     f = min(len(MOUTH) - 1, int(round(t * FPS))); talk = MOUTH[f]
-    sh = shot_of(t); lying = sh == 'A'
-    v1, v2, n3 = LN['v1'], LN['v2'], LN['n3']
+    sh = shot_of(t); lying = sh in ('A0', 'A')
+    v1, v2, n3, vb, n5 = LN['v1'], LN['v2'], LN['n3'], LN['v1b'], LN['n5']
     wake = sm(T_A, T_A + 1.6, t)                                # sleepy eyes opening during her first line
-    right = sm(v1['t0'] + 4.2, v1['t0'] + 4.9, t) * (1 - sm(n3['t1'], n3['t1'] + 0.5, t))   # "I was right both times": she looks up, lost
+    right = sm(vb['t1'] - 1.3, vb['t1'] - 0.6, t) * (1 - sm(n5['t1'], n5['t1'] + 0.5, t))   # "I was right both times": she looks up, lost
     fear = sm(v2['t0'] + 1.0, v2['t0'] + 2.4, t)                # "Tonight is different"
     shock = sm(v2['t1'] - 1.5, v2['t1'] - 0.9, t)               # "don't get in the car"
     turn = over(T_CAR + 0.25, T_CAR + 1.15, t, 1.2)             # she turns to the window
     breath = math.sin(t * 2 * math.pi / (4.2 - 1.6 * fear))
-    clock_txt.data.body = '3:06' if t < 0.95 else '3:07'
-    bsdf(DIG).inputs['Emission Strength'].default_value = 7.0 if not (0.95 <= t < 1.02) else 1.0
+    clock_txt.data.body = '3:06' if t < T_FLIP else '3:07'
+    bsdf(DIG).inputs['Emission Strength'].default_value = 7.0 if not (T_FLIP <= t < T_FLIP + 0.07) else 1.0
     # body
     root.location = (0, 0.78, -0.04 if lying else 0)
     torso.rotation_euler = (R(-70 if lying else (-11 + 5 * sm(T_A, T_A + 1.2, t) + 4 * fear + 1.0 * breath)), R(0), R(8 if lying else -24 * min(1.05, turn)))
@@ -403,14 +432,15 @@ def pose(t):
         head.rotation_euler = (R(hx), R(hy), R(hz))
     # eyes
     blink = 0.0
-    for b0 in (T_A + 0.5, T_A + 2.3, T_A + 3.9, T_C2 + 1.1, T_C2 + 3.6, T_D + 1.4, T_E2 + 0.3):
+    for b0 in (T_A + 0.5, T_A + 2.3, T_C2 + 1.1, T_C2 + 3.6, T_B2 + 0.9, T_C3 + 1.6, T_C3 + 4.4, T_D + 1.4, T_D + 4.6, T_E2 + 0.3, T_E3 + 1.5):
         blink = max(blink, sm(b0, b0 + 0.07, t) * (1 - sm(b0 + 0.1, b0 + 0.22, t)))
     slow = sm(T_A + 0.9, T_A + 1.15, t) * (1 - sm(T_A + 1.3, T_A + 1.7, t))          # one long sleepy blink
     lid = mix(-16, -42, wake) - 12 * right - 10 * fear - 16 * shock
-    lid = 36 if lying and t < 2.2 else (mix(36, -5, sm(2.2, 2.9, t)) if lying else lid)
+    lid = 36 if lying and t < EV['buzz1'] + 0.5 else (mix(36, -5, sm(EV['buzz1'] + 0.5, EV['buzz1'] + 1.1, t)) if lying else lid)
     lid = mix(lid, 36, max(blink, slow))
     lx = (11 - 19 * right - 3 * fear) * (1 - shock) + 3 * shock + 6 * min(1, turn)
     lz = 2 * math.sin(t * 5.1) * (1 - right) * (1 - shock) - 10 * right - 22 * min(1, turn)
+    if sh == 'E3': lx, lz = 2, -5
     for e in EYES:
         e['lid'].rotation_euler = (R(lid), 0, 0)
         e['low'].rotation_euler = (R(80 - 6 * (1 - wake) + 4 * shock), 0, 0)
@@ -457,7 +487,7 @@ def pose(t):
     on_table = 1.0 if (lying and t >= EV['buzz1']) else 0.0
     pulse = 0.75 + 0.25 * (math.sin((t - EV['buzz1']) * 2 * math.pi / 0.55) > -0.3)
     bsdf(SCR_T).inputs['Emission Strength'].default_value = 5.0 * on_table * pulse; L_table.data.energy = 3.0 * on_table * pulse
-    PH_TABLE.location = (0.9 + (0.002 * math.sin(t * 190) if on_table and ((t - EV['buzz1']) % 0.55) < 0.36 and t < EV['buzz1'] + 1.1 else 0), 1.13, 0.556) if lying else (0, 0, -5)
+    PH_TABLE.location = (0.9 + (0.002 * math.sin(t * 190) if on_table and ((t - EV['buzz1']) % 0.55) < 0.36 and ((t - EV['buzz1']) % 1.8) < 1.1 else 0), 1.13, 0.556) if lying else (0, 0, -5)
     if not lying:
         flick = 1.0 + 0.06 * math.sin(t * 9.0) * math.sin(t * 3.1)
         boost = 1.0 + 0.5 * sm(EV['buzz2'], EV['buzz2'] + 0.1, t) * (1 - sm(EV['buzz2'] + 1.0, EV['buzz2'] + 1.6, t))
@@ -472,39 +502,53 @@ def pose(t):
     car_d.energy = 8000 * sm(T_CAR, T_CAR + 0.5, t) * (1 + 0.03 * math.sin(t * 46))
     # camera
     cam_d.sensor_width = 36
-    if sh == 'A':
-        k = sm(0, T_A, t)
+    L_key.data.energy = 0
+    if sh == 'A0':
+        k = sm(0, T_A0, t)
+        aim(cam, (0.99 - 0.05 * k, 0.72 + 0.14 * k, 0.76), (0.87, 1.4, 0.64)); cam_d.lens = 70; cam_d.dof.aperture_fstop = 2.0
+        cam_d.dof.focus_distance = (Vector((0.87, 1.39, 0.635)) - cam.location).length
+        aim(L_key, (1.1, 0.6, 1.2), (0.87, 1.4, 0.63)); L_key.data.energy = 2.6
+    elif sh == 'A':
+        k = sm(T_A0, T_A, t)
         aim(cam, (1.72 - 0.06 * k, 0.22 + 0.05 * k, 0.84), (0.98, 1.2, 0.6)); cam_d.lens = 44; cam_d.dof.aperture_fstop = 2.0
         cam_d.dof.focus_distance = (Vector((1.06, 1.26, 0.62)) - cam.location).length
     elif sh == 'B':
-        k = sm(T_A, T_PLAY, t)
+        k = sm(T_A, T_C1, t) if t < T_C1 else 1.0 + 0.3 * sm(T_B2, T_C3, t)
         aim(cam, (0.3 - 0.05 * k, -1.05 + 0.2 * k, 1.1), face + Vector((0, 0, -0.1))); cam_d.lens = 56; cam_d.dof.aperture_fstop = 2.2
         cam_d.dof.focus_distance = (eye - cam.location).length
     elif sh in ('C1', 'E1'):
-        t0 = T_PLAY if sh == 'C1' else T_E1; k = sm(t0, t0 + 2.4, t)
+        t0 = T_C1 if sh == 'C1' else T_E1; k = sm(t0, t0 + 2.4, t)
         ui1.location = (0, 0, 0) if sh == 'C1' else (0, 0, -3); ui2.location = (0, 0, 0) if sh == 'E1' else (0, 0, -3)
         shake = 0.0014 * math.sin(t * 200) if (sh == 'E1' and ((t - EV['buzz2']) % 0.55) < 0.36 and t < EV['buzz2'] + 1.0) else 0
         RP.location = (shake, 0, 0.02); RP.rotation_euler = (R(3), R(-4), R(-7))
         aim(cam, (30.012, -0.045 + 0.01 * k, 0.262 - 0.02 * k), (30.0, 0.0, 0.02)); cam_d.lens = 50; cam_d.dof.aperture_fstop = 2.8
         cam_d.dof.focus_distance = (Vector((30, 0, 0.02)) - cam.location).length
         if sh == 'C1':
-            played = (t - LN['v1']['t0']) / 5.8
-            for i, (b_, g_) in enumerate(zip(BARS, BARG)):
-                h = 0.0025 + 0.011 * abs(math.sin(i * 1.7) * math.sin(i * 0.45 + 1.0))
-                live_ = 1 + 0.5 * math.sin(t * 13 + i) if abs(i / 28 - played) < 0.05 else 1
-                b_.scale = (1, h * live_, 1); g_.scale = (1, h * live_, 1) if i / 28 <= played else (1, 0.00001, 1)
-            tcount.data.body = '0:%02d' % max(0, int(t - LN['v1']['t0']))
+            on = t >= T_PLAY
+            for b_, g_ in zip(BARS, BARG): b_.scale = (1, 0.00001, 1); g_.scale = (1, 0.00001, 1)
+            call_txt.data.body = 'Connected  0:00' if on else 'Incoming call...'
+            ring = 1 + 0.12 * math.sin(t * 2 * math.pi * 2.2) if not on else 1.25 * (1 - 0.2 * sm(T_PLAY, T_PLAY + 0.15, t))
+            bpy.data.objects['playbtn'].scale = (ring, ring, 1)
+            shake = 0.0012 * math.sin(t * 200) if (not on and ((t - EV['buzz1']) % 1.8) < 1.1 and ((t - EV['buzz1']) % 0.55) < 0.36) else 0
+            RP.location = (shake, 0, 0.02)
         else:
             s_ = over(EV['buzz2'], EV['buzz2'] + 0.35, t, 1.4)
             card.location = (0, mix(0.1, -0.012, s_), 0)
     elif sh == 'C2':
-        k = sm(T_C2, T_D, t)
-        aim(cam, (-0.72 + 0.06 * k, -0.28 + 0.06 * k, 1.25), face + Vector((0.0, 0, -0.01))); cam_d.lens = 56; cam_d.dof.aperture_fstop = 2.0
+        k = sm(T_C2, T_D, t) + (0.5 if t >= T_C3 else 0)
+        aim(cam, (-0.72 + 0.06 * k, -0.28 + 0.06 * k, 1.25), face + Vector((-0.075, 0.055, 0.0))); cam_d.lens = 50; cam_d.dof.aperture_fstop = 2.0
         cam_d.dof.focus_distance = (eye - cam.location).length
     elif sh == 'D':
         k = sm(T_D, T_E1, t)
         aim(cam, (0.05 - 0.03 * k, mix(-0.85, -0.42, k), 1.3 - 0.03 * k), face + Vector((0, 0, 0.0))); cam_d.lens = 72; cam_d.dof.aperture_fstop = 2.0
         cam_d.dof.focus_distance = (eye - cam.location).length
+    elif sh == 'E3':
+        k = sm(T_E3, T_E4, t)
+        fw = HM.to_3x3() @ Vector((0, -1, 0)); sd = HM.to_3x3() @ Vector((1, 0, 0))
+        cp = face + fw * (1.0 - 0.08 * k) + sd * 0.12 + Vector((0, 0, 0.02))
+        aim(cam, cp, face + Vector((0, 0, -0.01))); cam_d.lens = 62; cam_d.dof.aperture_fstop = 2.0
+        cam_d.dof.focus_distance = (eye - cam.location).length
+        aim(L_key, face + fw * 1.4 - sd * 0.5 + Vector((0, 0, 0.5)), face); L_key.data.energy = 9.0 * (1 + 0.03 * math.sin(t * 46))
     else:
         k = sm(T_E2, DUR, t)
         aim(cam, (0.62 - 0.07 * k, -2.25 + 0.3 * k, 1.22), (-0.18, 0.95, 1.2)); cam_d.lens = 30; cam_d.dof.aperture_fstop = 3.5

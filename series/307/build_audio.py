@@ -27,14 +27,14 @@ for L in script['lines']:
     if L.get('gain'): s = s * L['gain']
     lines.append(dict(id=L['id'], who=L['who'], text=L['text'], t0=round(t_cur, 3), t1=round(t_cur + s.size / SR, 3))); clips.append((t_cur, s, L['who']))
     t_cur += s.size / SR
-D = round(t_cur + 1.1, 2); N = int(D * SR); t = np.arange(N) / SR
+D = round(t_cur + 1.6, 2); N = int(D * SR); t = np.arange(N) / SR
 voice = np.zeros(N); live = np.zeros(N)
 for t0, s, who in clips:
     a = int(t0 * SR); voice[a:a + s.size] += s[:N - a]
     if who == 'NORA': live[a:a + s.size] += s[:N - a]
 ev = {}
 def at(i): return next(l for l in lines if l['id'] == i)
-ev['buzz1'] = script['buzz1']; ev['play'] = at('v1')['t0'] - 0.5; ev['buzz2'] = at('v2')['t1'] + 0.75; ev['lights'] = ev['buzz2'] + 0.55; ev['horn'] = ev['lights'] + 0.75; ev['end'] = at('end')['t0'] - 0.25
+ev['buzz1'] = script['buzz1']; ev['play'] = at(script.get('play_at', 'v1'))['t0'] - 0.5; ev['buzz2'] = at('v2')['t1'] + 0.75; ev['lights'] = ev['buzz2'] + 0.55; ev['horn'] = ev['lights'] + 0.75; ev['end'] = at('end')['t0'] - script.get('end_lead', 0.25)
 def env(a, b, f=0.02): return np.clip((t - a) / f, 0, 1) * np.clip((b - t) / f, 0, 1)
 def buzz(t0):
     y = np.zeros(N)
@@ -49,8 +49,16 @@ hit = np.sin(2 * np.pi * 43 * t) * np.exp(-np.clip(t - v2['t1'] - 0.1, 0, None) 
 click = bp(rng.standard_normal(N), 1500, 5000) * env(ev['play'], ev['play'] + 0.03, 0.004) * 0.25
 saw = lambda f: 2 * ((f * t) % 1) - 1
 horn = lp((saw(415) + saw(523)) * env(ev['horn'], ev['horn'] + 0.42, 0.03) + (saw(415) + saw(523)) * env(ev['horn'] + 0.6, ev['horn'] + 0.82, 0.03), 1400) * 0.055
-engine = lp(rng.standard_normal(N), 110) * (1 + 0.5 * np.sin(2 * np.pi * 23 * t)) * 0.33 * np.clip((t - ev['lights']) / 1.2, 0, 1) * np.clip((D - t) / 0.6, 0, 1)
-fx = room + pad + tense + hit + click + buzz(ev['buzz1']) + buzz(ev['buzz2']) + horn + engine
+engine = lp(rng.standard_normal(N), 110) * (1 + 0.5 * np.sin(2 * np.pi * 23 * t)) * 0.33 * np.clip((t - ev['lights']) / 1.2, 0, 1) * np.clip((ev['end'] - t) / 0.5, 0, 1)
+# smooth ending: a rising sound, a deep soft boom, then a calm held chord under the last words
+E0 = ev['end']
+ph = 2 * np.pi * np.cumsum(180 + 520 * np.clip((t - (E0 - 1.8)) / 1.8, 0, 1) ** 2) / SR
+riser = (bp(rng.standard_normal(N), 500, 4000) * 0.05 + np.sin(ph) * 0.02) * np.clip((t - (E0 - 1.8)) / 1.8, 0, 1) ** 2 * (t < E0)
+dt_ = np.clip(t - E0, 0, None)
+boom = (np.sin(2 * np.pi * (38 + 30 * np.exp(-dt_ * 9)) * dt_) * np.exp(-dt_ * 1.3) * 0.6 + lp(rng.standard_normal(N), 700) * np.exp(-dt_ * 5) * 0.12) * (t >= E0)
+outro = sum(np.sin(2 * np.pi * f * t) for f in (110.0, 164.8, 220.0, 329.6)) * 0.016 * np.clip((t - E0) / 0.8, 0, 1) * np.clip((D - t) / 1.2, 0, 1)
+ring = sum(buzz(ev['buzz1'] + 1.8 * i) * (1.0 if i == 0 else 0.55) for i in range(8) if ev['buzz1'] + 1.8 * i + 0.9 < ev['play']) if script.get('ringing') else buzz(ev['buzz1'])
+fx = riser + boom + outro + room + pad + tense + hit + click + ring + buzz(ev['buzz2']) + horn + engine
 mixm = voice * 1.0 + fx
 mixm *= np.clip(t / 0.25, 0, 1) * np.clip((D - t) / 0.5, 0, 1)
 meter = pyln.Meter(SR); mixm = mixm * 10 ** ((-15.0 - meter.integrated_loudness(mixm)) / 20); mixm = np.tanh(mixm * 1.05) / 1.05
