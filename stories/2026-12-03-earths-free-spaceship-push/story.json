@@ -1,0 +1,234 @@
+{
+ "title": "Earth's Free Push",
+ "slug": "2026-12-03-earths-free-spaceship-push",
+ "series": "WHAT IF?",
+ "caption": "A NASA spaceship just used our planet like a slingshot. 🚀 Europa Clipper swung past Earth today on its way to a icy moon of Jupiter. Would you wave at it?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#whatif",
+  "#facts",
+  "#didyouknow",
+  "#usa",
+  "#nasa",
+  "#europaclipper",
+  "#space",
+  "#jupiter"
+ ],
+ "sources": [
+  {
+   "title": "Europa Clipper Earth Flyby - NASA Science",
+   "url": "https://science.nasa.gov/mission/europa-clipper/earth-flyby/"
+  },
+  {
+   "title": "NASA's Europa Clipper slingshots around Earth today on its way to the Jupiter system - Space.com",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system"
+  },
+  {
+   "title": "NASA's Europa Clipper Flies Past Earth Today for Its Final Gravity Assist - Technology.org",
+   "url": "https://www.technology.org/2026/12/03/europa-clipper-earth-flyby-final-gravity-assist-jupiter/"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#c68642",
+   "hair": "#1b1b1b",
+   "cloth": "#3b6fb6",
+   "style": "cap"
+  },
+  "B": {
+   "skin": "#f1c9a5",
+   "hair": "#8a4b2a",
+   "cloth": "#b33f62",
+   "style": "long",
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "What if Earth gave a spaceship a free push?",
+    "Today, it did."
+   ],
+   "bg": "space",
+   "title": [
+    "WHAT IF EARTH GAVE",
+    "A SPACESHIP A PUSH?"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "float",
+    "thing": "🛰️",
+    "thingDo": "zoom",
+    "cue": "Today",
+    "then": "cheer",
+    "thingThen": "fly",
+    "expr": "wow",
+    "say": "Free push!"
+   },
+   "emojis": [
+    "🌍",
+    "✨"
+   ]
+  },
+  {
+   "lines": [
+    "NASA's Europa Clipper swung past Earth today.",
+    "It came within 2,000 miles."
+   ],
+   "bg": "map",
+   "title": [
+    "EUROPA CLIPPER",
+    "FLEW BY EARTH"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 2000,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " MI",
+    "label": "above Earth at closest pass",
+    "cue": "2,000",
+    "char": "B",
+    "emoji": "🌍"
+   },
+   "tag": {
+    "text": "NEARLY 10X HIGHER THAN ISS",
+    "cue": "miles"
+   }
+  },
+  {
+   "lines": [
+    "Earth's gravity pulls it in.",
+    "Then the ship curves around and shoots out faster.",
+    "That saves fuel."
+   ],
+   "bg": "rays",
+   "title": [
+    "HOW A GRAVITY",
+    "ASSIST WORKS"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "Pulled in",
+      "emoji": "🌍",
+      "cue": "pulls"
+     },
+     {
+      "text": "Curves around",
+      "emoji": "🌀",
+      "cue": "curves"
+     },
+     {
+      "text": "Shoots out faster",
+      "emoji": "🚀",
+      "cue": "shoots"
+     }
+    ],
+    "char": "A"
+   },
+   "tag": {
+    "text": "FREE SPEED, LESS FUEL",
+    "cue": "fuel"
+   }
+  },
+  {
+   "lines": [
+    "Its whole trip to Jupiter is 1.8 billion miles."
+   ],
+   "bg": "night",
+   "title": [
+    "NEXT STOP:",
+    "JUPITER"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "walk",
+    "thing": "🛰️",
+    "thingDo": "zoom",
+    "cue": "1.8",
+    "then": "point",
+    "thingThen": "zoom",
+    "reveal": "🪐",
+    "expr": "wow",
+    "say": "So far!"
+   },
+   "tag": {
+    "text": "1.8 BILLION MILE TRIP",
+    "cue": "billion"
+   }
+  },
+  {
+   "lines": [
+    "The goal is Jupiter's icy moon, Europa.",
+    "Scientists want to know if places under its ice could support life."
+   ],
+   "bg": "lab",
+   "title": [
+    "WHY GO TO EUROPA?",
+    "LOOK UNDER THE ICE"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "look",
+    "thing": "🧊",
+    "thingDo": "float",
+    "cue": "ice",
+    "then": "think",
+    "thingThen": "shake",
+    "reveal": "🌊",
+    "expr": "wow",
+    "say": "Hidden ocean?"
+   },
+   "emojis": [
+    "🧊",
+    "🔭"
+   ]
+  },
+  {
+   "lines": [
+    "It arrives in April 2030.",
+    "Would you wave goodbye, or ask to ride along?"
+   ],
+   "bg": "night",
+   "title": [
+    "WOULD YOU RIDE",
+    "ALONG?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "happy",
+     "say": "Wave goodbye?"
+    },
+    "right": {
+     "emoji": "🛰️",
+     "say": "Ride along?"
+    }
+   },
+   "tag": {
+    "text": "ARRIVES APRIL 2030",
+    "cue": "2030"
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-03",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 59066,
+  "output_tokens": 6216,
+  "searches": 3,
+  "estimated_cost_usd": 0.21
+ }
+}
