@@ -1,0 +1,27 @@
+name: Voice acting test (free model)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install the free voice model
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts soundfile
+      - name: Make the test lines
+        run: |
+          mkdir out && python series/voices/acting_test.py out
+          for f in out/*.wav; do ffmpeg -loglevel error -i "$f" -c:a aac -b:a 160k "${f%.wav}.m4a"; done; ls -la out
+      - name: Publish the test files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "voice-test-$(date +%m%d-%H%M)" out/*.m4a out/*.wav --prerelease --title "Voice acting test" --notes "Free model test (Chatterbox, MIT). Not for posting."
