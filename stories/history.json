@@ -64,5 +64,11 @@
   "title": "Toyota Said No",
   "slug": "2026-12-02-toyota-said-no-honda",
   "cost_usd": 0.144
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Your 3 PM Coffee",
+  "slug": "2026-12-03-coffee-sleep-cutoff",
+  "cost_usd": 0.22
  }
 ]

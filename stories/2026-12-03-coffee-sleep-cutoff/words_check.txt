@@ -1,0 +1,5 @@
+script words (after splitting hyphens): 92 matched: 88
+  replace  script: pm                                 heard: p m
+  replace  script: pm                                 heard: p m
+  replace  script: pm                                 heard: p m
+  replace  script: onceyouwonder                      heard: once you wonder

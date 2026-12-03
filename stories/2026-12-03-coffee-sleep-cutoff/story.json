@@ -1,0 +1,225 @@
+{
+ "title": "Your 3 PM Coffee",
+ "slug": "2026-12-03-coffee-sleep-cutoff",
+ "series": "GOOD TO KNOW",
+ "caption": "Your 3 PM coffee may still be at work when you go to bed. ☕ In one small sleep study, caffeine 6 hours before bedtime cut sleep by more than an hour, and people did not feel it. What time is your last coffee?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#facts",
+  "#didyouknow",
+  "#usa",
+  "#sleep",
+  "#caffeine",
+  "#coffee",
+  "#sleeptips"
+ ],
+ "sources": [
+  {
+   "title": "Late afternoon, early evening caffeine can disrupt sleep at night (ScienceDaily, American Academy of Sleep Medicine)",
+   "url": "https://www.sciencedaily.com/releases/2013/11/131114155838.htm"
+  },
+  {
+   "title": "Caffeine Effects on Sleep Taken 0, 3, or 6 Hours before Going to Bed (Journal of Clinical Sleep Medicine)",
+   "url": "https://jcsm.aasm.org/doi/abs/10.5664/jcsm.3170"
+  },
+  {
+   "title": "Caffeine may harm sleep 6 hours before bedtime (CBC)",
+   "url": "https://www.cbc.ca/news/health/caffeine-may-harm-sleep-6-hours-before-bedtime-1.2426901"
+  },
+  {
+   "title": "How Long Does it Take for Caffeine to Wear Off? (Sleep Foundation)",
+   "url": "https://www.sleepfoundation.org/nutrition/how-long-does-it-take-caffeine-to-wear-off"
+  },
+  {
+   "title": "Caffeine and Sleep: When to Stop (Curate Health)",
+   "url": "https://curatehealth.co.uk/health-hub/general-health/caffeine-and-sleep"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#f1c9a5",
+   "hair": "#6b3e26",
+   "cloth": "#4a6fa5",
+   "style": "short"
+  },
+  "B": {
+   "skin": "#a8693f",
+   "hair": "#1c1714",
+   "cloth": "#d1495b",
+   "style": "hood",
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "You drink coffee at 3 PM.",
+    "Then you sleep just fine."
+   ],
+   "bg": "city",
+   "title": [
+    "COFFEE AT 3 PM?"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "eat",
+    "hold": "☕",
+    "thing": "☕",
+    "thingDo": "float",
+    "cue": "sleep",
+    "then": "sleep",
+    "expr": "smirk",
+    "say": "Easy sleep"
+   },
+   "emojis": [
+    "☕",
+    "😴"
+   ]
+  },
+  {
+   "lines": [
+    "In one study, people took 400 milligrams of caffeine, 6 hours before bed.",
+    "They lost over 1 hour of sleep."
+   ],
+   "bg": "night",
+   "title": [
+    "6 HOURS BEFORE BED"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 1,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "H+",
+    "label": "of sleep lost",
+    "cue": "1",
+    "char": "B",
+    "emoji": "🌙"
+   },
+   "tag": {
+    "text": "SLEEP CUT BY CAFFEINE",
+    "cue": "sleep"
+   }
+  },
+  {
+   "lines": [
+    "It was small, just 12 adults.",
+    "Sleep was measured.",
+    "At 6 hours, they did not notice."
+   ],
+   "bg": "room",
+   "title": [
+    "YOU WON'T FEEL IT"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "sleep",
+    "thing": "📉",
+    "thingDo": "sink",
+    "cue": "measured",
+    "then": "think",
+    "reveal": "📊",
+    "expr": "worried",
+    "say": "Not noticed"
+   },
+   "tag": {
+    "text": "THEY DID NOT NOTICE",
+    "cue": "notice"
+   }
+  },
+  {
+   "lines": [
+    "Caffeine leaves slowly. Half is gone in about 5 hours.",
+    "So 100 at 4 PM is still about 50 at 9 PM."
+   ],
+   "bg": "body",
+   "title": [
+    "IT LEAVES SLOWLY"
+   ],
+   "badge": "REAL",
+   "layout": "versus",
+   "versus": {
+    "a": {
+     "label": "Drink at 4 PM",
+     "value": 100,
+     "emoji": "☕",
+     "cue": "100"
+    },
+    "b": {
+     "label": "Left at 9 PM",
+     "value": 50,
+     "emoji": "⏳",
+     "cue": "50"
+    },
+    "unit": "MG",
+    "char": "A"
+   },
+   "tag": {
+    "text": "HALF IS STILL THERE",
+    "cue": "9"
+   }
+  },
+  {
+   "lines": [
+    "Try this. Stop caffeine 8 hours before bed.",
+    "Bed at 11? Last coffee at 3."
+   ],
+   "bg": "rays",
+   "title": [
+    "THE 8 HOUR RULE"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "point",
+    "thing": "⏰",
+    "thingDo": "spin",
+    "cue": "8",
+    "then": "cheer",
+    "reveal": "😴",
+    "expr": "happy",
+    "say": "Stop early"
+   },
+   "tag": {
+    "text": "COFFEE STOP: 8 H BEFORE BED",
+    "cue": "3"
+   }
+  },
+  {
+   "lines": [
+    "What time is your last coffee?"
+   ],
+   "bg": "night",
+   "title": [
+    "YOUR TURN"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "B",
+     "expr": "smirk",
+     "say": "Mine is 3 PM"
+    },
+    "right": {
+     "emoji": "☕",
+     "say": "Tell me!"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-03",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 64508,
+  "output_tokens": 6073,
+  "searches": 3,
+  "estimated_cost_usd": 0.22
+ }
+}
