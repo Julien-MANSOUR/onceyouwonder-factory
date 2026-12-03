@@ -1,0 +1,31 @@
+name: Voice lines for one part (free acting model)
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: 'acting script of the part'
+        default: 'series/307/ep2/acting.json'
+      name:
+        description: 'name of the result'
+        default: '307_part02'
+permissions:
+  contents: write
+jobs:
+  lines:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install the free voice model
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts soundfile
+      - name: Make the lines
+        run: mkdir out && python series/voices/make_lines.py "${{ inputs.script }}" out && (cd out && zip -q ../lines.zip *.wav)
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "voices-${{ inputs.name }}-$(date +%m%d-%H%M)" lines.zip --prerelease --title "Voice lines ${{ inputs.name }}" --notes "Free model (Chatterbox Turbo, MIT). Working files, not for posting."

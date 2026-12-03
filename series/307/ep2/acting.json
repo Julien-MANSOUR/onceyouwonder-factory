@@ -1,0 +1,22 @@
+{"part": 2, "title": "THE CAR",
+ "where": "Night, the street in front of Nora's building. Adam's car, engine running, headlights on. Nora stays in the doorway in her pajama top and a coat.",
+ "lines": [
+  {"id": "d1", "who": "ADAM", "ref": "adam_ref", "feeling": "warm, happy, a little too cheerful", "wants": "to get her into the car fast, without her asking questions",
+   "text": "Surprise! I drove nine hours to see you. Come on, get in.", "say": "Surprise! [laugh] I drove nine hours to see you. Come on, get in."},
+  {"id": "n1", "who": "NORA", "ref": "nora_ref", "feeling": "scared, trying to sound normal", "wants": "to buy time and understand why he is here",
+   "text": "You said you were in Chicago till Friday.", "say": "You... you said you were in Chicago till Friday."},
+  {"id": "d2", "who": "ADAM", "ref": "adam_ref", "feeling": "playful, in love, but pushing", "wants": "to make her feel silly for doubting him",
+   "text": "I left early. I missed you. Get in, it's freezing.", "say": "I left early. [chuckle] I missed you. Get in, it's freezing."},
+  {"id": "n2", "who": "NORA", "ref": "nora_ref", "feeling": "nervous, stalling", "wants": "to get him out of the car and upstairs instead",
+   "text": "I'm not even dressed. Let's just go upstairs.", "say": "I'm... I'm not even dressed. Let's just go upstairs, okay?"},
+  {"id": "d3", "who": "ADAM", "ref": "adam_ref", "feeling": "the smile is gone, low and hard", "wants": "to order her",
+   "text": "Nora. Get in the car.", "say": "Nora. Get in the car."},
+  {"id": "n3", "who": "NORA", "ref": "nora_ref", "feeling": "terrified but firm, almost a whisper", "wants": "to refuse",
+   "text": "No.", "say": "[gasp] No."},
+  {"id": "d4", "who": "ADAM", "ref": "adam_ref", "feeling": "cold, quiet, dangerous", "wants": "to know who warned her",
+   "text": "Who told you?", "say": "Who told you?"},
+  {"id": "n4", "who": "NORA", "ref": "nora_ref", "feeling": "shocked", "wants": "nothing, she just understands the call was real",
+   "text": "What?", "say": "What?"},
+  {"id": "v1", "who": "VOICE", "ref": "nora_ref", "feeling": "relieved, out of breath, then afraid", "wants": "to warn her that it is not over",
+   "text": "Good. You didn't get in. But now he knows about me.", "say": "[sigh] Good. You didn't get in. But now... now he knows about me."}
+ ]}
