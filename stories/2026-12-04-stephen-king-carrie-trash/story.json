@@ -1,0 +1,229 @@
+{
+ "title": "Trash, Then 30 Nos",
+ "slug": "2026-12-04-stephen-king-carrie-trash",
+ "series": "TRUE STORY",
+ "caption": "You write 3 pages, hate them, and throw them away. Stephen King did that with Carrie, the book that started his career. Then 30 publishers said no, and one said yes. What is the last thing you almost quit? 🗑️",
+ "hashtags": [
+  "#onceyouwonder",
+  "#story",
+  "#success",
+  "#usa",
+  "#didyouknow",
+  "#stephenking",
+  "#carrie",
+  "#writers",
+  "#horror"
+ ],
+ "sources": [
+  {
+   "title": "Stephen King's Carrie Rejected 30 Times Before Becoming a Classic - Parade",
+   "url": "https://parade.com/news/stephen-king-carrie-thrown-in-trash-before-bestseller"
+  },
+  {
+   "title": "Stephen King Threw the First 3 Pages of Carrie in the Trash - Parade",
+   "url": "https://parade.com/entertainment/stephen-king-carrie-threw-pages-trash-1973-wife-tabitha-saved-sold-million-copies"
+  },
+  {
+   "title": "How Stephen King's Wife Saved Carrie and Helped Launch His Career - Mental Floss",
+   "url": "https://www.mentalfloss.com/article/53235/how-stephen-kings-wife-saved-carrie-and-launched-his-career"
+  },
+  {
+   "title": "Stephen King's iconic horror Carrie was almost never published until his wife saved it - UNILAD",
+   "url": "https://www.unilad.com/film-and-tv/stephen-king-carrie-saved-by-wife-027797-20261008"
+  }
+ ],
+ "cast": {
+  "A": {
+   "name": "Stephen King",
+   "skin": "#e2b48c",
+   "hair": "#8a8a8a",
+   "cloth": "#2f4a6b",
+   "style": "short",
+   "glasses": true
+  },
+  "B": {
+   "skin": "#8d5a3c",
+   "hair": "#17130f",
+   "cloth": "#c9772e",
+   "style": "hood"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "You write 3 pages. You hate them.",
+    "So you throw them away."
+   ],
+   "bg": "rays",
+   "title": [
+    "YOU QUIT",
+    "AT PAGE 3?"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "🗑️",
+    "char": "B",
+    "expr": "worried",
+    "cue": "throw"
+   }
+  },
+  {
+   "lines": [
+    "This is real. Stephen King did it with Carrie.",
+    "He was a teacher living in a trailer."
+   ],
+   "bg": "night",
+   "title": [
+    "STEPHEN KING",
+    "BEFORE FAME"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "type",
+    "thing": "🗑️",
+    "thingDo": "shake",
+    "cue": "trailer",
+    "then": "think",
+    "expr": "worried"
+   },
+   "emojis": [
+    "📝"
+   ]
+  },
+  {
+   "lines": [
+    "His wife found the pages.",
+    "She told him to keep going."
+   ],
+   "bg": "room",
+   "title": [
+    "HIS WIFE",
+    "SAVED THE PAGES"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "think",
+    "cue": "pages",
+    "then": "type",
+    "reveal": "📄",
+    "expr": "calm"
+   }
+  },
+  {
+   "lines": [
+    "He finished. Then 30 publishers said no."
+   ],
+   "bg": "lab",
+   "title": [
+    "THEN CAME",
+    "THE NOS"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 30,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " NOS",
+    "label": "publishers turned it down",
+    "cue": "30",
+    "char": "B",
+    "emoji": "❌"
+   },
+   "tag": {
+    "text": "30 DOORS CLOSED",
+    "cue": "no"
+   }
+  },
+  {
+   "lines": [
+    "One said yes, for 2,500 dollars.",
+    "Then the paperback rights sold for 400,000 dollars."
+   ],
+   "bg": "city",
+   "title": [
+    "ONE SAID YES"
+   ],
+   "badge": "REAL",
+   "layout": "versus",
+   "versus": {
+    "a": {
+     "label": "Book advance",
+     "value": 2500,
+     "emoji": "📘",
+     "cue": "yes"
+    },
+    "b": {
+     "label": "Paperback rights",
+     "value": 400000,
+     "emoji": "💰",
+     "cue": "paperback"
+    },
+    "unit": "DOLLARS",
+    "char": "B"
+   }
+  },
+  {
+   "lines": [
+    "King used half to pay his debts.",
+    "He quit teaching that week."
+   ],
+   "bg": "rays",
+   "title": [
+    "THE TRASH BOOK",
+    "CHANGED HIS LIFE"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "cheer",
+    "thing": "📚",
+    "thingDo": "rise",
+    "cue": "quit",
+    "then": "walk",
+    "reveal": "🎉",
+    "expr": "happy"
+   },
+   "tag": {
+    "text": "FROM TRASH TO BESTSELLER",
+    "cue": "half"
+   }
+  },
+  {
+   "lines": [
+    "What was the last thing you almost quit?"
+   ],
+   "bg": "night",
+   "title": [
+    "WOULD YOU",
+    "HAVE KEPT GOING?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "emoji": "🗑️",
+     "say": "Throw it?"
+    },
+    "right": {
+     "emoji": "📖",
+     "say": "Finish it?"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-04",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 20900,
+  "output_tokens": 5182,
+  "searches": 1,
+  "estimated_cost_usd": 0.104
+ }
+}
