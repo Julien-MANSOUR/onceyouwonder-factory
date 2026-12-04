@@ -1,0 +1,220 @@
+{
+ "title": "Study, Then Sleep",
+ "slug": "2026-12-04-study-then-sleep-memory",
+ "series": "GOOD TO KNOW",
+ "caption": "You can study for hours and still lose it if you skip sleep. 📚 Research shows your brain locks in new facts while you sleep, so a late night can undo your effort. Do you study late at night or early in the day?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#facts",
+  "#didyouknow",
+  "#usa",
+  "#sleep",
+  "#studytips",
+  "#memory",
+  "#brain"
+ ],
+ "sources": [
+  {
+   "title": "Sleep and Health - CDC",
+   "url": "https://www.cdc.gov/healthy-schools/sleep/index.html"
+  },
+  {
+   "title": "Sleep after learning aids memory recall - PMC - NIH",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10807868/"
+  },
+  {
+   "title": "Sleep Deprivation and Memory: Meta-Analytic Reviews of Studies on Sleep Deprivation Before and After Learning - PMC",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8893218/"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#c68642",
+   "hair": "#1b1b1b",
+   "cloth": "#5b6dd6",
+   "style": "hood"
+  },
+  "B": {
+   "skin": "#f1c9a5",
+   "hair": "#7a3b1e",
+   "cloth": "#d9534f",
+   "style": "short",
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "Imagine you study for a big test.",
+    "Then you stay up until 3 AM."
+   ],
+   "bg": "room",
+   "title": [
+    "STUDY FOR A TEST?",
+    "THEN STAY UP?"
+   ],
+   "badge": null,
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "think",
+    "hold": "📚",
+    "cue": "3",
+    "then": "sleep",
+    "expr": "worried",
+    "say": "Oh no"
+   },
+   "emojis": [
+    "📚",
+    "🌙"
+   ]
+  },
+  {
+   "lines": [
+    "Research shows sleep helps your brain lock in new facts.",
+    "It replays what you learned."
+   ],
+   "bg": "night",
+   "title": [
+    "SLEEP SAVES",
+    "YOUR MEMORY"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "sleep",
+    "thing": "🧠",
+    "thingDo": "float",
+    "cue": "replays",
+    "thingThen": "spin",
+    "reveal": "💡",
+    "expr": "calm"
+   },
+   "tag": {
+    "text": "SLEEP LOCKS IT IN",
+    "cue": "sleep"
+   },
+   "emojis": [
+    "💤"
+   ]
+  },
+  {
+   "lines": [
+    "The CDC says teens need 8 to 10 hours.",
+    "Yet 75% of students fall short."
+   ],
+   "bg": "map",
+   "title": [
+    "TEENS NEED",
+    "8 TO 10 HOURS"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 75,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "%",
+    "label": "of US students sleep too little",
+    "cue": "75%",
+    "char": "B",
+    "emoji": "😴"
+   },
+   "tag": {
+    "text": "MOST TEENS FALL SHORT",
+    "cue": "short"
+   }
+  },
+  {
+   "lines": [
+    "In one study, high school students learned new words.",
+    "They remembered more when sleep came soon after."
+   ],
+   "bg": "lab",
+   "title": [
+    "ONE STUDY",
+    "HIGH SCHOOLERS"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "look",
+    "hold": "📖",
+    "cue": "remembered",
+    "then": "cheer",
+    "reveal": "💯",
+    "expr": "wow",
+    "say": "Got it"
+   },
+   "tag": {
+    "text": "SLEEP SOON AFTER",
+    "cue": "soon"
+   }
+  },
+  {
+   "lines": [
+    "So try this tonight.",
+    "Study first, then sleep.",
+    "Give your brain a full night."
+   ],
+   "bg": "rays",
+   "title": [
+    "TRY THIS TONIGHT"
+   ],
+   "badge": null,
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "Study first",
+      "emoji": "📝",
+      "cue": "Study"
+     },
+     {
+      "text": "Then sleep",
+      "emoji": "😴",
+      "cue": "sleep"
+     },
+     {
+      "text": "A full night",
+      "emoji": "🌙",
+      "cue": "night"
+     }
+    ],
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "How many hours did you sleep last night?"
+   ],
+   "bg": "room",
+   "title": [
+    "YOUR TURN"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "B",
+     "expr": "happy",
+     "say": "Be honest!"
+    },
+    "right": {
+     "emoji": "😴",
+     "say": "How long?"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-04",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 28649,
+  "output_tokens": 5279,
+  "searches": 2,
+  "estimated_cost_usd": 0.13
+ }
+}
