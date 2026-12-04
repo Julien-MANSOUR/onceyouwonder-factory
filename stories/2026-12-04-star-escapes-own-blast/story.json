@@ -1,0 +1,254 @@
+{
+ "title": "Thrown Out By A Blast",
+ "slug": "2026-12-04-star-escapes-own-blast",
+ "series": "WHAT IF?",
+ "caption": "What if an explosion threw you out of your own home? 💥 Astronomers just found a dead star doing 1,400 kilometers per second after its own blast kicked it out. Would you ride it?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#whatif",
+  "#facts",
+  "#didyouknow",
+  "#space",
+  "#neutronstar",
+  "#astronomy"
+ ],
+ "sources": [
+  {
+   "title": "Runaway pulsar escapes the remnant of its own supernova (Phys.org)",
+   "url": "https://phys.org/news/2026-11-runaway-pulsar-remnant-supernova.html"
+  },
+  {
+   "title": "Scientists Found a Neutron Star Moving at 870 Miles per Second (The Daily Galaxy)",
+   "url": "https://dailygalaxy.com/2026/12/fast-neutron-star-escapes-supernova/"
+  },
+  {
+   "title": "Moon Facts (NASA Science)",
+   "url": "https://science.nasa.gov/moon/facts/"
+  },
+  {
+   "title": "Earth's Moon (Las Cumbres Observatory)",
+   "url": "https://lco.global/spacebook/solar-system/earths-moon/"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#f1c27d",
+   "hair": "#5a3825",
+   "cloth": "#6a4fb3",
+   "style": "cap"
+  },
+  "B": {
+   "skin": "#8d5a3c",
+   "hair": "#17130f",
+   "cloth": "#2f9e8f",
+   "style": "hood",
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "What if an explosion threw you out of your home?",
+    "It happened to a star."
+   ],
+   "bg": "night",
+   "title": [
+    "THROWN OUT",
+    "BY A BLAST?"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "scared",
+    "thing": "💥",
+    "thingDo": "grow",
+    "cue": "explosion",
+    "then": "fall",
+    "thingThen": "shake",
+    "reveal": "⭐",
+    "expr": "wow",
+    "say": "Whoa!"
+   },
+   "emojis": [
+    "💥"
+   ]
+  },
+  {
+   "lines": [
+    "This neutron star moves at 1,400 kilometers per second."
+   ],
+   "bg": "space",
+   "title": [
+    "A RUNAWAY",
+    "NEUTRON STAR"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 1400,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " KM/S",
+    "label": "star racing through the galaxy",
+    "cue": "1,400",
+    "char": "B",
+    "emoji": "⭐"
+   },
+   "tag": {
+    "text": "1,400 KM EVERY SECOND",
+    "cue": "1,400"
+   }
+  },
+  {
+   "lines": [
+    "The Moon moves about 1 kilometer per second.",
+    "This star is over 1,000 times faster."
+   ],
+   "bg": "lab",
+   "title": [
+    "MOON VS STAR"
+   ],
+   "badge": "REAL",
+   "layout": "versus",
+   "versus": {
+    "a": {
+     "label": "The Moon",
+     "value": 1,
+     "emoji": "🌙",
+     "cue": "Moon"
+    },
+    "b": {
+     "label": "Runaway star",
+     "value": 1400,
+     "emoji": "⭐",
+     "cue": "star"
+    },
+    "unit": "KM PER SECOND",
+    "char": "A"
+   },
+   "tag": {
+    "text": "OVER 1,000 TIMES FASTER",
+    "cue": "faster"
+   }
+  },
+  {
+   "lines": [
+    "Ride it and you reach the Moon in under 5 minutes."
+   ],
+   "bg": "space",
+   "title": [
+    "MOON TRIP",
+    "IN 5 MINUTES"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "float",
+    "thing": "⭐",
+    "thingDo": "zoom",
+    "cue": "5",
+    "then": "cheer",
+    "thingThen": "orbit",
+    "reveal": "🌙",
+    "expr": "happy",
+    "say": "Hold on!"
+   },
+   "tag": {
+    "text": "MOON IN UNDER 5 MINUTES",
+    "cue": "5"
+   }
+  },
+  {
+   "lines": [
+    "A giant star exploded. Its core survived.",
+    "The blast gave it a huge kick."
+   ],
+   "bg": "rays",
+   "title": [
+    "HOW IT HAPPENED"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "Star explodes",
+      "emoji": "💥",
+      "cue": "exploded"
+     },
+     {
+      "text": "Core survives",
+      "emoji": "⚪",
+      "cue": "survived"
+     },
+     {
+      "text": "Huge kick",
+      "emoji": "🚀",
+      "cue": "kick"
+     }
+    ],
+    "char": "B"
+   }
+  },
+  {
+   "lines": [
+    "Its tail points back to where scientists think it was born."
+   ],
+   "bg": "night",
+   "title": [
+    "A TAIL POINTS",
+    "HOME"
+   ],
+   "badge": "THEORY",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "point",
+    "thing": "☄️",
+    "thingDo": "fly",
+    "cue": "tail",
+    "then": "look",
+    "thingThen": "zoom",
+    "expr": "smirk",
+    "say": "Found it!"
+   },
+   "emojis": [
+    "☄️"
+   ]
+  },
+  {
+   "lines": [
+    "Scientists found it by chance.",
+    "Would you ride it?"
+   ],
+   "bg": "room",
+   "title": [
+    "WOULD YOU",
+    "RIDE IT?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "wow",
+     "say": "Would you?"
+    },
+    "right": {
+     "emoji": "⭐",
+     "say": "Hop on!"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-04",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 94772,
+  "output_tokens": 5942,
+  "searches": 4,
+  "estimated_cost_usd": 0.289
+ }
+}
