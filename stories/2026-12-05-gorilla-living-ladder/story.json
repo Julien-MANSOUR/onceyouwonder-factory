@@ -1,0 +1,251 @@
+{
+ "title": "The Gorilla Ladder",
+ "slug": "2026-12-05-gorilla-living-ladder",
+ "series": "WHAT IF?",
+ "caption": "Two gorillas built a living ladder to reach food 15 feet up, and nobody taught them. 🦍 Would you rather be the ladder or the climber?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#whatif",
+  "#facts",
+  "#didyouknow",
+  "#gorilla",
+  "#animals",
+  "#animalbehavior",
+  "#teamwork"
+ ],
+ "sources": [
+  {
+   "title": "Two gorillas form an ingenious living ladder to outsmart an electric fence - ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"
+  },
+  {
+   "title": "Two Gorillas, One Goal: A Remarkable Display of Teamwork - Tel Aviv University",
+   "url": "https://english.tau.ac.il/research/two-gorillas-one-goal"
+  },
+  {
+   "title": "Gorillas form 'living ladder' to access food in act of 'spontaneous co-operation' - The Jewish Chronicle",
+   "url": "https://www.thejc.com/news/israel/ramat-gan-safari-gorillas-team-work-dqnrzupx"
+  },
+  {
+   "title": "Two gorillas form an ingenious living ladder to outsmart an electric fence - RocketNews",
+   "url": "https://rocketnews.com/2026/12/two-gorillas-form-an-ingenious-living-ladder-to-outsmart-an-electric-fence/"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#f1c27d",
+   "hair": "#7a3b1e",
+   "cloth": "#5b6ee1",
+   "style": "cap"
+  },
+  "B": {
+   "skin": "#6b4226",
+   "hair": "#111111",
+   "cloth": "#e0556b",
+   "style": "long"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "What if you couldn't reach your snack?",
+    "Two gorillas faced this problem."
+   ],
+   "bg": "rays",
+   "title": [
+    "WHAT IF YOU",
+    "COULDN'T REACH IT?"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "🦍",
+    "char": "A",
+    "expr": "wow",
+    "say": "Too high!",
+    "cue": "snack"
+   },
+   "emojis": [
+    "🍃",
+    "🌳"
+   ]
+  },
+  {
+   "lines": [
+    "The leaves hung 15 feet up.",
+    "That's about 4.5 meters high."
+   ],
+   "bg": "desert",
+   "title": [
+    "FOOD IN THE TREE"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 15,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " FT",
+    "label": "up in the tree",
+    "cue": "15",
+    "char": "B",
+    "emoji": "🌳"
+   },
+   "tag": {
+    "text": "4.5 METERS UP",
+    "cue": "4.5"
+   }
+  },
+  {
+   "lines": [
+    "An electric fence guarded the tree.",
+    "And nobody trained them."
+   ],
+   "bg": "city",
+   "title": [
+    "A FENCE BLOCKS",
+    "THE TRUNK"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "scared",
+    "thing": "⚡",
+    "thingDo": "shake",
+    "cue": "electric",
+    "then": "think",
+    "thingThen": "spin",
+    "expr": "worried",
+    "say": "No way!"
+   },
+   "tag": {
+    "text": "NOBODY TRAINED THEM",
+    "cue": "trained"
+   }
+  },
+  {
+   "lines": [
+    "So one gorilla stood still on all fours.",
+    "Her sister climbed onto her back."
+   ],
+   "bg": "room",
+   "title": [
+    "A LIVING LADDER"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "climb",
+    "thing": "🦍",
+    "thingDo": "float",
+    "cue": "climbed",
+    "then": "cheer",
+    "thingThen": "rise",
+    "reveal": "🍃",
+    "expr": "happy",
+    "say": "Got it!"
+   },
+   "emojis": [
+    "🦍",
+    "🍃"
+   ]
+  },
+  {
+   "lines": [
+    "It happened 3 times on camera.",
+    "In 2021, 2024 and 2025."
+   ],
+   "bg": "night",
+   "title": [
+    "CAUGHT ON CAMERA"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "2021",
+      "emoji": "📅",
+      "cue": "2021"
+     },
+     {
+      "text": "2024",
+      "emoji": "📹",
+      "cue": "2024"
+     },
+     {
+      "text": "2025",
+      "emoji": "🦍",
+      "cue": "2025"
+     }
+    ],
+    "char": "A"
+   },
+   "tag": {
+    "text": "3 TIMES",
+    "cue": "3"
+   }
+  },
+  {
+   "lines": [
+    "The twist? They aren't very close.",
+    "And only one ate after the last time."
+   ],
+   "bg": "map",
+   "title": [
+    "THE TWIST"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "think",
+    "thing": "🍃",
+    "thingDo": "float",
+    "cue": "close",
+    "then": "point",
+    "thingThen": "bounce",
+    "expr": "smirk",
+    "say": "Hmm..."
+   },
+   "tag": {
+    "text": "TEAMWORK, NOT SHARING",
+    "cue": "ate"
+   }
+  },
+  {
+   "lines": [
+    "It's a small study, so scientists stay careful.",
+    "Would you be the ladder or the climber?"
+   ],
+   "bg": "rays",
+   "title": [
+    "LADDER OR",
+    "CLIMBER?"
+   ],
+   "badge": "REAL",
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "happy",
+     "say": "Ladder!"
+    },
+    "right": {
+     "emoji": "🦍",
+     "say": "Climber!"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-05",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 62955,
+  "output_tokens": 5619,
+  "searches": 4,
+  "estimated_cost_usd": 0.222
+ }
+}
