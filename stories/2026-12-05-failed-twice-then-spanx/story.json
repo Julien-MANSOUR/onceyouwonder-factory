@@ -1,0 +1,251 @@
+{
+ "title": "Failed Twice, Then Spanx",
+ "slug": "2026-12-05-failed-twice-then-spanx",
+ "series": "TRUE STORY",
+ "caption": "She failed the same big test twice, then built a billion dollar company. 😮 Before that, Sara Blakely sold fax machines for 7 years. What is one thing you failed at this week?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#story",
+  "#success",
+  "#usa",
+  "#facts",
+  "#didyouknow",
+  "#sarablakely",
+  "#spanx",
+  "#entrepreneur"
+ ],
+ "sources": [
+  {
+   "title": "This self-made billionaire failed the LSAT twice, then sold fax machines for 7 years - CNBC Make It",
+   "url": "https://www.cnbc.com/make-it/2019/04/03/self-made-billionaire-spanx-founder-sara-blakely-sold-fax-machines-before-making-it-big.html"
+  },
+  {
+   "title": "Spanx founder Sara Blakely's $1 billion idea started with just $5,000 in savings - Fortune",
+   "url": "https://fortune.com/2024/02/27/sara-blakely-spanx-billion-dollar-idea-oprah-5000-savings-billionaire"
+  },
+  {
+   "title": "Spanx: $5,000 and Scissors to a $1.2B Company - FemFounded",
+   "url": "https://femfounded.org/case-studies/spanx/"
+  },
+  {
+   "title": "Billionaire Sara Blakely says she launched Spanx with just $5,000 from selling fax machines",
+   "url": "https://www.ebsco.com/articles/history/96ca2254-beea-54a9-8599-95bb67437354/billionaire-sara-blakely-says-she-launched-spanx-with-just-5-000-from-selling-fax-machines-and-never-took-on-a-single-investor-i-bet-on-myself"
+  }
+ ],
+ "cast": {
+  "A": {
+   "name": "Sara Blakely",
+   "skin": "#f0c8a0",
+   "hair": "#b8863b",
+   "cloth": "#7b4fa3",
+   "style": "long"
+  },
+  "B": {
+   "skin": "#8d5a3c",
+   "hair": "#17130f",
+   "cloth": "#3f7a66",
+   "style": "short"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "Imagine you fail the same big test twice.",
+    "That was Sara Blakely."
+   ],
+   "bg": "room",
+   "title": [
+    "FAILED THE SAME",
+    "TEST TWICE"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "📝",
+    "char": "A",
+    "expr": "worried",
+    "cue": "twice"
+   },
+   "tag": {
+    "text": "FAILED THE LSAT TWICE",
+    "cue": "twice"
+   },
+   "emojis": [
+    "😬"
+   ]
+  },
+  {
+   "lines": [
+    "Law school was out.",
+    "So she sold fax machines door to door for 7 years."
+   ],
+   "bg": "city",
+   "title": [
+    "PLAN B:",
+    "FAX MACHINES"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "walk",
+    "thing": "📠",
+    "thingDo": "bounce",
+    "cue": "7",
+    "then": "point",
+    "thingThen": "shake",
+    "expr": "calm"
+   },
+   "tag": {
+    "text": "7 YEARS OF NO",
+    "cue": "7"
+   }
+  },
+  {
+   "lines": [
+    "Doors slammed. Business cards ripped up.",
+    "At least once a week."
+   ],
+   "bg": "rays",
+   "title": [
+    "REJECTED",
+    "AGAIN AND AGAIN"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "Doors slammed",
+      "emoji": "🚪",
+      "cue": "slammed"
+     },
+     {
+      "text": "Cards ripped up",
+      "emoji": "✂️",
+      "cue": "ripped"
+     },
+     {
+      "text": "Every week",
+      "emoji": "📅",
+      "cue": "week"
+     }
+    ],
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "Her dad asked one dinner question:",
+    "What did you fail at this week?",
+    "If she had nothing, he was disappointed."
+   ],
+   "bg": "room",
+   "title": [
+    "HER DAD'S",
+    "DINNER QUESTION"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "eat",
+    "hold": "🍝",
+    "thing": "❓",
+    "thingDo": "float",
+    "cue": "fail",
+    "then": "think",
+    "thingThen": "spin",
+    "expr": "smirk"
+   },
+   "emojis": [
+    "🍽️"
+   ]
+  },
+  {
+   "lines": [
+    "In 2000, she started Spanx with 5,000 dollars of savings.",
+    "No investors."
+   ],
+   "bg": "lab",
+   "title": [
+    "ONLY 5,000",
+    "DOLLARS"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "type",
+    "thing": "💵",
+    "thingDo": "float",
+    "cue": "5,000",
+    "then": "cheer",
+    "thingThen": "rise",
+    "reveal": "💡",
+    "expr": "happy"
+   },
+   "tag": {
+    "text": "NO INVESTORS",
+    "cue": "investors"
+   }
+  },
+  {
+   "lines": [
+    "In 2021, most of Spanx was bought.",
+    "It was valued at 1.2 billion dollars."
+   ],
+   "bg": "city",
+   "title": [
+    "THEN CAME",
+    "THE BILLIONS"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 1.2,
+    "decimals": 1,
+    "prefix": "",
+    "suffix": "B DOLLARS",
+    "label": "company value in 2021",
+    "cue": "1.2",
+    "char": "A",
+    "emoji": "💰"
+   },
+   "tag": {
+    "text": "FROM 5,000 DOLLARS",
+    "cue": "valued"
+   }
+  },
+  {
+   "lines": [
+    "What did you fail at this week?"
+   ],
+   "bg": "night",
+   "title": [
+    "YOUR TURN"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "B",
+     "expr": "smirk",
+     "say": "I failed at..."
+    },
+    "right": {
+     "emoji": "💬",
+     "say": "Tell us!"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-05",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 30341,
+  "output_tokens": 5575,
+  "searches": 2,
+  "estimated_cost_usd": 0.136
+ }
+}

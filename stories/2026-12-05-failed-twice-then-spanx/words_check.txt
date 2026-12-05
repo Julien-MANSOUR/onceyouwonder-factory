@@ -1,0 +1,7 @@
+script words (after splitting hyphens): 94 matched: 88
+  replace  script: sara                               heard: sarah
+  replace  script: spanx                              heard: spanks
+  delete   script: dollars                            heard: 
+  replace  script: spanx                              heard: spanks
+  delete   script: dollars                            heard: 
+  replace  script: onceyouwonder                      heard: once you wonder
