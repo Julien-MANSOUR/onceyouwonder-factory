@@ -1,0 +1,240 @@
+{
+ "title": "Caught In A Rip Current?",
+ "slug": "2026-12-05-rip-current-escape-trick",
+ "series": "GOOD TO KNOW",
+ "caption": "A rip current can move faster than an Olympic swimmer, so swimming straight back is a trap. 🌊 NOAA says to float, swim sideways along the shore, then angle back in. Did you know this already?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#didyouknow",
+  "#facts",
+  "#usa",
+  "#beachsafety",
+  "#ripcurrent",
+  "#summersafety",
+  "#swimming"
+ ],
+ "sources": [
+  {
+   "title": "Rip Currents - Currents: NOAA's National Ocean Service Education",
+   "url": "https://oceanservice.noaa.gov/education/tutorial_currents/03coastal3.html"
+  },
+  {
+   "title": "Survive a Rip Current - National Hurricane Center (NOAA)",
+   "url": "https://www.nhc.noaa.gov/rip-currents/survive.html"
+  },
+  {
+   "title": "Video: Heading to the beach? See our rip current survival guide first - NOAA",
+   "url": "https://www.noaa.gov/multimedia/video/video-heading-to-beach-see-our-rip-current-survival-guide-first"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#c68642",
+   "hair": "#1c1a17",
+   "cloth": "#d1495b",
+   "style": "short"
+  },
+  "B": {
+   "skin": "#f1c27d",
+   "hair": "#6b3e1f",
+   "cloth": "#2e86ab",
+   "style": "long"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "You are swimming at the beach.",
+    "Suddenly, the water drags you away from shore!"
+   ],
+   "bg": "sea",
+   "title": [
+    "THE BEACH PULLS YOU",
+    "OUT TO SEA?"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "float",
+    "thing": "🌊",
+    "thingDo": "chase",
+    "cue": "drags",
+    "then": "scared",
+    "thingThen": "zoom",
+    "expr": "worried",
+    "say": "Help!"
+   },
+   "emojis": [
+    "🏖️"
+   ]
+  },
+  {
+   "lines": [
+    "It is a rip current.",
+    "It can move 8 feet every second.",
+    "That beats an Olympic swimmer."
+   ],
+   "bg": "rays",
+   "title": [
+    "8 FEET PER SECOND"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 8,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " FT",
+    "label": "every second, at top speed",
+    "cue": "8",
+    "char": "B",
+    "emoji": "🏊"
+   },
+   "tag": {
+    "text": "FASTER THAN AN OLYMPIAN",
+    "cue": "Olympic"
+   }
+  },
+  {
+   "lines": [
+    "Most people panic.",
+    "They swim straight back to the beach.",
+    "That wears them out."
+   ],
+   "bg": "underwater",
+   "title": [
+    "DON'T SWIM BACK"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "swim",
+    "thing": "🌊",
+    "thingDo": "chase",
+    "cue": "wears",
+    "then": "fall",
+    "thingThen": "zoom",
+    "expr": "worried",
+    "say": "So tired"
+   },
+   "tag": {
+    "text": "YOU GET TIRED FAST",
+    "cue": "wears"
+   }
+  },
+  {
+   "lines": [
+    "Do this instead. Float.",
+    "Swim sideways, along the shore.",
+    "Then angle back in."
+   ],
+   "bg": "city",
+   "title": [
+    "DO THIS INSTEAD"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "Float",
+      "emoji": "🧘",
+      "cue": "Float"
+     },
+     {
+      "text": "Swim sideways",
+      "emoji": "↔️",
+      "cue": "sideways"
+     },
+     {
+      "text": "Angle back in",
+      "emoji": "↗️",
+      "cue": "angle"
+     }
+    ],
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "Most rips are under 80 feet wide."
+   ],
+   "bg": "map",
+   "title": [
+    "IT IS NARROW"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 80,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " FT",
+    "label": "widest for most rips",
+    "cue": "80",
+    "char": "A",
+    "emoji": "📏"
+   }
+  },
+  {
+   "lines": [
+    "A few strokes sideways can free you."
+   ],
+   "bg": "sea",
+   "title": [
+    "SWIM SIDEWAYS"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "swim",
+    "thing": "🌊",
+    "thingDo": "float",
+    "cue": "free",
+    "then": "cheer",
+    "thingThen": "shrink",
+    "reveal": "🏖️",
+    "expr": "happy",
+    "say": "Free!"
+   }
+  },
+  {
+   "lines": [
+    "And rips pull you away, not under.",
+    "Did you know this already?"
+   ],
+   "bg": "night",
+   "title": [
+    "AWAY, NOT UNDER"
+   ],
+   "badge": "REAL",
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "wow",
+     "say": "Wow!"
+    },
+    "right": {
+     "emoji": "🏊",
+     "say": "Now you know"
+    }
+   },
+   "tag": {
+    "text": "NOT UNDER",
+    "cue": "under"
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-05",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 26178,
+  "output_tokens": 7616,
+  "searches": 1,
+  "estimated_cost_usd": 0.139
+ }
+}
