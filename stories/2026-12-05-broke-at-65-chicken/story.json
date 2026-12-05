@@ -1,0 +1,238 @@
+{
+ "title": "Broke At 65, Then This",
+ "slug": "2026-12-05-broke-at-65-chicken",
+ "series": "TRUE STORY",
+ "caption": "At 65, he had a 105 dollar check, an old car and a pressure cooker. 🍗 Would you have kept going, or given up?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#story",
+  "#success",
+  "#usa",
+  "#facts",
+  "#colonelsanders",
+  "#kfc",
+  "#neverstop"
+ ],
+ "sources": [
+  {
+   "title": "Guideposts Classics: Colonel Sanders on Life After 65",
+   "url": "https://guideposts.org/articles/positive-living/health-and-wellness/living-longer-living-better/guideposts-classics-colonel-harland-sanders-on-life-after-65/"
+  },
+  {
+   "title": "8 Things You May Not Know About the Real Colonel Sanders (History.com)",
+   "url": "https://www.history.com/articles/8-facts-real-colonel-sanders-kfc"
+  },
+  {
+   "title": "7 Things to Know About Colonel Sanders (Audacy)",
+   "url": "https://www.audacy.com/national/news/colonel-sanders-history-facts"
+  },
+  {
+   "title": "50 years of finger-lickin' chicken (Deseret News)",
+   "url": "https://www.deseret.com/2002/7/30/19668918/50-years-of-finger-lickin-chicken/"
+  }
+ ],
+ "cast": {
+  "A": {
+   "name": "Harland Sanders",
+   "skin": "#e8c3a0",
+   "hair": "#e9e9e9",
+   "cloth": "#f2efe6",
+   "style": "short",
+   "glasses": true,
+   "beard": true
+  },
+  "B": {
+   "skin": "#8d5a3c",
+   "hair": "#17130f",
+   "cloth": "#3f7a66",
+   "style": "cap"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "Imagine you are 65.",
+    "A new highway kills your business."
+   ],
+   "bg": "city",
+   "title": [
+    "IMAGINE YOU ARE 65",
+    "AND BROKE"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "🛣️",
+    "char": "A",
+    "expr": "worried",
+    "cue": "highway"
+   },
+   "tag": {
+    "text": "NO CUSTOMERS LEFT",
+    "cue": "business"
+   },
+   "emojis": [
+    "🏚️"
+   ]
+  },
+  {
+   "lines": [
+    "All you have is a check for 105 dollars a month."
+   ],
+   "bg": "map",
+   "title": [
+    "HIS ONLY INCOME"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 105,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "USD",
+    "label": "from Social Security",
+    "cue": "105",
+    "char": "B",
+    "emoji": "🧾"
+   }
+  },
+  {
+   "lines": [
+    "He loads his 1946 Ford with a pressure cooker,",
+    "a tin of 11 herbs and spices,",
+    "and a blanket."
+   ],
+   "bg": "room",
+   "title": [
+    "HIS WHOLE PLAN"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "Pressure cooker",
+      "emoji": "🍲",
+      "cue": "cooker"
+     },
+     {
+      "text": "11 herbs, spices",
+      "emoji": "🌿",
+      "cue": "11"
+     },
+     {
+      "text": "A blanket",
+      "emoji": "🛏️",
+      "cue": "blanket"
+     }
+    ],
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "He drives from town to town.",
+    "Many nights, he sleeps in his car."
+   ],
+   "bg": "night",
+   "title": [
+    "TOWN TO TOWN",
+    "SLEEPING IN THE CAR"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "walk",
+    "thing": "🚗",
+    "thingDo": "drive",
+    "cue": "sleeps",
+    "then": "sleep",
+    "expr": "calm"
+   },
+   "emojis": [
+    "🌙"
+   ]
+  },
+  {
+   "lines": [
+    "His deal is simple.",
+    "He asks restaurants for 5 cents for each chicken."
+   ],
+   "bg": "lab",
+   "title": [
+    "THE DEAL"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "lift",
+    "hold": "🍗",
+    "reveal": "🪙",
+    "cue": "5",
+    "then": "point",
+    "expr": "smirk"
+   }
+  },
+  {
+   "lines": [
+    "It works. Restaurant by restaurant, it grows.",
+    "By 1964, he sells the company for 2 million dollars."
+   ],
+   "bg": "rays",
+   "title": [
+    "IT WORKED",
+    "ONE DEAL AT A TIME"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "jump",
+    "then": "cheer",
+    "reveal": "💰",
+    "cue": "million",
+    "expr": "happy"
+   },
+   "tag": {
+    "text": "SOLD IN 1964",
+    "cue": "1964"
+   },
+   "emojis": [
+    "🍗",
+    "🎉"
+   ]
+  },
+  {
+   "lines": [
+    "Would you start over at 65?"
+   ],
+   "bg": "city",
+   "title": [
+    "START OVER AT 65?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "B",
+     "expr": "wow",
+     "say": "Start over?"
+    },
+    "right": {
+     "emoji": "🍗",
+     "say": "Your move!"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-05",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 35743,
+  "output_tokens": 8670,
+  "searches": 2,
+  "estimated_cost_usd": 0.178
+ }
+}
