@@ -1,0 +1,241 @@
+{
+ "title": "Thunder Means Go Inside",
+ "slug": "2026-12-06-thunder-means-go-inside",
+ "series": "GOOD TO KNOW",
+ "caption": "Hear thunder far away? The weather service says you are already within striking distance. ⛈️ Wait 30 minutes after the last rumble before you go back out. Did you know this rule?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#facts",
+  "#didyouknow",
+  "#usa",
+  "#lightning",
+  "#weathersafety",
+  "#thunderstorm",
+  "#safetytips"
+ ],
+ "sources": [
+  {
+   "title": "Lightning Safety - NOAA",
+   "url": "https://www.noaa.gov/jetstream/lightning/lightning-safety"
+  },
+  {
+   "title": "Lightning Safety Awareness Week - National Weather Service",
+   "url": "https://www.weather.gov/iln/lightningsafetyweek"
+  },
+  {
+   "title": "Lightning Safety for You and Your Family - National Weather Service",
+   "url": "https://www.weather.gov/media/owlie/LightningSafety-OnePager-11-29-18.pdf"
+  },
+  {
+   "title": "When Thunder Roars, Go Indoors: Lightning Safety Advice from NOAA",
+   "url": "https://www.commerce.gov/news/blog/2022/08/when-thunder-roars-go-indoors-lightning-safety-advice-noaa"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#f1c27d",
+   "hair": "#5b3a29",
+   "cloth": "#3a6ea5",
+   "style": "cap"
+  },
+  "B": {
+   "skin": "#6b4226",
+   "hair": "#111111",
+   "cloth": "#d9534f",
+   "style": "hood"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "You hear thunder far away.",
+    "Think you have time? Think again."
+   ],
+   "bg": "night",
+   "title": [
+    "HEAR THUNDER?",
+    "YOU'RE IN RANGE"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "⛈️",
+    "char": "A",
+    "expr": "worried",
+    "say": "Safe?",
+    "cue": "thunder"
+   },
+   "emojis": [
+    "⚡"
+   ]
+  },
+  {
+   "lines": [
+    "Thunder means lightning is near.",
+    "It can strike miles from the storm."
+   ],
+   "bg": "city",
+   "title": [
+    "LIGHTNING REACHES",
+    "FAR AWAY"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "run",
+    "thing": "⚡",
+    "thingDo": "chase",
+    "cue": "miles",
+    "then": "scared",
+    "thingThen": "zoom",
+    "expr": "worried",
+    "say": "Run!"
+   },
+   "tag": {
+    "text": "Lightning reaches miles",
+    "cue": "miles"
+   }
+  },
+  {
+   "lines": [
+    "Stay inside until 30 minutes after the last thunder.",
+    "Even if the rain stops."
+   ],
+   "bg": "rays",
+   "title": [
+    "THE 30 MINUTE RULE"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 30,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " MIN",
+    "label": "after the last rumble",
+    "cue": "30",
+    "char": "A",
+    "emoji": "⏱️"
+   },
+   "tag": {
+    "text": "Rain stopping is no sign",
+    "cue": "rain"
+   }
+  },
+  {
+   "lines": [
+    "Hiding under a tree is a leading cause of lightning deaths."
+   ],
+   "bg": "desert",
+   "title": [
+    "NOT UNDER A TREE"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "hide",
+    "thing": "🌳",
+    "thingDo": "shake",
+    "cue": "tree",
+    "then": "scared",
+    "thingThen": "shake",
+    "reveal": "⚡",
+    "expr": "worried",
+    "say": "Bad idea"
+   },
+   "tag": {
+    "text": "A leading cause of deaths",
+    "cue": "deaths"
+   }
+  },
+  {
+   "lines": [
+    "Sheds, tents and porches do not protect you."
+   ],
+   "bg": "map",
+   "title": [
+    "THESE DON'T HELP"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "Sheds",
+      "emoji": "🛖",
+      "cue": "Sheds"
+     },
+     {
+      "text": "Tents",
+      "emoji": "⛺",
+      "cue": "tents"
+     },
+     {
+      "text": "Covered porches",
+      "emoji": "🏡",
+      "cue": "porches"
+     }
+    ],
+    "char": "B"
+   }
+  },
+  {
+   "lines": [
+    "A full building or a closed car is best.",
+    "Then wait. It is worth it."
+   ],
+   "bg": "room",
+   "title": [
+    "GO INSIDE.",
+    "THEN WAIT."
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "walk",
+    "thing": "🏠",
+    "thingDo": "float",
+    "cue": "closed",
+    "then": "cheer",
+    "thingThen": "bounce",
+    "reveal": "🚗",
+    "expr": "happy",
+    "say": "Safe!"
+   }
+  },
+  {
+   "lines": [
+    "Would you have waited 30 minutes?",
+    "Tell me below."
+   ],
+   "bg": "night",
+   "title": [
+    "WOULD YOU WAIT?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "smirk",
+     "say": "30 minutes?"
+    },
+    "right": {
+     "emoji": "⛈️",
+     "say": "Yes, really!"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-06",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 31517,
+  "output_tokens": 5113,
+  "searches": 2,
+  "estimated_cost_usd": 0.134
+ }
+}

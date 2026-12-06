@@ -1,0 +1,2 @@
+script words (after splitting hyphens): 82 matched: 81
+  replace  script: onceyouwonder                      heard: once you wonder
