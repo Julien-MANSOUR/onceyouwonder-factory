@@ -1,0 +1,224 @@
+{
+ "title": "Bankrupt, Then Chocolate",
+ "slug": "2026-12-06-bankrupt-then-chocolate",
+ "series": "TRUE STORY",
+ "caption": "You open a shop at 19 and you are bankrupt at 25. Now what? Milton Hershey failed twice before he found success, then he bet it all on chocolate. 🍫 Would you have tried again?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#story",
+  "#success",
+  "#usa",
+  "#facts",
+  "#hershey",
+  "#chocolate",
+  "#entrepreneur"
+ ],
+ "sources": [
+  {
+   "title": "Milton Snavely Hershey, 1857-1945 (Hershey Community Archives)",
+   "url": "https://hersheyarchives.org/encyclopedia/hershey-milton-snavely-1857-1945/"
+  },
+  {
+   "title": "Milton Snavely Hershey in Philadelphia, 1876-1882 (Hershey Community Archives)",
+   "url": "https://hersheyarchives.org/encyclopedia/hershey-milton-snavely-in-philadelphia-1876-1882/"
+  },
+  {
+   "title": "Milton S Hershey (Visit Hershey Harrisburg)",
+   "url": "https://www.visithersheyharrisburg.org/hershey/milton-s-hershey/"
+  }
+ ],
+ "cast": {
+  "A": {
+   "name": "Milton Hershey",
+   "skin": "#e2b48c",
+   "hair": "#4a3326",
+   "cloth": "#3f6f8f",
+   "style": "short"
+  },
+  "B": {
+   "skin": "#8d5a3c",
+   "hair": "#17130f",
+   "cloth": "#c9772e",
+   "style": "hood"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "Imagine you are 19.",
+    "You open your own candy shop.",
+    "Six years later, you are bankrupt."
+   ],
+   "bg": "city",
+   "title": [
+    "BANKRUPT AT 25?"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "🍬",
+    "char": "B",
+    "expr": "worried",
+    "say": "Bankrupt?",
+    "cue": "bankrupt"
+   },
+   "emojis": [
+    "💸"
+   ]
+  },
+  {
+   "lines": [
+    "That was Milton Hershey, in 1882.",
+    "He tried again in New York.",
+    "It failed too."
+   ],
+   "bg": "map",
+   "title": [
+    "MILTON HERSHEY",
+    "1882"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "walk",
+    "then": "think",
+    "thing": "🏚️",
+    "thingDo": "shrink",
+    "cue": "failed",
+    "reveal": "📉",
+    "expr": "worried"
+   }
+  },
+  {
+   "lines": [
+    "He failed 2 times.",
+    "But he kept going."
+   ],
+   "bg": "night",
+   "title": [
+    "NOT GIVING UP"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 2,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "X",
+    "label": "candy shops that closed",
+    "cue": "2",
+    "char": "A",
+    "emoji": "📉"
+   },
+   "tag": {
+    "text": "FAILED TWICE",
+    "cue": "2"
+   }
+  },
+  {
+   "lines": [
+    "In 1886, he started a caramel company.",
+    "This time, it worked."
+   ],
+   "bg": "room",
+   "title": [
+    "1886",
+    "CARAMEL COMPANY"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "lift",
+    "then": "cheer",
+    "hold": "🍬",
+    "cue": "worked",
+    "reveal": "🎉",
+    "expr": "happy"
+   }
+  },
+  {
+   "lines": [
+    "In 1900, he sold it for 1 million dollars."
+   ],
+   "bg": "rays",
+   "title": [
+    "SOLD IN 1900"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 1,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "M DOLLARS",
+    "label": "paid for his caramel company",
+    "cue": "1",
+    "char": "A",
+    "emoji": "💰"
+   },
+   "emojis": [
+    "💰"
+   ]
+  },
+  {
+   "lines": [
+    "Then came a bold move.",
+    "He went all in on chocolate.",
+    "The first Hershey bar was sold that year."
+   ],
+   "bg": "lab",
+   "title": [
+    "ALL IN ON CHOCOLATE"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "point",
+    "then": "dance",
+    "thing": "🍫",
+    "thingDo": "grow",
+    "cue": "chocolate",
+    "reveal": "🏭",
+    "expr": "smirk"
+   },
+   "tag": {
+    "text": "THE CHOCOLATE BET",
+    "cue": "chocolate"
+   }
+  },
+  {
+   "lines": [
+    "Failing twice did not stop him.",
+    "What would you try one more time?"
+   ],
+   "bg": "city",
+   "title": [
+    "YOUR TURN"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "B",
+     "expr": "happy",
+     "say": "One more try?"
+    },
+    "right": {
+     "emoji": "🍫",
+     "say": "Your turn!"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-06",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 21345,
+  "output_tokens": 5817,
+  "searches": 1,
+  "estimated_cost_usd": 0.111
+ }
+}
