@@ -1,0 +1,257 @@
+{
+ "title": "The 130-Year-Old Fish",
+ "slug": "2026-12-06-blue-sucker-130-years",
+ "series": "WHAT IF?",
+ "caption": "What if the fish swimming next to you was alive before the first cars? 🐟 Scientists just found that Montana's blue sucker can live up to 130 years, more than triple what they thought. Would you want to live that long?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#whatif",
+  "#facts",
+  "#didyouknow",
+  "#usa",
+  "#bluesucker",
+  "#fishfacts",
+  "#animalfacts",
+  "#montana"
+ ],
+ "sources": [
+  {
+   "title": "Scientists discover fish from the 1800s still swimming in an American river - ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
+  },
+  {
+   "title": "Research Brief: A fish as old as Montana - the blue sucker discovered to live well over 100 years",
+   "url": "https://www.eurekalert.org/news-releases/1152855"
+  },
+  {
+   "title": "Bomb-radiocarbon validated otoliths reveal 130-year lifespans for blue sucker - Communications Biology",
+   "url": "https://www.nature.com/articles/s42003-026-11219-3"
+  },
+  {
+   "title": "Some fish in Montana live past 130, and their longevity may conceal a problem - Earth.com",
+   "url": "https://www.earth.com/animals/some-fish-in-montana-live-past-130-and-their-longevity-may-conceal-a-problem/"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#c68642",
+   "hair": "#1f1a17",
+   "cloth": "#2f6fb0",
+   "style": "cap"
+  },
+  "B": {
+   "skin": "#f1c9a5",
+   "hair": "#6b3b1e",
+   "cloth": "#b0412f",
+   "style": "long",
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "What if you swam in a Montana river?",
+    "A fish beside you could be 130 years old!"
+   ],
+   "bg": "underwater",
+   "title": [
+    "A FISH OLDER",
+    "THAN CARS?"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "swim",
+    "thing": "🐟",
+    "thingDo": "swim",
+    "cue": "130",
+    "then": "float",
+    "thingThen": "zoom",
+    "expr": "wow",
+    "say": "No way!"
+   },
+   "emojis": [
+    "🐟",
+    "💧"
+   ]
+  },
+  {
+   "lines": [
+    "Meet the blue sucker.",
+    "Scientists found some live up to 130 years."
+   ],
+   "bg": "rays",
+   "title": [
+    "THE BLUE SUCKER"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 130,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " YRS",
+    "label": "oldest one found",
+    "cue": "130",
+    "char": "B",
+    "emoji": "🐟"
+   },
+   "tag": {
+    "text": "BORN IN THE 1800s",
+    "cue": "130"
+   }
+  },
+  {
+   "lines": [
+    "Experts thought 40 years was the limit.",
+    "Wrong by more than triple!"
+   ],
+   "bg": "map",
+   "title": [
+    "THEY GUESSED",
+    "WRONG"
+   ],
+   "badge": "REAL",
+   "layout": "versus",
+   "versus": {
+    "a": {
+     "label": "Old guess",
+     "value": 40,
+     "emoji": "🤔",
+     "cue": "40"
+    },
+    "b": {
+     "label": "Real record",
+     "value": 130,
+     "emoji": "🐟",
+     "cue": "triple"
+    },
+    "unit": "YEARS",
+    "char": "A"
+   },
+   "tag": {
+    "text": "3X LONGER",
+    "cue": "triple"
+   }
+  },
+  {
+   "lines": [
+    "How did they know?",
+    "Tiny ear stones grow rings, like a tree.",
+    "Scientists counted them."
+   ],
+   "bg": "lab",
+   "title": [
+    "COUNTING",
+    "THE RINGS"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "look",
+    "thing": "🔬",
+    "thingDo": "shake",
+    "cue": "rings",
+    "then": "cheer",
+    "thingThen": "bounce",
+    "reveal": "🪨",
+    "expr": "happy",
+    "say": "Count them!"
+   }
+  },
+  {
+   "lines": [
+    "They checked 42 fish.",
+    "Over 60% were older than 90.",
+    "Some hatched when the first cars appeared."
+   ],
+   "bg": "city",
+   "title": [
+    "WHO IS",
+    "THIS OLD?"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "42 fish checked",
+      "emoji": "🐟",
+      "cue": "42"
+     },
+     {
+      "text": "60% over age 90",
+      "emoji": "🎂",
+      "cue": "60%"
+     },
+     {
+      "text": "Born with first cars",
+      "emoji": "🚗",
+      "cue": "cars"
+     }
+    ],
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "But young fish are very rare.",
+    "Scientists are still asking why."
+   ],
+   "bg": "sea",
+   "title": [
+    "WHERE ARE",
+    "THE BABIES?"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "think",
+    "thing": "🐠",
+    "thingDo": "swim",
+    "cue": "rare",
+    "then": "look",
+    "thingThen": "sink",
+    "expr": "worried",
+    "say": "Why?"
+   },
+   "tag": {
+    "text": "FEW YOUNG FISH",
+    "cue": "rare"
+   }
+  },
+  {
+   "lines": [
+    "Would you want to live 130 years?"
+   ],
+   "bg": "night",
+   "title": [
+    "LIVE 130 YEARS?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "wow",
+     "say": "130 years?"
+    },
+    "right": {
+     "emoji": "🐟",
+     "say": "Easy!"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-06",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 56844,
+  "output_tokens": 4345,
+  "searches": 3,
+  "estimated_cost_usd": 0.187
+ }
+}
