@@ -1,0 +1,276 @@
+{
+ "title": "Your Alarm Expires",
+ "slug": "2026-12-06-smoke-alarm-secret-date",
+ "series": "GOOD TO KNOW",
+ "caption": "The smoke alarm above your bed has a secret date on the back. 🔔 Fire experts say to replace the whole alarm 10 years after the day it was made, and many people have never checked. Do you know how old your alarm is?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#didyouknow",
+  "#facts",
+  "#usa",
+  "#smokealarm",
+  "#firesafety",
+  "#homesafety",
+  "#safetytips"
+ ],
+ "sources": [
+  {
+   "title": "Learn More About Smoke Alarms - NFPA",
+   "url": "https://www.nfpa.org/education-and-research/home-fire-safety/smoke-alarms"
+  },
+  {
+   "title": "Smoke Alarms - USFA.FEMA.gov",
+   "url": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/"
+  },
+  {
+   "title": "NFPA: Smoke Alarms Need Replacement Every 10 Years - Security Sales & Integration",
+   "url": "https://www.securitysales.com/news/nfpa_smoke_alarms_need_replacement_every_10_years/4268/"
+  },
+  {
+   "title": "Home Fire Safety - American Red Cross",
+   "url": "https://www.redcross.org/local/michigan/about-us/our-work/home-fire-campaign.html"
+  },
+  {
+   "title": "Home Fire Prevention & Safety Tips - American Red Cross",
+   "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/fire.html"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#c68642",
+   "hair": "#2b1d14",
+   "cloth": "#d9534f",
+   "style": "short"
+  },
+  "B": {
+   "skin": "#f1c9a5",
+   "hair": "#6b3e1f",
+   "cloth": "#3a6ea5",
+   "style": "long",
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "Your smoke alarm has a secret date.",
+    "It might already be expired."
+   ],
+   "bg": "rays",
+   "title": [
+    "YOUR SMOKE ALARM",
+    "HAS A SECRET"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "look",
+    "thing": "🚨",
+    "thingDo": "shake",
+    "cue": "expired",
+    "then": "scared",
+    "thingThen": "shake",
+    "expr": "worried",
+    "say": "Wait, what?"
+   },
+   "emojis": [
+    "🔔",
+    "⏰"
+   ]
+  },
+  {
+   "lines": [
+    "Flip it over. Look at the back.",
+    "That date is when it was made."
+   ],
+   "bg": "room",
+   "title": [
+    "CHECK THE BACK"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "climb",
+    "thing": "🔔",
+    "thingDo": "float",
+    "cue": "date",
+    "then": "look",
+    "thingThen": "float",
+    "reveal": "📅",
+    "expr": "wow",
+    "say": "Found it!"
+   }
+  },
+  {
+   "lines": [
+    "Replace it 10 years after that date.",
+    "Not the day you bought it."
+   ],
+   "bg": "lab",
+   "title": [
+    "10 YEARS",
+    "THEN REPLACE IT"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 10,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " YEARS",
+    "label": "after the made date",
+    "cue": "10",
+    "char": "A",
+    "emoji": "🔔"
+   },
+   "tag": {
+    "text": "COUNT FROM MADE DATE",
+    "cue": "bought"
+   }
+  },
+  {
+   "lines": [
+    "In one survey, 90% of Americans got this wrong."
+   ],
+   "bg": "map",
+   "title": [
+    "MOST PEOPLE",
+    "GET IT WRONG"
+   ],
+   "badge": "REAL",
+   "layout": "versus",
+   "versus": {
+    "a": {
+     "label": "KNEW IT",
+     "value": 10,
+     "emoji": "✅",
+     "cue": "survey"
+    },
+    "b": {
+     "label": "GOT IT WRONG",
+     "value": 90,
+     "emoji": "❌",
+     "cue": "90%"
+    },
+    "unit": "%",
+    "char": "B"
+   }
+  },
+  {
+   "lines": [
+    "In a fire, you may have only 2 minutes."
+   ],
+   "bg": "night",
+   "title": [
+    "HOME FIRE",
+    "TIME LIMIT"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 2,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " MIN",
+    "label": "to get out safely",
+    "cue": "2",
+    "char": "A",
+    "emoji": "⏱️"
+   },
+   "emojis": [
+    "🔥"
+   ]
+  },
+  {
+   "lines": [
+    "A working alarm senses smoke before you can.",
+    "It wakes you in time."
+   ],
+   "bg": "room",
+   "title": [
+    "IT SMELLS SMOKE",
+    "BEFORE YOU DO"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "sleep",
+    "thing": "🔔",
+    "thingDo": "float",
+    "cue": "wakes",
+    "then": "jump",
+    "thingThen": "shake",
+    "reveal": "💡",
+    "expr": "wow",
+    "say": "I'm up!"
+   }
+  },
+  {
+   "lines": [
+    "Try this today.",
+    "Press test. Read the date.",
+    "Old? Replace the whole alarm."
+   ],
+   "bg": "city",
+   "title": [
+    "TRY THIS TODAY"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "Press test",
+      "emoji": "🔘",
+      "cue": "test"
+     },
+     {
+      "text": "Read the date",
+      "emoji": "📅",
+      "cue": "date"
+     },
+     {
+      "text": "Replace if old",
+      "emoji": "🔄",
+      "cue": "Replace"
+     }
+    ],
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "How old is the alarm above your bed?"
+   ],
+   "bg": "rays",
+   "title": [
+    "HOW OLD IS",
+    "YOUR ALARM?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "B",
+     "expr": "worried",
+     "say": "No idea..."
+    },
+    "right": {
+     "emoji": "🔔",
+     "say": "Check me!"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-06",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 29282,
+  "output_tokens": 5315,
+  "searches": 2,
+  "estimated_cost_usd": 0.132
+ }
+}
