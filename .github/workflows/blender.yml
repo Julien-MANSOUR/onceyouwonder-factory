@@ -20,12 +20,19 @@ on:
       name:
         description: "Name of the raw video"
         default: "307_part01_raw"
+      only:
+        description: "Only these frames, like 711-789,948-1105 (empty = all)"
+        default: ""
+      prev:
+        description: "Earlier run number whose finished frames are reused (empty = none)"
+        default: ""
 permissions:
   contents: write
+  actions: read
 jobs:
   frames:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 350
     strategy:
       fail-fast: false
       matrix:
@@ -50,18 +57,40 @@ jobs:
           FRAMES: ${{ inputs.frames }}
           PCT: ${{ inputs.percent }}
           SAMPLES: ${{ inputs.samples }}
+          ONLY: ${{ inputs.only }}
         run: |
-          PER=$(( (FRAMES + 19) / 20 )); A=$((CHUNK * PER)); B=$((A + PER - 1)); if [ $B -ge $FRAMES ]; then B=$((FRAMES - 1)); fi
-          echo "frames $A to $B"
-          if [ $A -lt $FRAMES ]; then python3 "$SCENE" $A $B frames "$PCT" "$SAMPLES" "$TIMING" 2>&1 | grep -E "FRAME DONE|Error|Traceback" ; fi
-          mkdir -p frames; ls frames | wc -l
+          python3 - > ranges.txt <<'PY'
+          import os
+          n = int(os.environ['FRAMES']); c = int(os.environ['CHUNK']); only = os.environ.get('ONLY', '').strip()
+          fr = []
+          if only:
+              for part in only.split(','):
+                  a, b = part.split('-'); fr += list(range(int(a), int(b) + 1))
+          else:
+              fr = list(range(n))
+          per = (len(fr) + 19) // 20
+          mine = fr[c * per:(c + 1) * per]
+          runs = []
+          for f in mine:
+              if runs and runs[-1][1] == f - 1: runs[-1][1] = f
+              else: runs.append([f, f])
+          for a, b in runs: print(a, b)
+          PY
+          cat ranges.txt
+          mkdir -p frames
+          while read A B; do
+            python3 "$SCENE" $A $B frames "$PCT" "$SAMPLES" "$TIMING" 2>&1 | grep -E "FRAME DONE|Error|Traceback" || true
+          done < ranges.txt
+          ls frames | wc -l
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: frames-${{ matrix.chunk }}
           path: frames
           retention-days: 3
   film:
     needs: frames
+    if: always()
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -75,8 +104,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           NAME: ${{ inputs.name }}
           FRAMES: ${{ inputs.frames }}
+          PREV: ${{ inputs.prev }}
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          mkdir -p frames
+          if [ -n "$PREV" ]; then gh run download "$PREV" -p 'frames-*' -D prev; find prev -name 'f*.png' -exec mv -n {} frames/ \; ; fi
           N=$(ls frames | wc -l); echo "frames found: $N of $FRAMES"; [ "$N" = "$FRAMES" ]
           ffmpeg -y -loglevel error -framerate 24 -i frames/f%04d.png -c:v libx264 -crf 12 -preset medium -pix_fmt yuv420p "$NAME.mp4"
           TAG="raw-$NAME-$(date +%m%d-%H%M)"
