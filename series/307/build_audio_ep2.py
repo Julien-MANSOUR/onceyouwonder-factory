@@ -8,8 +8,8 @@ import pyloudnorm as pyln
 SR = 48000; FPS = 24; out = sys.argv[1]
 S = json.load(open('/home/claude/onceyouwonder-factory/series/307/ep2/acting.json'))
 TAKE = json.load(open(out + '/takes.json'))
-GAP = dict(d1=2.1, n1=0.35, d2=0.4, n2=0.3, d3=0.55, n3=1.9, d4=0.45, i1=2.3, n4=1.1)
-GAIN = dict(n1=0.8, n4=0.6, n3=0.85)
+GAP = dict(r1=0.4, n1=1.3, n2=1.0, n3=0.7, d1=2.5, n4=0.35, d2=0.35, n5=0.3, d3=0.45, n6=0.4, d4=0.4, n7=1.0, n8=1.9, d5=0.3, n9=1.9)
+GAIN = dict(r1=0.8, n4=0.85, n7=0.85, n8=0.7, n9=0.8)
 def bp(x, lo, hi): return sosfilt(butter(4, [lo, hi], 'bandpass', fs=SR, output='sos'), x)
 def lp(x, f): return sosfilt(butter(4, f, 'lowpass', fs=SR, output='sos'), x)
 def trim(s):
@@ -34,24 +34,26 @@ voice = np.zeros(N); who_env = {}
 for t0, s, who in clips:
     a = int(t0 * SR); voice[a:a + s.size] += s[:N - a]; who_env.setdefault(who, np.zeros(N))[a:a + s.size] += s[:N - a]
 at = lambda i: next(l for l in lines if l['id'] == i)
-ev = dict(pick=at('d1')['t0'] - 0.35, text=at('n3')['t0'] - 1.25, door=at('i1')['t0'] - 1.55, end=at('end')['t0'] - 1.0)
+ev = dict(horn=at('n1')['t0'] - 0.95, ring=at('d1')['t0'] - 2.05, pick=at('d1')['t0'] - 0.35, slam=at('n8')['t0'] - 1.35, text=at('n9')['t0'] - 1.3, end=at('end')['t0'] - 1.0)
 def env(a, b, f=0.02): return np.clip((t - a) / f, 0, 1) * np.clip((b - t) / f, 0, 1)
 rng = np.random.default_rng(5)
 room = lp(rng.standard_normal(N), 240) * 0.045 + 0.010 * np.sin(2 * np.pi * 50 * t)
 car = lp(rng.standard_normal(N), 110) * (1 + 0.5 * np.sin(2 * np.pi * 23 * t)) * 0.10 * np.clip((ev['end'] - t) / 0.5, 0, 1)        # engine outside, heard through the window
-tone = sum((np.sin(2 * np.pi * 440 * t) + np.sin(2 * np.pi * 480 * t)) * env(0.5 + 1.5 * i, 0.5 + 1.5 * i + 0.9, 0.03) for i in range(2) if 0.5 + 1.5 * i + 0.9 < ev['pick']) * 0.018   # she is calling him: ring tone in her ear
+tone = (np.sin(2 * np.pi * 440 * t) + np.sin(2 * np.pi * 480 * t)) * env(ev['ring'], ev['ring'] + 1.1, 0.03) * 0.02    # she is calling him: ring tone in her ear
+saw = lambda f: 2 * ((f * t) % 1) - 1
+horn = lp((saw(415) + saw(523)) * env(ev['horn'], ev['horn'] + 0.35, 0.03), 1100) * 0.035                                    # short horn from the street
+ds = np.clip(t - ev['slam'], 0, None); slam = (np.sin(2 * np.pi * 70 * ds) * np.exp(-ds * 16) * 0.5 + lp(rng.standard_normal(N), 1200) * np.exp(-ds * 30) * 0.25) * (t >= ev['slam']) * 0.6   # car door
 click = bp(rng.standard_normal(N), 1500, 5000) * env(ev['pick'], ev['pick'] + 0.03, 0.004) * 0.2
 def buzz(t0):
     y = sum(np.sign(np.sin(2 * np.pi * 155 * t)) * env(t0 + i * 0.55, t0 + i * 0.55 + 0.36) * (0.6 + 0.4 * np.sin(2 * np.pi * 31 * t)) for i in range(2)); return lp(y, 900) * 0.10
-door = lp(np.sign(np.sin(2 * np.pi * 620 * t)) * (0.6 + 0.4 * np.sign(np.sin(2 * np.pi * 47 * t))), 2600) * env(ev['door'], ev['door'] + 1.1, 0.01) * 0.07   # the entry buzzer
 d3 = at('d3'); tense = (np.sin(2 * np.pi * 61.7 * t) + 0.7 * np.sin(2 * np.pi * 65.4 * t) + 0.3 * np.sin(2 * np.pi * 185 * t)) * 0.05 * np.clip((t - d3['t0']) / 14, 0, 1) ** 1.3 * (t < ev['end'])
-i1 = at('i1'); hit = np.sin(2 * np.pi * 43 * t) * np.exp(-np.clip(t - ev['door'], 0, None) * 1.4) * (t >= ev['door']) * 0.4
+hit = np.sin(2 * np.pi * 43 * t) * np.exp(-np.clip(t - ev['slam'], 0, None) * 1.4) * (t >= ev['slam']) * 0.35
 E0 = ev['end']; ph = 2 * np.pi * np.cumsum(180 + 520 * np.clip((t - (E0 - 1.8)) / 1.8, 0, 1) ** 2) / SR
 riser = (bp(rng.standard_normal(N), 500, 4000) * 0.05 + np.sin(ph) * 0.02) * np.clip((t - (E0 - 1.8)) / 1.8, 0, 1) ** 2 * (t < E0)
 dt_ = np.clip(t - E0, 0, None)
 boom = (np.sin(2 * np.pi * (38 + 30 * np.exp(-dt_ * 9)) * dt_) * np.exp(-dt_ * 1.3) * 0.6 + lp(rng.standard_normal(N), 700) * np.exp(-dt_ * 5) * 0.12) * (t >= E0)
 outro = sum(np.sin(2 * np.pi * f * t) for f in (110.0, 164.8, 220.0, 329.6)) * 0.016 * np.clip((t - E0) / 0.8, 0, 1) * np.clip((D - t) / 1.2, 0, 1)
-fx = room + car + tone + click + buzz(ev['text']) + door + tense + hit + riser + boom + outro
+fx = room + car + tone + horn + slam + click + buzz(ev['text']) + tense + hit + riser + boom + outro
 mixm = (voice + fx) * np.clip(t / 0.25, 0, 1) * np.clip((D - t) / 0.5, 0, 1)
 meter = pyln.Meter(SR); mixm = mixm * 10 ** ((-15.0 - meter.integrated_loudness(mixm)) / 20); mixm = np.tanh(mixm * 1.05) / 1.05
 sf.write(out + '/audio.wav', np.stack([mixm, np.roll(mixm, 70) * 0.97 + fx * 0.05], 1), SR, subtype='PCM_16')
