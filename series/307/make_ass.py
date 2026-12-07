@@ -36,7 +36,7 @@ for i, h in enumerate(hook):
     col = r'\c&H0000D7FF&' if i == len(hook) - 1 else ''
     add(0, hook_end, 'Hook', r'{\pos(540,%d)\fad(0,250)%s}%s' % (450 + i * 108, col, h))
 # captions: short groups of words, timed inside each spoken line
-NAMES = {'NORA': 'NORA', 'VOICE': 'CALLER', 'END': '', 'NARR': ''}
+NAMES = {'NORA': 'NORA', 'VOICE': 'CALLER' if part == 1 else 'THE CALLER  ·  3:07', 'ADAM': 'ADAM  ·  ON THE PHONE', 'OPERATOR': '911 OPERATOR', 'MAN': 'THE MAN  ·  BEHIND THE DOOR', 'END': '', 'NARR': ''}
 for l in T['lines']:
     if l['who'] == 'END': continue
     words = l['text'].split(); groups = []; cur = []
@@ -52,7 +52,7 @@ for l in T['lines']:
     for i, g in enumerate(merged):
         d = dur * (len(g) + 2) / tot; a, b = t, t + d + (0.25 if i == len(merged) - 1 else 0); t += d
         col = r'\c&H00B4FFB4&' if l['who'] == 'VOICE' else (r'\c&H00FFFFFF&' if l['who'] == 'NORA' else r'\c&H00D7F0FF&')
-        if l['id'] != 'n6': add(a, b, 'Who', r'{\pos(540,1246)}%s' % NAMES[l['who']])  # close-up: the label would hide her mouth
+        if not (part == 1 and l['id'] == 'n6'): add(a, b, 'Who', r'{\pos(540,1246)}%s' % NAMES[l['who']])  # close-up: the label would hide her mouth
         add(a, b, 'Cap', r'{\pos(540,1306)%s\fscx92\fscy92\t(0,90,\fscx100\fscy100)}%s' % (col, g.upper()))
 # end card: darker picture, part tag, follow block with an arrow that clicks
 e0 = E['end']
