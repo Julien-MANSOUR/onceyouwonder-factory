@@ -451,6 +451,7 @@ def pose(t):
     lx = (11 - 3 * fear + 5 * listen) * (1 - shock) + 3 * shock + 6 * min(1, turn)
     lz = 2 * math.sin(t * 5.1) * (1 - shock) - 22 * min(1, turn)
     if sh == 'E3': lx, lz = 2, -5
+    if sh == 'D' and t < d5['t0']: lx = 3            # she looks up from the phone while she tells him about the car
     for e in EYES:
         e['lid'].rotation_euler = (R(lid), 0, 0)
         e['low'].rotation_euler = (R(80 + 4 * shock), 0, 0)
