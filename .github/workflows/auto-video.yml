@@ -128,7 +128,7 @@ jobs:
           os.makedirs('stories/' + slug, exist_ok=True)
           for f in ('story.json', 'caption.txt', 'sources.txt', 'words_check.txt'): shutil.copy(d + f, 'stories/' + slug + '/' + f)
           p = 'stories/history.json'; h = json.load(open(p)) if os.path.exists(p) else []
-          h.append({'date': s['made']['date'], 'title': s['title'], 'slug': slug, 'cost_usd': s['made']['estimated_cost_usd']})
+          h.append({'date': s['made']['date'], 'title': s['title'], 'slug': slug, 'series': s.get('series'), 'cost_usd': s['made']['estimated_cost_usd']})
           json.dump(h, open(p, 'w'), indent=1)
           PY
           git config user.name "onceyouwonder-factory"

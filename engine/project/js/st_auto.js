@@ -1,7 +1,16 @@
 'use strict';
 /* Generic film renderer: draws any story written by the brain (data/story.js). Navy desk, dark cards with glowing numbers, drawn people with faces. */
-P.mat = '#18213a'; P.grid = 'rgba(200,220,255,0.06)'; P.gridBold = 'rgba(200,220,255,0.13)';
-const GREEN = '#63f5a2', GOLD = '#ffc64d', STEEL = '#ff8a3d', DARK = '#0c111b', PALE = '#cfd8ea';
+/* One look per kind of video, so the feed does not look like one series:
+   WHAT IF? = navy desk and gold, SUCCESS STORY = warm brown desk and green, THIS WEEK = charcoal desk and red with the date in the chip. */
+const LOOKS = {
+  'WHAT IF?':      { mat: '#18213a', grid: '200,220,255', main: '#ffc64d', second: '#63f5a2', third: '#ff8a3d', grade: null },
+  'SUCCESS STORY': { mat: '#2b1d12', grid: '255,225,190', main: '#5cf2a0', second: '#ffd98a', third: '#ff9d5c', grade: ['rgba(255,170,80,0.16)', 'soft-light'] },
+  'THIS WEEK':     { mat: '#15181d', grid: '225,235,255', main: '#ff5468', second: '#7fd4ff', third: '#ffd23f', grade: ['rgba(90,170,255,0.15)', 'soft-light'] }
+};
+const LOOK = LOOKS[SERIES] || LOOKS['WHAT IF?'];
+P.mat = LOOK.mat; P.grid = `rgba(${LOOK.grid},0.06)`; P.gridBold = `rgba(${LOOK.grid},0.13)`; P.amber = LOOK.main;
+const GREEN = LOOK.second, GOLD = LOOK.main, STEEL = LOOK.third, DARK = '#0c111b', PALE = '#cfd8ea';
+{ const _chip = drawChip; drawChip = function (g, t) { if (LOOK.grade) { g.save(); g.globalCompositeOperation = LOOK.grade[1]; g.fillStyle = LOOK.grade[0]; g.fillRect(0, 0, W, H); g.restore(); } _chip(g, t); }; }
 function glow(g, s, x, y, size, col, a = 1) { if (a <= 0) return; g.save(); g.font = `400 ${size}px ${F_HEAD}`; g.textBaseline = 'alphabetic'; g.globalAlpha *= a; g.fillStyle = col; g.shadowColor = col; g.shadowBlur = size * 0.4; g.fillText(s, x, y); g.shadowBlur = size * 0.1; g.fillText(s, x, y); g.restore(); }
 function glowW(s, size) { const m = MX(); m.font = `400 ${size}px ${F_HEAD}`; return m.measureText(s).width; }
 function glowC(g, s, y, size, col, a, maxW) { let z = size; if (maxW) z = size * Math.min(1, maxW / glowW(s, size)); glow(g, s, -glowW(s, z) / 2, y, z, col, a); }

@@ -42,10 +42,13 @@ history = json.load(open(hist_p)) if os.path.exists(hist_p) else []
 today = datetime.date.today().isoformat()
 subject = f'The subject is given: "{TOPIC}". Check it on the web first.' if TOPIC else \
     'Choose the subject yourself: search the web for a surprising, verified story from the last 7 days (space, the human body, the brain, animals, technology, video games, records, strange discoveries). It must make someone stop scrolling.'
-KINDS = ['WHAT IF?', 'TRUE STORY', 'GOOD TO KNOW']; kind = KINDS[len(history) % 3]
-KIND_HINT = {'WHAT IF?': 'a surprising, verified story from the last 7 days if you find a strong one, otherwise a timeless one',
-             'TRUE STORY': 'one successful person who started from nothing or failed first. It does not need to be recent. Pick someone not used before',
-             'GOOD TO KNOW': 'one useful, verified fact that helps people in daily life. It does not need to be recent'}[kind]
+KINDS = ['WHAT IF?', 'SUCCESS STORY', 'THIS WEEK']
+# three different kinds every day: take the kind used longest ago (older entries without a kind count by position)
+used = [h.get('series') for h in history if h.get('series') in KINDS]
+kind = KINDS[len(history) % 3] if len(used) < 2 else min(KINDS, key=lambda k: max((i for i, u in enumerate(used) if u == k), default=-1))
+KIND_HINT = {'WHAT IF?': 'a surprising, verified fact from science, space, the body, animals or technology. It does not need to be recent',
+             'SUCCESS STORY': 'the biography of one successful person: how they started from nothing or failed first, and how they became successful. It does not need to be recent. Pick someone not used before',
+             'THIS WEEK': f'one real piece of news from the last 7 days (today is {today}): a discovery, a space mission, new technology, a record, a surprising business or sports or culture story. It must be dated inside the last 7 days by your sources'}[kind]
 if not TOPIC: subject = f'Kind of video today: "{kind}". Choose the subject yourself: search the web for {KIND_HINT}. It must make someone stop scrolling.'
 prompt = f"""Today is {today}. {subject}
 Subjects already used (do not repeat them): {json.dumps([h['title'] for h in history[-60:]])}
@@ -84,7 +87,10 @@ def check(s):
             for k in ('thingDo', 'thingThen'):
                 if c.get(k) and c[k] not in THINGS: errs.append(f'scene {i}: act.{k} "{c[k]}" is not in the list of thing moves')
         if L == 'list' and not 2 <= len((x.get('list') or {}).get('items') or []) <= 4: errs.append(f'scene {i}: list needs 2 to 4 items')
-    if s.get('series') not in ('WHAT IF?', 'TRUE STORY', 'GOOD TO KNOW'): s['series'] = 'WHAT IF?'
+    s['series'] = {'TRUE STORY': 'SUCCESS STORY', 'GOOD TO KNOW': 'WHAT IF?'}.get(s.get('series'), s.get('series'))
+    if s.get('series') not in ('WHAT IF?', 'SUCCESS STORY', 'THIS WEEK'): s['series'] = 'WHAT IF?'
+    if s['series'] == 'THIS WEEK': s['chip'] = 'THIS WEEK · ' + datetime.date.today().strftime('%b %-d').upper()
+    if s['series'] != 'WHAT IF?' and sc and any(str(x).upper().startswith('WHAT IF') for x in (sc[0].get('title') or []) + (sc[0].get('lines') or [])[:1]): errs.append('only a "WHAT IF?" video may start with "What if". Start this kind as the rules say')
     if sc and not (sc[0].get('title') and sc[0].get('layout') in ('hero', 'act')): errs.append('scene 0 must be a hero or act scene with a title: it is the hook')
     if sum(1 for x in sc if x.get('layout') == 'act') < 3: errs.append('need at least 3 "act" scenes: people and things must move and do something')
     if not s.get('caption') or len(s['caption']) > 400: errs.append('caption missing or over 400 characters')

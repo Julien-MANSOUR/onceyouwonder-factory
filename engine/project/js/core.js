@@ -47,12 +47,13 @@ function drawProps(g, cam) {
 
 /* ---------- screen layer: series chip with the current chapter, captions with a moving word highlight ---------- */
 const SERIES = (window.STORY && window.STORY.series) || 'WHAT IF?';
+const CHIP_TEXT = (window.STORY && window.STORY.chip) || SERIES;      // the news kind shows its date here
 let CHIP_OUT = 1e9;                                       // the chip fades from this time on (set for the last wide shot)
 function drawChip(g, t) {
   const ca = 1 - ramp(t, CHIP_OUT, CHIP_OUT + 0.35); if (ca <= 0) return;
   let lab = ''; for (const c of CHAPTERS) if (t >= c.t) lab = c.label;
   g.save(); g.globalAlpha = ca; g.translate(64, 232); g.rotate(-0.012);
-  const w = labelStrip(g, SERIES, 0, 0, { family: F_HEAD, weight: 400, size: 30, track: 2, px: 14, py: 8, bg: P.amber, color: P.ink, dy: 0.40 });
+  const w = labelStrip(g, CHIP_TEXT, 0, 0, { family: F_HEAD, weight: 400, size: 30, track: 2, px: 14, py: 8, bg: P.amber, color: P.ink, dy: 0.40 });
   if (lab) { const cur = CHAPTERS.filter(c => t >= c.t).pop(), k = 1 - easeOut(ramp(t, cur.t, cur.t + 0.25)); g.translate(w + 8 + k * 30, 0); g.globalAlpha = ca * (1 - k); labelStrip(g, lab, 0, 0, { size: 19, px: 12, py: 13, bg: 'rgba(15,22,18,0.9)', color: P.paper, track: 2.5 }); }
   g.restore();
 }
