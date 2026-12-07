@@ -1,0 +1,245 @@
+{
+ "title": "Food Stamps, Then 19B",
+ "slug": "2026-12-07-koum-food-stamps-whatsapp",
+ "series": "SUCCESS STORY",
+ "caption": "At 16, he lived on food stamps. Then he sold an app for 19 billion dollars to the company that once rejected him. Have you ever turned a big no into your best move?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#story",
+  "#success",
+  "#didyouknow",
+  "#usa",
+  "#facts",
+  "#whatsapp",
+  "#jankoum",
+  "#startup"
+ ],
+ "sources": [
+  {
+   "title": "WhatsApp Founder Was on Food Stamps, Rejected From Facebook - ABC News",
+   "url": "https://abcnews.com/Business/facebook-makes-billionaire-college-dropout-family-food-stamps/story?id=22601936"
+  },
+  {
+   "title": "Jan Koum's Success Story: WhatsApp and $19 Billion",
+   "url": "https://hilaltimes.com/en/news/jan-koum-who-grew-up-in-a-house-without-running-water-to-the-app-where-3-billion-people-message"
+  },
+  {
+   "title": "From Food Stamps to 450 Million Users: Jan Koum's WhatsApp",
+   "url": "https://www.yourstartupstory.com/whatsapp-origin-story"
+  },
+  {
+   "title": "The Boy on Food Stamps Who Signed a $19 Billion Deal on the Welfare Office Door",
+   "url": "https://www.dailymotivationquotes.com/stories/whatsapp.html"
+  }
+ ],
+ "cast": {
+  "A": {
+   "name": "Jan Koum",
+   "skin": "#e8c4a0",
+   "hair": "#4a3426",
+   "cloth": "#3f7a66",
+   "style": "short"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "At 16, Jan Koum arrived in California.",
+    "His family lived on food stamps."
+   ],
+   "bg": "city",
+   "title": [
+    "AT 16, FOOD STAMPS"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "🛬",
+    "char": "A",
+    "expr": "worried",
+    "cue": "16"
+   },
+   "emojis": [
+    "🌎"
+   ]
+  },
+  {
+   "lines": [
+    "He swept grocery store floors.",
+    "He taught himself to code."
+   ],
+   "bg": "room",
+   "title": [
+    "SWEEPING FLOORS"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "push",
+    "hold": "🧹",
+    "cue": "code",
+    "then": "type",
+    "reveal": "💻",
+    "expr": "calm"
+   }
+  },
+  {
+   "lines": [
+    "Facebook turned him down for a job.",
+    "So he built his own app."
+   ],
+   "bg": "night",
+   "title": [
+    "FACEBOOK SAID NO"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "stand",
+    "thing": "📩",
+    "thingDo": "fly",
+    "cue": "built",
+    "then": "jump",
+    "thingThen": "shrink",
+    "reveal": "📱",
+    "expr": "stern"
+   },
+   "tag": {
+    "text": "REJECTED BY FACEBOOK",
+    "cue": "down"
+   }
+  },
+  {
+   "lines": [
+    "In 2009, he started WhatsApp, a simple messaging app."
+   ],
+   "bg": "lab",
+   "title": [
+    "WHATSAPP IS BORN"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "Messaging app",
+      "emoji": "💬",
+      "cue": "messaging"
+     },
+     {
+      "text": "Simple",
+      "emoji": "✨",
+      "cue": "simple"
+     },
+     {
+      "text": "Started 2009",
+      "emoji": "📅",
+      "cue": "2009"
+     }
+    ],
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "In 2014, Facebook paid 19 billion dollars for it."
+   ],
+   "bg": "rays",
+   "title": [
+    "THE BIG PAYDAY"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 19,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "B",
+    "label": "paid by Facebook in 2014",
+    "cue": "19",
+    "char": "A",
+    "emoji": "💰"
+   },
+   "tag": {
+    "text": "THE COMPANY THAT SAID NO",
+    "cue": "Facebook"
+   }
+  },
+  {
+   "lines": [
+    "He signed the deal on the door of the welfare office",
+    "where his family once got food stamps."
+   ],
+   "bg": "city",
+   "title": [
+    "SIGNED AT THE",
+    "WELFARE OFFICE"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "walk",
+    "cue": "door",
+    "then": "cheer",
+    "reveal": "🖊️",
+    "expr": "happy"
+   },
+   "emojis": [
+    "🏢"
+   ]
+  },
+  {
+   "lines": [
+    "Today, 3 billion people use WhatsApp."
+   ],
+   "bg": "map",
+   "title": [
+    "WHATSAPP TODAY"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 3,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "B",
+    "label": "people chat on it",
+    "cue": "3",
+    "char": "A",
+    "emoji": "🌍"
+   }
+  },
+  {
+   "lines": [
+    "Would you keep going after a big no?"
+   ],
+   "bg": "room",
+   "title": [
+    "WOULD YOU KEEP GOING?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "emoji": "🤔",
+     "say": "Keep going?"
+    },
+    "right": {
+     "emoji": "💪",
+     "say": "Or quit?"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-07",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 22216,
+  "output_tokens": 5120,
+  "searches": 1,
+  "estimated_cost_usd": 0.106
+ }
+}

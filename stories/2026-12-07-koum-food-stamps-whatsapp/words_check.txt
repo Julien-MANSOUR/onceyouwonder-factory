@@ -1,0 +1,5 @@
+script words (after splitting hyphens): 88 matched: 84
+  replace  script: koum                               heard: coom
+  replace  script: whatsapp                           heard: what's app
+  delete   script: dollars                            heard: 
+  replace  script: onceyouwonder                      heard: once you wonder
