@@ -142,5 +142,12 @@
   "title": "Your Alarm Expires",
   "slug": "2026-12-06-smoke-alarm-secret-date",
   "cost_usd": 0.132
+ },
+ {
+  "date": "2026-12-07",
+  "title": "A Sugar Cube Of A Dead Star",
+  "slug": "2026-12-07-neutron-star-sugar-cube",
+  "series": "WHAT IF?",
+  "cost_usd": 0.154
  }
 ]

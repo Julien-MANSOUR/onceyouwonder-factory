@@ -1,0 +1,239 @@
+{
+ "title": "A Sugar Cube Of A Dead Star",
+ "slug": "2026-12-07-neutron-star-sugar-cube",
+ "series": "WHAT IF?",
+ "caption": "What if you held a sugar cube of a dead star? 🌌 NASA says it would weigh about 1 billion tons on Earth, as much as a mountain. Would you dare to touch one?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#whatif",
+  "#facts",
+  "#didyouknow",
+  "#usa",
+  "#neutronstar",
+  "#space",
+  "#nasa"
+ ],
+ "sources": [
+  {
+   "title": "Neutron Stars Are Weird! - NASA Science",
+   "url": "https://science.nasa.gov/universe/neutron-stars-are-weird"
+  },
+  {
+   "title": "Neutron Stars - Imagine the Universe! - NASA",
+   "url": "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html"
+  },
+  {
+   "title": "Neutron Stars: Definition & Facts - Space.com",
+   "url": "https://www.space.com/22180-neutron-stars.html"
+  },
+  {
+   "title": "A teaspoon of a dead star would weigh a billion tons",
+   "url": "https://www.theglobalwow.com/neutron-star-teaspoon-billion-tons"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#c68642",
+   "hair": "#1f1a17",
+   "cloth": "#5b6bd6",
+   "style": "hood"
+  },
+  "B": {
+   "skin": "#f1c9a5",
+   "hair": "#8a4b2a",
+   "cloth": "#d9534f",
+   "style": "long",
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "What if you held a sugar cube",
+    "from a neutron star?"
+   ],
+   "bg": "space",
+   "title": [
+    "WHAT IF YOU HELD",
+    "A DEAD STAR?"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "🧊",
+    "char": "A",
+    "expr": "wow",
+    "say": "No way",
+    "cue": "sugar"
+   },
+   "emojis": [
+    "✨",
+    "🌌"
+   ]
+  },
+  {
+   "lines": [
+    "A neutron star is what a dead star leaves behind.",
+    "It is only 20 kilometers wide. Like a city."
+   ],
+   "bg": "city",
+   "title": [
+    "ONLY 20 KM WIDE"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "look",
+    "thing": "⭐",
+    "thingDo": "float",
+    "cue": "city",
+    "then": "jump",
+    "thingThen": "shrink",
+    "reveal": "🏙️",
+    "expr": "wow",
+    "say": "So small"
+   },
+   "tag": {
+    "text": "SIZE OF A CITY",
+    "cue": "city"
+   }
+  },
+  {
+   "lines": [
+    "Gravity crushes every proton and electron into a neutron."
+   ],
+   "bg": "lab",
+   "title": [
+    "CRUSHED INTO",
+    "NEUTRONS"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "Proton",
+      "emoji": "🔴",
+      "cue": "proton"
+     },
+     {
+      "text": "Electron",
+      "emoji": "🔵",
+      "cue": "electron"
+     },
+     {
+      "text": "Neutron",
+      "emoji": "⚪",
+      "cue": "neutron"
+     }
+    ],
+    "char": "B"
+   }
+  },
+  {
+   "lines": [
+    "Then one sugar cube of it weighs 1 billion tons."
+   ],
+   "bg": "rays",
+   "title": [
+    "ONE SUGAR CUBE"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 1,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "B tons",
+    "label": "one cube of neutron star, on Earth",
+    "cue": "1",
+    "char": "A",
+    "emoji": "🧊"
+   }
+  },
+  {
+   "lines": [
+    "NASA says that is about as much as a mountain."
+   ],
+   "bg": "desert",
+   "title": [
+    "HEAVY AS",
+    "A MOUNTAIN"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "climb",
+    "thing": "⛰️",
+    "thingDo": "grow",
+    "cue": "mountain",
+    "then": "cheer",
+    "thingThen": "bounce",
+    "reveal": "🧊",
+    "expr": "happy",
+    "say": "Wow"
+   },
+   "tag": {
+    "text": "ABOUT A MOUNTAIN",
+    "cue": "mountain"
+   }
+  },
+  {
+   "lines": [
+    "But you could never hold it.",
+    "It is only a thought experiment."
+   ],
+   "bg": "room",
+   "title": [
+    "YOU COULD",
+    "NEVER HOLD IT"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "scared",
+    "thing": "🧊",
+    "thingDo": "float",
+    "cue": "never",
+    "then": "hide",
+    "thingThen": "sink",
+    "expr": "worried",
+    "say": "Too heavy"
+   }
+  },
+  {
+   "lines": [
+    "Would you dare to touch one?"
+   ],
+   "bg": "night",
+   "title": [
+    "WOULD YOU",
+    "TOUCH IT?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "wow",
+     "say": "Touch it?"
+    },
+    "right": {
+     "emoji": "🧊",
+     "say": "Try me"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-07",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 44549,
+  "output_tokens": 4464,
+  "searches": 2,
+  "estimated_cost_usd": 0.154
+ }
+}
