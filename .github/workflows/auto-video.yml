@@ -49,6 +49,8 @@ jobs:
         run: |
           echo "posted=no" >> "$GITHUB_OUTPUT"
           if [ "$TIMER" != "23 17 * * *" ] && [ "$MANUAL" != "true" ]; then echo "Not the series slot."; exit 0; fi
+          TODAY=$(TZ=America/New_York date +%Y-%m-%d)
+          if [ "$(cat series/last_day.txt 2>/dev/null)" = "$TODAY" ]; then echo "A part was already scheduled for today ($TODAY): one part per day."; echo "posted=yes" >> "$GITHUB_OUTPUT"; exit 0; fi
           touch series/posted.txt; NEXT=""
           for f in $(ls series/queue/*.mp4 2>/dev/null | sort); do n=$(basename "$f" .mp4); if ! grep -qx "$n" series/posted.txt; then NEXT="$n"; break; fi; done
           if [ -z "$NEXT" ]; then echo "No part is waiting."; exit 0; fi
@@ -63,7 +65,8 @@ jobs:
           python3 engine/metricool.py post "$URL" "series/queue/$NEXT.caption.txt" "$TITLE" "$WHEN" "instagram,tiktok,youtube,facebook"
           echo "$NEXT" >> series/posted.txt
           git config user.name "onceyouwonder-factory"; git config user.email "factory@users.noreply.github.com"
-          git add series/posted.txt; git commit -m "Series: $NEXT scheduled"; git push
+          echo "$TODAY" > series/last_day.txt
+          git add series/posted.txt series/last_day.txt; git commit -m "Series: $NEXT scheduled"; git push
           echo "posted=yes" >> "$GITHUB_OUTPUT"
   make:
     needs: series
