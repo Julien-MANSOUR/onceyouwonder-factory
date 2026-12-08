@@ -1,0 +1,246 @@
+{
+ "title": "Roman's First Photos",
+ "slug": "2026-12-08-roman-first-photos",
+ "series": "THIS WEEK",
+ "caption": "NASA just showed the first photos from its new space telescope, and one of them holds 300 million stars. 🔭 Which space picture would you hang on your wall?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#didyouknow",
+  "#facts",
+  "#usa",
+  "#news",
+  "#nasa",
+  "#space",
+  "#romantelescope",
+  "#astronomy"
+ ],
+ "sources": [
+  {
+   "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+   "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+  },
+  {
+   "title": "In Single New Image, NASA's Roman Captures Galaxy in Flux",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/"
+  },
+  {
+   "title": "First images from NASA's Roman Telescope capture unprecedented detail of the cosmos",
+   "url": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/"
+  },
+  {
+   "title": "See the first images from NASA's Roman space telescope",
+   "url": "https://www.sciencenews.org/article/first-images-nasa-roman-space-telescope"
+  },
+  {
+   "title": "NASA unveils 1st images from the new Roman Space Telescope",
+   "url": "https://abcnews.com/US/nasa-unveils-1st-images-new-roman-space-telescope/story?id=138730361"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#c68642",
+   "hair": "#2b1b17",
+   "cloth": "#5b6ee1",
+   "style": "long",
+   "glasses": true
+  },
+  "B": {
+   "skin": "#f1c27d",
+   "hair": "#6b3e1f",
+   "cloth": "#d9534f",
+   "style": "cap"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "This week, NASA's new space telescope showed its first photos."
+   ],
+   "bg": "space",
+   "title": [
+    "NASA'S NEW TELESCOPE",
+    "FIRST PHOTOS"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "🔭",
+    "char": "A",
+    "expr": "wow",
+    "say": "First photos!",
+    "cue": "photos"
+   },
+   "emojis": [
+    "✨",
+    "🌌"
+   ]
+  },
+  {
+   "lines": [
+    "On Monday, NASA shared 7 images from the Roman telescope.",
+    "They came three months after launch."
+   ],
+   "bg": "lab",
+   "title": [
+    "MONDAY, DEC 7",
+    "7 NEW IMAGES"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "look",
+    "thing": "🔭",
+    "thingDo": "float",
+    "cue": "7",
+    "then": "cheer",
+    "thingThen": "spin",
+    "reveal": "🖼️",
+    "expr": "wow",
+    "say": "Wow"
+   },
+   "tag": {
+    "text": "7 IMAGES ON MONDAY",
+    "cue": "7"
+   }
+  },
+  {
+   "lines": [
+    "One image shows the center of our galaxy.",
+    "It holds 300 million stars!"
+   ],
+   "bg": "night",
+   "title": [
+    "THE HEART OF",
+    "THE MILKY WAY"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 300,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "M",
+    "label": "in one single picture",
+    "cue": "300",
+    "char": "B",
+    "emoji": "⭐"
+   },
+   "tag": {
+    "text": "300 MILLION STARS",
+    "cue": "300"
+   }
+  },
+  {
+   "lines": [
+    "Roman sees at least 100 times more sky than Hubble in one shot."
+   ],
+   "bg": "map",
+   "title": [
+    "WIDER THAN HUBBLE"
+   ],
+   "badge": "REAL",
+   "layout": "versus",
+   "versus": {
+    "a": {
+     "label": "Hubble",
+     "value": 1,
+     "emoji": "🔭",
+     "cue": "Hubble"
+    },
+    "b": {
+     "label": "Roman",
+     "value": 100,
+     "emoji": "🛰️",
+     "cue": "100"
+    },
+    "unit": "X SKY",
+    "char": "B"
+   },
+   "tag": {
+    "text": "100X MORE SKY",
+    "cue": "100"
+   }
+  },
+  {
+   "lines": [
+    "One galaxy photo took just 9 hours.",
+    "That galaxy is 65 million light-years away."
+   ],
+   "bg": "room",
+   "title": [
+    "A GALAXY",
+    "IN 9 HOURS"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "type",
+    "thing": "🌌",
+    "thingDo": "grow",
+    "cue": "9",
+    "then": "jump",
+    "thingThen": "spin",
+    "reveal": "🌌",
+    "expr": "happy",
+    "say": "So fast"
+   }
+  },
+  {
+   "lines": [
+    "Next, it will hunt for dark matter, dark energy and new planets."
+   ],
+   "bg": "space",
+   "title": [
+    "WHAT COMES NEXT",
+    "DARK SECRETS"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "point",
+    "thing": "🔭",
+    "thingDo": "orbit",
+    "cue": "planets",
+    "then": "jump",
+    "thingThen": "zoom",
+    "reveal": "🪐",
+    "expr": "wow",
+    "say": "New worlds"
+   }
+  },
+  {
+   "lines": [
+    "Which space picture would you hang on your wall?"
+   ],
+   "bg": "night",
+   "title": [
+    "YOUR PICK?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "happy",
+     "say": "Which one?"
+    },
+    "right": {
+     "emoji": "🌌",
+     "say": "Pick me!"
+    }
+   }
+  }
+ ],
+ "chip": "THIS WEEK · DEC 8",
+ "made": {
+  "date": "2026-12-08",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 73408,
+  "output_tokens": 7582,
+  "searches": 4,
+  "estimated_cost_usd": 0.263
+ }
+}

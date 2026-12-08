@@ -1,0 +1,4 @@
+script words (after splitting hyphens): 90 matched: 87
+  replace  script: nasa's                             heard: nasa
+  replace  script: 9                                  heard: nine
+  replace  script: onceyouwonder                      heard: once you wonder
