@@ -1,0 +1,224 @@
+{
+ "title": "A Day Longer Than A Year",
+ "slug": "2026-12-08-venus-day-longer-year",
+ "series": "WHAT IF?",
+ "caption": "On Venus, one day lasts longer than one whole year. 🪐 It spins so slowly, and backward, that the Sun rises in the west. Would you move there?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#whatif",
+  "#facts",
+  "#didyouknow",
+  "#venus",
+  "#space",
+  "#planets",
+  "#astronomy"
+ ],
+ "sources": [
+  {
+   "title": "All About Venus - NASA Space Place",
+   "url": "https://spaceplace.nasa.gov/all-about-venus/en/"
+  },
+  {
+   "title": "Does Venus really spin backwards? - Cool Cosmos, Caltech",
+   "url": "https://coolcosmos.ipac.caltech.edu/ask/50-Does-Venus-really-spin-backwards-"
+  },
+  {
+   "title": "A day on Venus is longer than its year, by one measure",
+   "url": "https://www.factsmate.com/fact/a-day-on-venus-is-longer-than-its-year"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#c68642",
+   "hair": "#3b2a1e",
+   "cloth": "#5b7fd6",
+   "style": "cap"
+  },
+  "B": {
+   "skin": "#f0c8a0",
+   "hair": "#7a3b1d",
+   "cloth": "#d65b7a",
+   "style": "long",
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "What if you lived on Venus?",
+    "Your calendar would break."
+   ],
+   "bg": "space",
+   "title": [
+    "WHAT IF YOU LIVED",
+    "ON VENUS?"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "🪐",
+    "char": "A",
+    "expr": "wow",
+    "say": "Whoa",
+    "cue": "Venus"
+   },
+   "emojis": [
+    "✨",
+    "📅"
+   ]
+  },
+  {
+   "lines": [
+    "One day there lasts 243 Earth days.",
+    "That is one slow spin."
+   ],
+   "bg": "night",
+   "title": [
+    "ONE VENUS DAY",
+    "243 EARTH DAYS"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "look",
+    "thing": "🪐",
+    "thingDo": "spin",
+    "cue": "243",
+    "then": "float",
+    "thingThen": "spin",
+    "expr": "wow",
+    "say": "So slow"
+   },
+   "tag": {
+    "text": "243 EARTH DAYS",
+    "cue": "243"
+   }
+  },
+  {
+   "lines": [
+    "But a year there is only 225.",
+    "So the day is longer than the year!"
+   ],
+   "bg": "map",
+   "title": [
+    "DAY VS YEAR",
+    "ON VENUS"
+   ],
+   "badge": "REAL",
+   "layout": "versus",
+   "versus": {
+    "a": {
+     "label": "ONE DAY",
+     "value": 243,
+     "emoji": "🌞",
+     "cue": "day"
+    },
+    "b": {
+     "label": "ONE YEAR",
+     "value": 225,
+     "emoji": "📅",
+     "cue": "year"
+    },
+    "unit": "EARTH DAYS",
+    "char": "A"
+   },
+   "tag": {
+    "text": "DAY BEATS YEAR",
+    "cue": "longer"
+   }
+  },
+  {
+   "lines": [
+    "Venus also spins backward.",
+    "So the Sun rises in the west."
+   ],
+   "bg": "desert",
+   "title": [
+    "SUNRISE",
+    "IN THE WEST"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "point",
+    "thing": "☀️",
+    "thingDo": "rise",
+    "cue": "west",
+    "then": "jump",
+    "thingThen": "rise",
+    "expr": "wow",
+    "say": "Wrong way"
+   },
+   "tag": {
+    "text": "SUN RISES IN THE WEST",
+    "cue": "west"
+   }
+  },
+  {
+   "lines": [
+    "Sunrise comes every 117 days.",
+    "You would see two in one year."
+   ],
+   "bg": "rays",
+   "title": [
+    "TWO SUNRISES",
+    "EVERY YEAR"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "think",
+    "thing": "☀️",
+    "thingDo": "rise",
+    "cue": "two",
+    "then": "cheer",
+    "thingThen": "bounce",
+    "reveal": "🌅",
+    "expr": "happy",
+    "say": "Two!"
+   },
+   "tag": {
+    "text": "2 SUNRISES IN 1 YEAR",
+    "cue": "two"
+   }
+  },
+  {
+   "lines": [
+    "Venus is almost the size of Earth.",
+    "Would you live there? Yes or no?"
+   ],
+   "bg": "room",
+   "title": [
+    "WOULD YOU",
+    "LIVE THERE?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "smirk",
+     "say": "Yes or no?"
+    },
+    "right": {
+     "emoji": "🪐",
+     "say": "Your call"
+    }
+   },
+   "emojis": [
+    "💬"
+   ]
+  }
+ ],
+ "made": {
+  "date": "2026-12-08",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 36244,
+  "output_tokens": 7632,
+  "searches": 2,
+  "estimated_cost_usd": 0.169
+ }
+}
