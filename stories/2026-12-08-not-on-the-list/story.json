@@ -1,0 +1,243 @@
+{
+ "title": "Not On The Varsity List",
+ "slug": "2026-12-08-not-on-the-list",
+ "series": "SUCCESS STORY",
+ "caption": "In 1978, Michael Jordan looked for his name on a list and it wasn't there. 🏀 He trained, grew four inches, and later won 6 NBA titles. What setback made you work harder?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#story",
+  "#success",
+  "#usa",
+  "#facts",
+  "#michaeljordan",
+  "#nba",
+  "#basketball",
+  "#motivation"
+ ],
+ "sources": [
+  {
+   "title": "Michael Jordan - Britannica",
+   "url": "https://www.britannica.com/biography/Michael-Jordan"
+  },
+  {
+   "title": "Michael Jordan - USA Basketball",
+   "url": "https://www.usab.com/players/michael-jordan"
+  },
+  {
+   "title": "A Biography of Michael Jordan as a High School Basketball Player",
+   "url": "https://www.sportsrec.com/7568006/a-biography-of-michael-jordan-as-a-high-school-basketball-player/"
+  },
+  {
+   "title": "Leroy Smith (basketball) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Leroy_Smith_(basketball)"
+  },
+  {
+   "title": "Michael Jordan's High School Coach Exposes Another MJ Myth",
+   "url": "https://bleacherreport.com/articles/1020151-michael-jordans-high-school-coach-exposes-another-mj-myth"
+  }
+ ],
+ "cast": {
+  "A": {
+   "name": "Michael Jordan",
+   "skin": "#8d5a3c",
+   "hair": "#17130f",
+   "cloth": "#c0392b",
+   "style": "short"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "In 1978, Michael Jordan checked the varsity list.",
+    "His name wasn't on it."
+   ],
+   "bg": "room",
+   "title": [
+    "NOT ON THE LIST",
+    "1978"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "look",
+    "thing": "📋",
+    "thingDo": "float",
+    "cue": "wasn't",
+    "then": "stand",
+    "reveal": "❌",
+    "expr": "worried"
+   },
+   "tag": {
+    "text": "NO NAME. NO SPOT.",
+    "cue": "wasn't"
+   },
+   "emojis": [
+    "🏀"
+   ]
+  },
+  {
+   "lines": [
+    "A taller friend got the only sophomore spot.",
+    "Michael played junior varsity instead."
+   ],
+   "bg": "night",
+   "title": [
+    "TALLER FRIEND",
+    "GOT THE SPOT"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "think",
+    "thing": "🏫",
+    "thingDo": "float",
+    "cue": "instead",
+    "then": "hide",
+    "expr": "worried",
+    "say": "Not fair."
+   }
+  },
+  {
+   "lines": [
+    "He trained for a whole year and grew four inches."
+   ],
+   "bg": "city",
+   "title": [
+    "HE TRAINED",
+    "ALL YEAR"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "run",
+    "thing": "🏀",
+    "thingDo": "bounce",
+    "cue": "trained",
+    "then": "jump",
+    "reveal": "💪",
+    "hold": "🏀",
+    "expr": "stern"
+   },
+   "tag": {
+    "text": "GREW 4 INCHES",
+    "cue": "four"
+   }
+  },
+  {
+   "lines": [
+    "As a junior, he made varsity.",
+    "In his first game, he scored 35 points."
+   ],
+   "bg": "rays",
+   "title": [
+    "NEXT YEAR,",
+    "HE MADE IT"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 35,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "",
+    "label": "points in his first varsity game",
+    "cue": "35",
+    "char": "A",
+    "emoji": "🏀"
+   }
+  },
+  {
+   "lines": [
+    "Chicago picked him third in 1984.",
+    "He won 5 MVP awards."
+   ],
+   "bg": "map",
+   "title": [
+    "THEN CAME",
+    "THE NBA"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "3rd pick, 1984",
+      "emoji": "📅",
+      "cue": "third"
+     },
+     {
+      "text": "5 MVP awards",
+      "emoji": "🏆",
+      "cue": "5"
+     }
+    ],
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "And he won 6 championships with the Bulls.",
+    "He was Finals MVP all 6 times."
+   ],
+   "bg": "city",
+   "title": [
+    "THE PAYOFF"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 6,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "",
+    "label": "NBA championships with the Bulls",
+    "cue": "6",
+    "char": "A",
+    "emoji": "🏆"
+   },
+   "tag": {
+    "text": "6 TIMES FINALS MVP",
+    "cue": "MVP"
+   },
+   "emojis": [
+    "🏆",
+    "🔥"
+   ]
+  },
+  {
+   "lines": [
+    "Michael called that moment his fuel.",
+    "What setback made you work harder?"
+   ],
+   "bg": "night",
+   "title": [
+    "ONE LIST.",
+    "SIX RINGS."
+   ],
+   "badge": "REAL",
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "smirk",
+     "say": "My fuel."
+    },
+    "right": {
+     "emoji": "🔥",
+     "say": "Your turn?"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-08",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 31301,
+  "output_tokens": 6172,
+  "searches": 2,
+  "estimated_cost_usd": 0.144
+ }
+}
