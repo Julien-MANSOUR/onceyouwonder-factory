@@ -1,0 +1,255 @@
+{
+ "title": "A Bathtub For Saturn",
+ "slug": "2026-12-09-saturn-bathtub-float",
+ "series": "WHAT IF?",
+ "caption": "Saturn is 95 times heavier than Earth, but it would float in water. 🪐 NASA says it is the only planet in our solar system that is less dense than water. Which planet should we test next?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#whatif",
+  "#facts",
+  "#didyouknow",
+  "#space",
+  "#saturn",
+  "#nasa",
+  "#planets"
+ ],
+ "sources": [
+  {
+   "title": "Saturn: Facts - NASA Science",
+   "url": "https://science.nasa.gov/saturn/facts/"
+  },
+  {
+   "title": "Saturn, the enormous gas giant, could float on water - BBC Sky at Night Magazine",
+   "url": "https://www.skyatnightmagazine.com/space-science/saturn-could-float-on-water"
+  },
+  {
+   "title": "Would Saturn Float On Water? - WorldAtlas",
+   "url": "https://www.worldatlas.com/space/would-saturn-float-on-water.html"
+  },
+  {
+   "title": "Saturn is the only planet in the solar system that is, on average, less dense than water - Space Daily",
+   "url": "https://spacedaily.com/s-saturn-is-the-only-planet-in-the-solar-system-that-is-on-average-less-dense-than-water-so-in-a-big-enough-bathtub-it-would-float/"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#f1c27d",
+   "hair": "#5b3a29",
+   "cloth": "#4a6fd1",
+   "style": "cap"
+  },
+  "B": {
+   "skin": "#7a4b2e",
+   "hair": "#111111",
+   "cloth": "#d94f70",
+   "style": "long",
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "What if you built a bathtub for Saturn?"
+   ],
+   "bg": "room",
+   "title": [
+    "WHAT IF YOU BUILT",
+    "A TUB FOR SATURN?"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "point",
+    "thing": "🪐",
+    "thingDo": "float",
+    "cue": "Saturn",
+    "then": "jump",
+    "reveal": "🛁",
+    "expr": "wow",
+    "say": "No way"
+   },
+   "emojis": [
+    "🛁",
+    "🪐"
+   ]
+  },
+  {
+   "lines": [
+    "Saturn is 95 times heavier than Earth.",
+    "And 9 times wider."
+   ],
+   "bg": "space",
+   "title": [
+    "A GIANT PLANET"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 95,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "x",
+    "label": "Saturn's weight vs Earth",
+    "cue": "95",
+    "char": "B",
+    "emoji": "🪐"
+   },
+   "tag": {
+    "text": "9 TIMES WIDER",
+    "cue": "9"
+   }
+  },
+  {
+   "lines": [
+    "Now you lower it into the water.",
+    "It floats!"
+   ],
+   "bg": "sea",
+   "title": [
+    "IT FLOATS!"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "lift",
+    "thing": "🪐",
+    "thingDo": "fall",
+    "cue": "floats",
+    "then": "cheer",
+    "thingThen": "float",
+    "expr": "wow",
+    "say": "It floats!"
+   },
+   "emojis": [
+    "💦"
+   ]
+  },
+  {
+   "lines": [
+    "Water has a density of 1.",
+    "Saturn's is about 0.7.",
+    "That's about 30% lighter."
+   ],
+   "bg": "lab",
+   "title": [
+    "LIGHTER THAN WATER"
+   ],
+   "badge": "REAL",
+   "layout": "versus",
+   "versus": {
+    "a": {
+     "label": "Saturn",
+     "value": 69,
+     "emoji": "🪐",
+     "cue": "0.7"
+    },
+    "b": {
+     "label": "Water",
+     "value": 100,
+     "emoji": "💧",
+     "cue": "1"
+    },
+    "unit": "OUT OF 100",
+    "char": "B"
+   },
+   "tag": {
+    "text": "30% LIGHTER",
+    "cue": "30%"
+   }
+  },
+  {
+   "lines": [
+    "Why? It's mostly hydrogen and helium.",
+    "The same gases as the Sun."
+   ],
+   "bg": "rays",
+   "title": [
+    "MADE OF LIGHT GAS"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "Hydrogen",
+      "emoji": "💨",
+      "cue": "hydrogen"
+     },
+     {
+      "text": "Helium",
+      "emoji": "🎈",
+      "cue": "helium"
+     },
+     {
+      "text": "Same as the Sun",
+      "emoji": "☀️",
+      "cue": "Sun"
+     }
+    ],
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "NASA says it could float in a bathtub, if such a colossal thing existed.",
+    "Your tub would need to be 120,000 kilometers wide."
+   ],
+   "bg": "night",
+   "title": [
+    "THE TUB IS HUGE"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "look",
+    "thing": "🛁",
+    "thingDo": "grow",
+    "cue": "120,000",
+    "then": "scared",
+    "reveal": "📏",
+    "expr": "wow",
+    "say": "Too big!"
+   },
+   "tag": {
+    "text": "TUB: 120,000 KM WIDE",
+    "cue": "kilometers"
+   }
+  },
+  {
+   "lines": [
+    "Would you jump in next to Saturn?"
+   ],
+   "bg": "room",
+   "title": [
+    "YOUR TURN"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "happy",
+     "say": "I'm in!"
+    },
+    "right": {
+     "emoji": "🪐",
+     "say": "Splash!"
+    }
+   },
+   "emojis": [
+    "🌊"
+   ]
+  }
+ ],
+ "made": {
+  "date": "2026-12-09",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 45860,
+  "output_tokens": 5543,
+  "searches": 2,
+  "estimated_cost_usd": 0.167
+ }
+}
