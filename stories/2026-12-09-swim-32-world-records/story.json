@@ -1,0 +1,250 @@
+{
+ "title": "32 Records In 6 Days",
+ "slug": "2026-12-09-swim-32-world-records",
+ "series": "THIS WEEK",
+ "caption": "32 world records fell in just 6 days this week. 🏊 Swimmers in Beijing beat the old high of 30, and a 25,000 dollar bonus for each record may have helped. Would a big prize make you try harder?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#news",
+  "#facts",
+  "#didyouknow",
+  "#usa",
+  "#swimming",
+  "#worldrecord",
+  "#katedouglass"
+ ],
+ "sources": [
+  {
+   "title": "World Aquatics Swimming Championships (25m) Beijing 2026 continues short-course swimming's unprecedented momentum",
+   "url": "https://www.worldaquatics.com/news/4619874/world-aquatics-swimming-championships-25m-beijing-2026-continues-short-course-swimmings-unprecedented-momentum"
+  },
+  {
+   "title": "Record Breaking Night in Beijing Marks Most Successful Short Course Championship in History - World Aquatics",
+   "url": "https://www.worldaquatics.com/news/4619837/record-breaking-night-in-beijing-marks-most-successful-short-course-championship-in-history"
+  },
+  {
+   "title": "Record-breaking haul in Beijing: 32 world marks fall at short-course swimming championships (AP)",
+   "url": "https://www.ctpost.com/sports/article/record-breaking-haul-in-beijing-32-world-marks-22568317.php"
+  },
+  {
+   "title": "2026 World Aquatics Swimming Championships: Kate Douglass wins eighth gold medal as U.S. breaks four more world records - Yahoo Sports",
+   "url": "https://sports.yahoo.com/olympics/article/2026-world-aquatics-swimming-championships-kate-douglass-wins-eighth-gold-medal-as-us-breaks-four-more-world-records-151034542.html"
+  }
+ ],
+ "cast": {
+  "A": {
+   "name": "Kate Douglass",
+   "skin": "#e8bf9a",
+   "hair": "#6b4423",
+   "cloth": "#2d6fb5",
+   "style": "long"
+  },
+  "B": {
+   "skin": "#8d5a3c",
+   "hair": "#17130f",
+   "cloth": "#d9534f",
+   "style": "cap"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "This week, swimmers broke 32 world records.",
+    "It took just 6 days."
+   ],
+   "bg": "rays",
+   "title": [
+    "32 WORLD RECORDS",
+    "IN 6 DAYS"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "🏊",
+    "char": "B",
+    "expr": "wow",
+    "say": "Wow!",
+    "cue": "32"
+   },
+   "tag": {
+    "text": "THIS WEEK IN BEIJING",
+    "cue": "days"
+   },
+   "emojis": [
+    "🏅",
+    "⏱️"
+   ]
+  },
+  {
+   "lines": [
+    "It happened at the short course world championships in Beijing.",
+    "That is the most ever."
+   ],
+   "bg": "map",
+   "title": [
+    "SHORT COURSE WORLDS",
+    "BEIJING, CHINA"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "point",
+    "thing": "🏊",
+    "thingDo": "swim",
+    "cue": "Beijing",
+    "then": "cheer",
+    "thingThen": "fly",
+    "reveal": "🏆",
+    "expr": "happy"
+   },
+   "emojis": [
+    "🇨🇳"
+   ]
+  },
+  {
+   "lines": [
+    "The old high was 30, set in 2024.",
+    "Beijing beat it by 2."
+   ],
+   "bg": "night",
+   "title": [
+    "A NEW ALL-TIME HIGH"
+   ],
+   "badge": "REAL",
+   "layout": "versus",
+   "versus": {
+    "a": {
+     "label": "Budapest 2024",
+     "value": 30,
+     "emoji": "🏊",
+     "cue": "30"
+    },
+    "b": {
+     "label": "Beijing 2026",
+     "value": 32,
+     "emoji": "🏆",
+     "cue": "Beijing"
+    },
+    "unit": "RECORDS",
+    "char": "B"
+   },
+   "tag": {
+    "text": "NEW ALL-TIME HIGH",
+    "cue": "beat"
+   }
+  },
+  {
+   "lines": [
+    "American Kate Douglass broke the 50 meter freestyle record 3 times.",
+    "All in one meet."
+   ],
+   "bg": "underwater",
+   "title": [
+    "SAME RECORD",
+    "3 TIMES"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "swim",
+    "thing": "⏱️",
+    "thingDo": "shrink",
+    "cue": "3",
+    "then": "cheer",
+    "thingThen": "bounce",
+    "reveal": "🏅",
+    "expr": "happy"
+   },
+   "tag": {
+    "text": "3 TIMES IN 1 MEET",
+    "cue": "times"
+   }
+  },
+  {
+   "lines": [
+    "Winners got 10,000 dollars.",
+    "Every world record paid a 25,000 dollar bonus."
+   ],
+   "bg": "city",
+   "title": [
+    "WHY SO FAST?",
+    "FOLLOW THE MONEY"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 25,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "K",
+    "label": "bonus per world record",
+    "cue": "25,000",
+    "char": "B",
+    "emoji": "💰"
+   },
+   "emojis": [
+    "💰"
+   ]
+  },
+  {
+   "lines": [
+    "One star says the money made every race more competitive."
+   ],
+   "bg": "room",
+   "title": [
+    "DID MONEY HELP?"
+   ],
+   "badge": "THEORY",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "think",
+    "thing": "💰",
+    "thingDo": "spin",
+    "cue": "money",
+    "then": "jump",
+    "thingThen": "bounce",
+    "reveal": "⚡",
+    "expr": "smirk"
+   },
+   "tag": {
+    "text": "ONE SWIMMER'S VIEW",
+    "cue": "money"
+   }
+  },
+  {
+   "lines": [
+    "Do big prizes make athletes faster?",
+    "Tell me what you think."
+   ],
+   "bg": "rays",
+   "title": [
+    "YOUR TURN"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "B",
+     "expr": "smirk",
+     "say": "More prizes?"
+    },
+    "right": {
+     "emoji": "🏊",
+     "say": "Faster?"
+    }
+   }
+  }
+ ],
+ "chip": "THIS WEEK · DEC 9",
+ "made": {
+  "date": "2026-12-09",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 76609,
+  "output_tokens": 5248,
+  "searches": 4,
+  "estimated_cost_usd": 0.246
+ }
+}
