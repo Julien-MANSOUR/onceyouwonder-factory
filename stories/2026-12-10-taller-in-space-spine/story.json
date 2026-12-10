@@ -1,0 +1,240 @@
+{
+ "title": "Taller In Space",
+ "slug": "2026-12-10-taller-in-space-spine",
+ "series": "WHAT IF?",
+ "caption": "Astronauts really do get taller in space. 🚀 With no gravity squashing the spine, they can gain up to 3% in height. Would you take 2 extra inches for a few months?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#whatif",
+  "#facts",
+  "#didyouknow",
+  "#usa",
+  "#space",
+  "#nasa",
+  "#astronauts"
+ ],
+ "sources": [
+  {
+   "title": "Astronauts Perform Spinal Ultrasound Investigation - NASA",
+   "url": "https://www.nasa.gov/image-article/astronauts-perform-spinal-ultrasound-investigation"
+  },
+  {
+   "title": "Spinal ultrasounds seeking why astronauts grow taller in space - ScienceDaily (NASA)",
+   "url": "https://www.sciencedaily.com/releases/2013/01/130103090639.htm"
+  },
+  {
+   "title": "New Study Examines Why Astronauts Grow Taller in Space - Space.com",
+   "url": "https://www.space.com/19116-astronauts-taller-space-spines.html"
+  },
+  {
+   "title": "The NASA Task Book: spinal ultrasound",
+   "url": "https://taskbook.nasaprs.com/tbp/index.cfm?action=public_query_taskbook_content&TASKID=10545"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#f1c27d",
+   "hair": "#5a3a22",
+   "cloth": "#2f6fb0",
+   "style": "cap"
+  },
+  "B": {
+   "skin": "#a8693f",
+   "hair": "#1b1b1b",
+   "cloth": "#b5473a",
+   "style": "short",
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "What if you woke up 2 inches taller?",
+    "In space, that really happens."
+   ],
+   "bg": "space",
+   "title": [
+    "WHAT IF YOU GREW",
+    "2 INCHES TALLER?"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "🧑‍🚀",
+    "char": "A",
+    "expr": "wow",
+    "say": "Taller?!",
+    "cue": "taller"
+   },
+   "emojis": [
+    "📏",
+    "✨"
+   ]
+  },
+  {
+   "lines": [
+    "NASA says astronauts can grow up to 3% taller.",
+    "That's while living on the space station."
+   ],
+   "bg": "lab",
+   "title": [
+    "UP TO 3% TALLER"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 3,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "%",
+    "label": "extra height in orbit",
+    "cue": "3%",
+    "char": "B",
+    "emoji": "🚀"
+   },
+   "tag": {
+    "text": "NASA SAYS SO",
+    "cue": "NASA"
+   }
+  },
+  {
+   "lines": [
+    "On Earth, gravity squashes the soft discs in your spine.",
+    "In space, they stretch out."
+   ],
+   "bg": "body",
+   "title": [
+    "GRAVITY SQUASHES",
+    "YOUR SPINE"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "push",
+    "thing": "🦴",
+    "thingDo": "shrink",
+    "cue": "stretch",
+    "then": "float",
+    "thingThen": "grow",
+    "expr": "worried",
+    "say": "Squish!"
+   }
+  },
+  {
+   "lines": [
+    "A 6 foot astronaut gains about 2 inches.",
+    "Think 72 inches becoming 74."
+   ],
+   "bg": "room",
+   "title": [
+    "A 6 FOOT ASTRONAUT",
+    "GAINS 2 INCHES"
+   ],
+   "badge": "REAL",
+   "layout": "versus",
+   "versus": {
+    "a": {
+     "label": "On Earth",
+     "value": 72,
+     "emoji": "🌍",
+     "cue": "72"
+    },
+    "b": {
+     "label": "In space",
+     "value": 74,
+     "emoji": "🚀",
+     "cue": "74"
+    },
+    "unit": "INCHES",
+    "char": "A"
+   },
+   "tag": {
+    "text": "ABOUT 2 INCHES",
+    "cue": "inches"
+   }
+  },
+  {
+   "lines": [
+    "The catch? It doesn't last.",
+    "Back on Earth, gravity squeezes them back to normal."
+   ],
+   "bg": "space",
+   "title": [
+    "IT DOES NOT LAST"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "float",
+    "thing": "📏",
+    "thingDo": "grow",
+    "cue": "Earth",
+    "then": "fall",
+    "thingThen": "shrink",
+    "expr": "worried",
+    "say": "Back down!"
+   },
+   "tag": {
+    "text": "ONLY TEMPORARY",
+    "cue": "last"
+   }
+  },
+  {
+   "lines": [
+    "Your bones don't really grow.",
+    "Only the spine stretches."
+   ],
+   "bg": "body",
+   "title": [
+    "BONES STAY THE SAME"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "think",
+    "thing": "🦴",
+    "thingDo": "float",
+    "cue": "spine",
+    "then": "point",
+    "reveal": "📏",
+    "expr": "smirk"
+   }
+  },
+  {
+   "lines": [
+    "Would you take 2 extra inches, even for a few months?"
+   ],
+   "bg": "rays",
+   "title": [
+    "YOUR TURN"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "happy",
+     "say": "Taller me!"
+    },
+    "right": {
+     "emoji": "🚀",
+     "say": "Book me in!"
+    }
+   },
+   "emojis": [
+    "📏"
+   ]
+  }
+ ],
+ "made": {
+  "date": "2026-12-10",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 76725,
+  "output_tokens": 6602,
+  "searches": 3,
+  "estimated_cost_usd": 0.249
+ }
+}

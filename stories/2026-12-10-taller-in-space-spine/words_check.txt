@@ -1,0 +1,7 @@
+script words (after splitting hyphens): 94 matched: 88
+  replace  script: 2                                  heard: two
+  replace  script: discs                              heard: disks
+  replace  script: 6                                  heard: six
+  replace  script: 2                                  heard: two
+  replace  script: 2                                  heard: two
+  replace  script: onceyouwonder                      heard: once you wonder
