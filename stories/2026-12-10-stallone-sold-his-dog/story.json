@@ -1,0 +1,265 @@
+{
+ "title": "Broke, Then Rocky",
+ "slug": "2026-12-10-stallone-sold-his-dog",
+ "series": "SUCCESS STORY",
+ "caption": "Sylvester Stallone says he sold his dog for 40 dollars before Rocky. 🥊 He turned down 250,000 dollars for his script, because he wanted to star in the film. Would you bet on yourself like that?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#story",
+  "#success",
+  "#usa",
+  "#didyouknow",
+  "#stallone",
+  "#rocky",
+  "#movies",
+  "#underdog"
+ ],
+ "sources": [
+  {
+   "title": "Broke and unknown, Sylvester Stallone sold his dog for $40 outside a 7-Eleven (Men's Journal)",
+   "url": "https://www.mensjournal.com/news/sylvester-stallone-sold-dog-butkus-40-dollars-7-eleven-rocky-15000"
+  },
+  {
+   "title": "Did Sylvester Stallone Really Pay Thousands Re-Acquiring the Dog He Sold Pre-Rocky? (CBR)",
+   "url": "https://www.cbr.com/sylvester-stallone-dog-rocky-repurchased-15000/"
+  },
+  {
+   "title": "Stallone, Butkus and the Rocky Dog Story - What We Know",
+   "url": "https://themotherofallnerds.com/sylvester-stallone-butkus-rocky-dog-story/"
+  },
+  {
+   "title": "Rocky (1976) - TCM",
+   "url": "https://www.tcm.com/articles/afi-top-100/20572/rocky-1976"
+  },
+  {
+   "title": "Rocky - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rocky"
+  }
+ ],
+ "cast": {
+  "A": {
+   "name": "Sylvester Stallone",
+   "skin": "#d9a77f",
+   "hair": "#2a1d15",
+   "cloth": "#8a2b2b",
+   "style": "short"
+  },
+  "B": {
+   "skin": "#8d5a3c",
+   "hair": "#17130f",
+   "cloth": "#3f7a66",
+   "style": "cap"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "Sylvester Stallone says he sold his dog for 40 dollars.",
+    "He was broke and unknown."
+   ],
+   "bg": "city",
+   "title": [
+    "HE SOLD HIS DOG",
+    "FOR 40 DOLLARS"
+   ],
+   "badge": "THEORY",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "walk",
+    "thing": "🐕",
+    "thingDo": "walk",
+    "cue": "40",
+    "then": "stand",
+    "thingThen": "walk",
+    "reveal": "💵",
+    "expr": "worried"
+   },
+   "emojis": [
+    "💸"
+   ]
+  },
+  {
+   "lines": [
+    "He says he could not afford to feed him."
+   ],
+   "bg": "room",
+   "title": [
+    "NO MONEY",
+    "FOR DOG FOOD"
+   ],
+   "badge": "THEORY",
+   "layout": "hero",
+   "hero": {
+    "emoji": "🥫",
+    "char": "A",
+    "expr": "worried",
+    "cue": "feed"
+   }
+  },
+  {
+   "lines": [
+    "Then he wrote Rocky in 3 days."
+   ],
+   "bg": "night",
+   "title": [
+    "THEN HE WROTE",
+    "A SCRIPT"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "type",
+    "thing": "📝",
+    "thingDo": "float",
+    "cue": "3",
+    "then": "think",
+    "reveal": "🥊",
+    "expr": "happy"
+   },
+   "tag": {
+    "text": "WRITTEN IN 3 DAYS",
+    "cue": "3"
+   }
+  },
+  {
+   "lines": [
+    "Studios offered up to 250,000 dollars.",
+    "He said no, unless he played Rocky."
+   ],
+   "bg": "city",
+   "title": [
+    "HE SAID NO",
+    "TO 250,000 DOLLARS"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 250,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "K",
+    "label": "offer he refused",
+    "cue": "250,000",
+    "char": "A",
+    "emoji": "💰"
+   },
+   "tag": {
+    "text": "NO STAR, NO SCRIPT",
+    "cue": "no"
+   }
+  },
+  {
+   "lines": [
+    "In the end, they said yes."
+   ],
+   "bg": "rays",
+   "title": [
+    "THEY SAID YES",
+    "HE PLAYED ROCKY"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "jump",
+    "thing": "🎬",
+    "thingDo": "spin",
+    "cue": "yes",
+    "then": "cheer",
+    "thingThen": "bounce",
+    "reveal": "🥊",
+    "expr": "wow"
+   },
+   "tag": {
+    "text": "HE GOT THE ROLE",
+    "cue": "yes"
+   }
+  },
+  {
+   "lines": [
+    "Rocky made over 225 million dollars.",
+    "It won Best Picture."
+   ],
+   "bg": "night",
+   "title": [
+    "ROCKY WAS A",
+    "HUGE HIT"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 225,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "M+",
+    "label": "dollars at the box office",
+    "cue": "225",
+    "char": "A",
+    "emoji": "🏆"
+   },
+   "tag": {
+    "text": "BEST PICTURE",
+    "cue": "Picture"
+   }
+  },
+  {
+   "lines": [
+    "He says he bought his dog back for 15,000 dollars."
+   ],
+   "bg": "city",
+   "title": [
+    "HE GOT HIS",
+    "DOG BACK"
+   ],
+   "badge": "THEORY",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "cheer",
+    "thing": "🐕",
+    "thingDo": "bounce",
+    "cue": "15,000",
+    "then": "wave",
+    "thingThen": "walk",
+    "reveal": "❤️",
+    "expr": "happy"
+   },
+   "emojis": [
+    "🐾"
+   ]
+  },
+  {
+   "lines": [
+    "Would you bet on yourself like that?"
+   ],
+   "bg": "rays",
+   "title": [
+    "WOULD YOU BET",
+    "ON YOURSELF?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "B",
+     "expr": "smirk",
+     "say": "Would you?"
+    },
+    "right": {
+     "emoji": "🥊",
+     "say": "Bet on you!"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-10",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 34372,
+  "output_tokens": 10751,
+  "searches": 2,
+  "estimated_cost_usd": 0.196
+ }
+}
