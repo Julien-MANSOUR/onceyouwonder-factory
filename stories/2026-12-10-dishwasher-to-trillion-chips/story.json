@@ -1,0 +1,236 @@
+{
+ "title": "Dishwasher To 5 Trillion",
+ "slug": "2026-12-10-dishwasher-to-trillion-chips",
+ "series": "SUCCESS STORY",
+ "caption": "At 15 he washed dishes. At 33 his company nearly went under. Then it became the first company worth 5 trillion dollars in 2025. What was your very first job? 🍽️",
+ "hashtags": [
+  "#onceyouwonder",
+  "#story",
+  "#success",
+  "#didyouknow",
+  "#usa",
+  "#nvidia",
+  "#jensenhuang",
+  "#gaming",
+  "#ai"
+ ],
+ "sources": [
+  {
+   "title": "NVIDIA Founder and CEO Jensen Huang Returns to Denny's Where NVIDIA Launched a Trillion-Dollar Vision",
+   "url": "https://blogs.nvidia.com/blog/2023/09/26/nvidia-dennys-trillion"
+  },
+  {
+   "title": "Nvidia nearly went under 3 years into its existence—now it's the world's first-ever $5 trillion company (CNBC)",
+   "url": "https://www.cnbc.com/make-it/2025/10/30/how-jensen-huang-turned-nvidia-into-the-first-5-trillion-company.html"
+  },
+  {
+   "title": "Nvidia becomes the first company worth $5 trillion, powered by the AI frenzy (NBC News)",
+   "url": "https://www.nbcnews.com/business/markets/nvidia-record-five-trillion-ai-bubble-rcna240447"
+  },
+  {
+   "title": "Jensen Huang (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Jen-Hsun_Huang"
+  }
+ ],
+ "cast": {
+  "A": {
+   "name": "Jensen Huang",
+   "skin": "#d9a066",
+   "hair": "#14110f",
+   "cloth": "#2f6f4f",
+   "style": "short"
+  },
+  "B": {
+   "skin": "#f1c9a5",
+   "hair": "#6b3b1e",
+   "cloth": "#b5413a",
+   "style": "cap"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "At 33, Jensen Huang's company nearly went under."
+   ],
+   "bg": "night",
+   "title": [
+    "AT 33, HIS COMPANY",
+    "NEARLY DIED"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "📉",
+    "char": "A",
+    "expr": "worried",
+    "say": "Uh oh",
+    "cue": "33"
+   },
+   "emojis": [
+    "😰"
+   ]
+  },
+  {
+   "lines": [
+    "Jensen started at 15, washing dishes at Denny's."
+   ],
+   "bg": "room",
+   "title": [
+    "AT 15,",
+    "HE WASHED DISHES"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "lift",
+    "hold": "🍽️",
+    "expr": "calm",
+    "cue": "dishes"
+   },
+   "emojis": [
+    "🧽"
+   ]
+  },
+  {
+   "lines": [
+    "In 1993, at 30, he met two friends in a Denny's booth.",
+    "They planned a 3D graphics chip."
+   ],
+   "bg": "city",
+   "title": [
+    "1993: A DINER BOOTH",
+    "AND A BIG IDEA"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "think",
+    "then": "type",
+    "reveal": "💡",
+    "expr": "happy",
+    "cue": "booth"
+   },
+   "tag": {
+    "text": "NVIDIA IS BORN",
+    "cue": "chip"
+   }
+  },
+  {
+   "lines": [
+    "In 1996, their chips turned out poor.",
+    "A big deal with Sega was at risk."
+   ],
+   "bg": "lab",
+   "title": [
+    "1996: THE CHIPS",
+    "WERE POOR"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "Poor chips",
+      "emoji": "📉",
+      "cue": "poor"
+     },
+     {
+      "text": "Sega deal",
+      "emoji": "🎮",
+      "cue": "Sega"
+     }
+    ],
+    "char": "A"
+   },
+   "tag": {
+    "text": "NEARLY OUT OF TIME",
+    "cue": "risk"
+   }
+  },
+  {
+   "lines": [
+    "But Sega's boss chose to back them anyway.",
+    "The company survived."
+   ],
+   "bg": "rays",
+   "title": [
+    "THE TURNING POINT"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "stand",
+    "then": "cheer",
+    "reveal": "🤝",
+    "expr": "happy",
+    "say": "Saved!",
+    "cue": "survived"
+   }
+  },
+  {
+   "lines": [
+    "Today, those chips power games and AI.",
+    "In 2025, Nvidia became the first company worth 5 trillion dollars."
+   ],
+   "bg": "city",
+   "title": [
+    "2025: FIRST COMPANY",
+    "WORTH 5 TRILLION"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 5,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "T DOLLARS",
+    "label": "first company ever this big",
+    "cue": "5",
+    "char": "B",
+    "emoji": "💰"
+   },
+   "tag": {
+    "text": "A FIRST IN HISTORY",
+    "cue": "first"
+   }
+  },
+  {
+   "lines": [
+    "From dishes to the top.",
+    "What was your very first job?"
+   ],
+   "bg": "night",
+   "title": [
+    "WHAT WAS YOUR",
+    "FIRST JOB?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "happy",
+     "say": "From dishes!"
+    },
+    "right": {
+     "emoji": "🏆",
+     "say": "5 trillion!"
+    }
+   },
+   "emojis": [
+    "🍽️"
+   ]
+  }
+ ],
+ "made": {
+  "date": "2026-12-10",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 35364,
+  "output_tokens": 11187,
+  "searches": 2,
+  "estimated_cost_usd": 0.203
+ }
+}
