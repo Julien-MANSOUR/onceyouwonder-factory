@@ -198,5 +198,12 @@
   "slug": "2026-12-10-dishwasher-to-trillion-chips",
   "series": "SUCCESS STORY",
   "cost_usd": 0.203
+ },
+ {
+  "date": "2026-12-10",
+  "title": "Mars Orbiter Retires",
+  "slug": "2026-12-10-mars-odyssey-signs-off",
+  "series": "THIS WEEK",
+  "cost_usd": 0.246
  }
 ]

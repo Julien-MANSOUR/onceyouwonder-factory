@@ -1,0 +1,234 @@
+{
+ "title": "Mars Orbiter Retires",
+ "slug": "2026-12-10-mars-odyssey-signs-off",
+ "series": "THIS WEEK",
+ "caption": "NASA just retired a robot that circled Mars for 25 years. 🛰️ It was only built to last about 2.5 years. Would you send a new one?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#news",
+  "#facts",
+  "#didyouknow",
+  "#usa",
+  "#nasa",
+  "#mars",
+  "#space",
+  "#marsodyssey"
+ ],
+ "sources": [
+  {
+   "title": "NASA's 2001 Mars Odyssey Ceases Operations, Perseverance Returns to Science",
+   "url": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/"
+  },
+  {
+   "title": "Mars Odyssey - NASA Jet Propulsion Laboratory",
+   "url": "https://www.jpl.nasa.gov/missions/mars-odyssey/"
+  },
+  {
+   "title": "NASA's Mars Odyssey orbiter ends its record-setting 25-year mission at the Red Planet - Space.com",
+   "url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet"
+  },
+  {
+   "title": "NASA Ends 25-Year Mars Odyssey Mission After Fuel Depletion",
+   "url": "https://tldrdailynews.com/news/top-news/space/nasa-ends-25-year-mars-odyssey-mission-after-fuel-depletion-yv7ydyzuta"
+  },
+  {
+   "title": "NASA's longest-running Mars orbiter goes silent after 25 years",
+   "url": "https://tech.yahoo.com/science/articles/nasa-longest-running-mars-orbiter-010952068.html"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#c68642",
+   "hair": "#3b2a1e",
+   "cloth": "#2f6fa8",
+   "style": "cap",
+   "glasses": true
+  },
+  "B": {
+   "skin": "#f1c9a5",
+   "hair": "#8a5a2b",
+   "cloth": "#b5483a",
+   "style": "long"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "This week, NASA shut down its longest-working Mars spacecraft."
+   ],
+   "bg": "space",
+   "title": [
+    "THIS WEEK, NASA",
+    "RETIRED A MARS ROBOT"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "look",
+    "thing": "🛰️",
+    "thingDo": "orbit",
+    "cue": "Mars",
+    "expr": "wow"
+   },
+   "emojis": [
+    "🔴"
+   ]
+  },
+  {
+   "lines": [
+    "On Monday, engineers sent the final command.",
+    "It had circled Mars for over 25 years."
+   ],
+   "bg": "map",
+   "title": [
+    "THE FINAL COMMAND"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 25,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "+ YRS",
+    "label": "in orbit around Mars",
+    "cue": "25",
+    "char": "B",
+    "emoji": "🛰️"
+   }
+  },
+  {
+   "lines": [
+    "It was built to work about 2.5 years.",
+    "It lasted 10 times longer."
+   ],
+   "bg": "rays",
+   "title": [
+    "BUILT FOR 2.5 YEARS"
+   ],
+   "badge": "REAL",
+   "layout": "versus",
+   "versus": {
+    "a": {
+     "label": "PLANNED",
+     "value": 2.5,
+     "emoji": "📅",
+     "cue": "2.5"
+    },
+    "b": {
+     "label": "ACTUAL",
+     "value": 25,
+     "emoji": "⏳",
+     "cue": "10"
+    },
+    "unit": "YEARS",
+    "char": "B"
+   },
+   "tag": {
+    "text": "10 TIMES LONGER",
+    "cue": "longer"
+   }
+  },
+  {
+   "lines": [
+    "It helped find hidden water ice on Mars.",
+    "It also passed rover messages to Earth."
+   ],
+   "bg": "desert",
+   "title": [
+    "IT FOUND WATER ICE"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "dig",
+    "thing": "🛰️",
+    "thingDo": "orbit",
+    "cue": "ice",
+    "then": "cheer",
+    "reveal": "🧊",
+    "expr": "happy",
+    "say": "Found it!"
+   }
+  },
+  {
+   "lines": [
+    "Then a wheel broke and the fuel nearly ran out.",
+    "NASA let it go."
+   ],
+   "bg": "night",
+   "title": [
+    "THEN IT BROKE DOWN"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "wave",
+    "thing": "🛰️",
+    "thingDo": "float",
+    "cue": "wheel",
+    "then": "stand",
+    "thingThen": "sink",
+    "expr": "worried"
+   },
+   "tag": {
+    "text": "MISSION OVER",
+    "cue": "let"
+   }
+  },
+  {
+   "lines": [
+    "That leaves just 1 NASA orbiter to relay rover messages."
+   ],
+   "bg": "space",
+   "title": [
+    "ONE ORBITER LEFT"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 1,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "LEFT",
+    "label": "working NASA orbiter at Mars",
+    "cue": "1",
+    "char": "A",
+    "emoji": "🔭"
+   }
+  },
+  {
+   "lines": [
+    "Would you send a new robot to Mars?"
+   ],
+   "bg": "rays",
+   "title": [
+    "SEND A NEW ONE?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "happy",
+     "say": "Yes or no?"
+    },
+    "right": {
+     "emoji": "🚀",
+     "say": "Go to Mars!"
+    }
+   }
+  }
+ ],
+ "chip": "THIS WEEK · DEC 10",
+ "made": {
+  "date": "2026-12-10",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 74800,
+  "output_tokens": 5662,
+  "searches": 4,
+  "estimated_cost_usd": 0.246
+ }
+}
