@@ -1,0 +1,267 @@
+{
+ "title": "A Napkin Changed Him",
+ "slug": "2026-12-11-messi-napkin-deal-story",
+ "series": "SUCCESS STORY",
+ "caption": "At 11, he was diagnosed with a growth problem, and his family could not pay for the treatment. 🌍 Lionel Messi's story turned on one small piece of paper. Who gave you your first big chance?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#success",
+  "#story",
+  "#didyouknow",
+  "#facts",
+  "#messi",
+  "#soccer",
+  "#football"
+ ],
+ "sources": [
+  {
+   "title": "How Lionel Messi went from the tiniest boy on the field to the biggest athlete in the world",
+   "url": "https://www.yahoo.com/news/messi-went-tiniest-boy-field-093000117.html"
+  },
+  {
+   "title": "Messi's family couldn't afford his growth hormone treatment, so Barcelona paid for it instead - Legit.ng",
+   "url": "https://www.legit.ng/ask-legit/biographies/1732921-messis-family-couldnt-afford-growth-hormone-treatment-barcelona-paid-instead/"
+  },
+  {
+   "title": "Lionel Messi - Britannica",
+   "url": "https://www.britannica.com/biography/Lionel-Messi"
+  },
+  {
+   "title": "Messi wins record-extending 8th Ballon d'Or on back of World Cup triumph",
+   "url": "https://www.thescore.com/epl/news/2749625"
+  },
+  {
+   "title": "Lionel Messi: titles, career record and biography",
+   "url": "https://www.sport-histoire.fr/en/Sport/Person/lionel-messi.php"
+  }
+ ],
+ "cast": {
+  "A": {
+   "name": "Lionel Messi",
+   "skin": "#d9a67a",
+   "hair": "#3a2a1e",
+   "cloth": "#6ec1f0",
+   "style": "short",
+   "beard": true
+  },
+  "B": {
+   "skin": "#8d5a3c",
+   "hair": "#17130f",
+   "cloth": "#3f7a66",
+   "style": "hood"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "At 11, Lionel Messi was diagnosed with growth hormone deficiency."
+   ],
+   "bg": "lab",
+   "title": [
+    "AT 11, DOCTORS FOUND",
+    "A GROWTH PROBLEM"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "⚽",
+    "char": "A",
+    "expr": "worried",
+    "cue": "11"
+   },
+   "tag": {
+    "text": "AGE 11",
+    "cue": "11"
+   }
+  },
+  {
+   "lines": [
+    "The shots cost about 900 dollars a month.",
+    "His family could not keep paying."
+   ],
+   "bg": "city",
+   "title": [
+    "THE BILL WAS",
+    "TOO BIG"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 900,
+    "decimals": 0,
+    "prefix": "$",
+    "suffix": "",
+    "label": "every month for his shots",
+    "cue": "900",
+    "char": "A",
+    "emoji": "💉"
+   },
+   "tag": {
+    "text": "THEY COULD NOT PAY",
+    "cue": "paying"
+   },
+   "emojis": [
+    "😟"
+   ]
+  },
+  {
+   "lines": [
+    "At 13, he flew to Spain for a trial at Barcelona."
+   ],
+   "bg": "map",
+   "title": [
+    "AGE 13:",
+    "ONE BIG TRIAL"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "walk",
+    "thing": "✈️",
+    "thingDo": "fly",
+    "cue": "13",
+    "then": "look",
+    "thingThen": "zoom",
+    "expr": "calm"
+   }
+  },
+  {
+   "lines": [
+    "The story goes, a director wrote a deal on a napkin.",
+    "Barcelona agreed to pay for his treatment."
+   ],
+   "bg": "room",
+   "title": [
+    "THE NAPKIN",
+    "DEAL"
+   ],
+   "badge": "THEORY",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "look",
+    "cue": "napkin",
+    "then": "cheer",
+    "reveal": "📝",
+    "hold": "🧻",
+    "expr": "happy"
+   },
+   "tag": {
+    "text": "A NAPKIN DEAL",
+    "cue": "napkin"
+   }
+  },
+  {
+   "lines": [
+    "Then he won 10 league titles and 4 Champions Leagues."
+   ],
+   "bg": "night",
+   "title": [
+    "THEN THE",
+    "TROPHIES CAME"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "10 league titles",
+      "emoji": "🏆",
+      "cue": "10"
+     },
+     {
+      "text": "4 Champions Leagues",
+      "emoji": "⭐",
+      "cue": "4"
+     }
+    ],
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "He collected 8 Ballon d'Or awards, the most ever."
+   ],
+   "bg": "rays",
+   "title": [
+    "THE MOST EVER"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 8,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "",
+    "label": "Ballon d'Or trophies, a record",
+    "cue": "8",
+    "char": "A",
+    "emoji": "🥇"
+   },
+   "tag": {
+    "text": "A WORLD RECORD",
+    "cue": "ever"
+   }
+  },
+  {
+   "lines": [
+    "In 2022, he lifted the World Cup."
+   ],
+   "bg": "city",
+   "title": [
+    "2022: WORLD",
+    "CHAMPION"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "lift",
+    "thing": "🏆",
+    "thingDo": "rise",
+    "cue": "2022",
+    "then": "jump",
+    "reveal": "🏆",
+    "hold": "🏆",
+    "expr": "happy"
+   },
+   "emojis": [
+    "🎉",
+    "🇦🇷"
+   ]
+  },
+  {
+   "lines": [
+    "Barcelona bet on a small boy.",
+    "Who bet on you?"
+   ],
+   "bg": "night",
+   "title": [
+    "WHO BET",
+    "ON YOU?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "B",
+     "expr": "happy",
+     "say": "My coach!"
+    },
+    "right": {
+     "emoji": "⚽",
+     "say": "Tell us!"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-11",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 31763,
+  "output_tokens": 6286,
+  "searches": 2,
+  "estimated_cost_usd": 0.146
+ }
+}

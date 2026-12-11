@@ -1,0 +1,5 @@
+script words (after splitting hyphens): 91 matched: 87
+  delete   script: dollars                            heard: 
+  replace  script: 4                                  heard: four
+  replace  script: 8                                  heard: eight
+  replace  script: onceyouwonder                      heard: once you wonder
