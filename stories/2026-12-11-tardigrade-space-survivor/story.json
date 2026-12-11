@@ -1,0 +1,259 @@
+{
+ "title": "No Suit In Space?",
+ "slug": "2026-12-11-tardigrade-space-survivor",
+ "series": "WHAT IF?",
+ "caption": "One tiny animal sat in open space for 10 days with no suit, and many came back to life. 🐛 Scientists dried tardigrades, sent them up in 2007, then added water back on Earth. If you could pause your life, for how long would you do it?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#whatif",
+  "#facts",
+  "#didyouknow",
+  "#tardigrade",
+  "#waterbear",
+  "#space",
+  "#mars"
+ ],
+ "sources": [
+  {
+   "title": "'Water Bears' Able To Survive Exposure To Vacuum Of Space (Cell Press, Current Biology)",
+   "url": "https://www.sciencedaily.com/releases/2008/09/080908135906.htm"
+  },
+  {
+   "title": "Tardigrades in space",
+   "url": "https://en.wikipedia.org/wiki/Tardigrades_in_space"
+  },
+  {
+   "title": "A microscopic animal shrugged off the raw vacuum of open space",
+   "url": "https://morningoverview.com/a-microscopic-animal-shrugged-off-the-raw-vacuum-of-open-space/"
+  },
+  {
+   "title": "In 2007, researchers exposed dehydrated tardigrades to the vacuum of space for ten days",
+   "url": "https://scienceblog.com/t-2007-tardigrades-ten-days-space-vacuum-ultraviolet-eggs/"
+  },
+  {
+   "title": "Dehydrated 'water bears' may be able to survive a millennium on Mars (Penn State Altoona)",
+   "url": "https://altoona.psu.edu/story/87891/2026/12/02/dehydrated-water-bears-may-be-able-survive-millennium-mars"
+  },
+  {
+   "title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say (Space.com)",
+   "url": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say"
+  },
+  {
+   "title": "Hibernating tardigrades could survive over 1,000 years on Mars (Popular Science)",
+   "url": "https://www.popsci.com/science/tardigrade-survive-on-mars/"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#f1c27d",
+   "hair": "#5b3a29",
+   "cloth": "#3a6ea5",
+   "style": "cap"
+  },
+  "B": {
+   "skin": "#a0694b",
+   "hair": "#1c1c1c",
+   "cloth": "#b5483a",
+   "style": "long",
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "What if you floated in space with no suit?",
+    "You couldn't. But one tiny animal did."
+   ],
+   "bg": "space",
+   "title": [
+    "WHAT IF YOU HAD",
+    "NO SPACE SUIT?"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "🧑‍🚀",
+    "char": "A",
+    "expr": "wow",
+    "say": "No suit?",
+    "cue": "suit"
+   },
+   "emojis": [
+    "🌌"
+   ]
+  },
+  {
+   "lines": [
+    "It's the tardigrade, or water bear.",
+    "It's under 1 millimeter long."
+   ],
+   "bg": "lab",
+   "title": [
+    "MEET THE",
+    "WATER BEAR"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "look",
+    "thing": "🐛",
+    "thingDo": "walk",
+    "cue": "millimeter",
+    "then": "point",
+    "thingThen": "grow",
+    "reveal": "🔬",
+    "expr": "wow",
+    "say": "So tiny!"
+   }
+  },
+  {
+   "lines": [
+    "In 2007, scientists put dried ones outside a spacecraft.",
+    "They stayed 10 days in open space."
+   ],
+   "bg": "space",
+   "title": [
+    "OUTSIDE A",
+    "SPACECRAFT"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "float",
+    "thing": "🛰️",
+    "thingDo": "orbit",
+    "cue": "10",
+    "then": "look",
+    "thingThen": "orbit",
+    "reveal": "🐛",
+    "expr": "wow",
+    "say": "10 days!"
+   },
+   "tag": {
+    "text": "10 DAYS IN SPACE",
+    "cue": "10"
+   }
+  },
+  {
+   "lines": [
+    "They were dried out. They had no air.",
+    "Some also got strong sun rays."
+   ],
+   "bg": "rays",
+   "title": [
+    "WHAT SPACE",
+    "THREW AT THEM"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "DRIED OUT",
+      "emoji": "🏜️",
+      "cue": "dried"
+     },
+     {
+      "text": "NO AIR",
+      "emoji": "💨",
+      "cue": "air"
+     },
+     {
+      "text": "SUN RAYS",
+      "emoji": "☀️",
+      "cue": "sun"
+     }
+    ],
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "Back on Earth, scientists added water.",
+    "Many woke up and moved again."
+   ],
+   "bg": "lab",
+   "title": [
+    "ADD WATER,",
+    "THEY WAKE UP"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "lift",
+    "hold": "💧",
+    "thing": "🐛",
+    "thingDo": "shrink",
+    "cue": "water",
+    "then": "cheer",
+    "thingThen": "walk",
+    "reveal": "✨",
+    "expr": "happy",
+    "say": "It's alive!"
+   },
+   "tag": {
+    "text": "BACK TO LIFE",
+    "cue": "woke"
+   }
+  },
+  {
+   "lines": [
+    "One study suggests dried ones could last 1,000 years on Mars."
+   ],
+   "bg": "desert",
+   "title": [
+    "WHAT ABOUT",
+    "MARS?"
+   ],
+   "badge": "THEORY",
+   "layout": "number",
+   "number": {
+    "value": 1000,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "YRS",
+    "label": "on Mars, one study says",
+    "cue": "1,000",
+    "char": "B",
+    "emoji": "🪐"
+   },
+   "tag": {
+    "text": "ONE STUDY SAYS",
+    "cue": "suggests"
+   }
+  },
+  {
+   "lines": [
+    "If you could pause your life, how long would you do it?"
+   ],
+   "bg": "room",
+   "title": [
+    "PAUSE YOUR LIFE?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "happy",
+     "say": "How long?"
+    },
+    "right": {
+     "emoji": "🐛",
+     "say": "Years!"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-11",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 41234,
+  "output_tokens": 15945,
+  "searches": 2,
+  "estimated_cost_usd": 0.262
+ }
+}
