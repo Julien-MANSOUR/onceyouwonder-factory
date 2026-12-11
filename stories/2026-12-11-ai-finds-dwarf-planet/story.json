@@ -1,0 +1,238 @@
+{
+ "title": "AI Found A New World",
+ "slug": "2026-12-11-ai-finds-dwarf-planet",
+ "series": "THIS WEEK",
+ "caption": "This week, an AI found a possible new dwarf planet in under 5 hours. 🪐 It was hiding in telescope photos taken years ago. Would you ask an AI to hunt for planets?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#facts",
+  "#didyouknow",
+  "#news",
+  "#space",
+  "#dwarfplanet",
+  "#ai",
+  "#planet9"
+ ],
+ "sources": [
+  {
+   "title": "A new dwarf planet, hidden in public data (Anthropic research post)",
+   "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+  },
+  {
+   "title": "Claude finds a possible dwarf planet in public NASA telescope data (The Next Web)",
+   "url": "https://thenextweb.com/news/claude-dwarf-planet-candidate-tess-anthropic"
+  },
+  {
+   "title": "Telescopes Photographed a Possible Dwarf Planet for 16 Years Before AI Noticed It (Fstoppers)",
+   "url": "https://fstoppers.com/astrophotography/telescopes-photographed-possible-dwarf-planet-16-years-ai-noticed-it-905870"
+  },
+  {
+   "title": "Claude AI discovered a possible dwarf planet hiding in public data in just 5 hours (Yahoo Tech)",
+   "url": "https://tech.yahoo.com/ai/claude/articles/claude-ai-discovered-possible-dwarf-110000462.html"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#c68642",
+   "hair": "#1f1a17",
+   "cloth": "#5b4b9a",
+   "style": "hood",
+   "glasses": true
+  },
+  "B": {
+   "skin": "#f1c9a5",
+   "hair": "#7a4a2a",
+   "cloth": "#2f8f9d",
+   "style": "long"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "This week, an AI found a possible new dwarf planet."
+   ],
+   "bg": "space",
+   "title": [
+    "AI FOUND A NEW WORLD"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "🪐",
+    "char": "A",
+    "expr": "wow",
+    "say": "No way!",
+    "cue": "dwarf"
+   },
+   "emojis": [
+    "✨",
+    "🤖"
+   ]
+  },
+  {
+   "lines": [
+    "A student typed one request: Please find Planet 9."
+   ],
+   "bg": "room",
+   "title": [
+    "ONE SIMPLE REQUEST"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "type",
+    "thing": "🤖",
+    "thingDo": "float",
+    "cue": "Planet",
+    "then": "think",
+    "thingThen": "spin",
+    "reveal": "🔭",
+    "expr": "calm",
+    "say": "Find it"
+   }
+  },
+  {
+   "lines": [
+    "On Tuesday, we learned it took under 5 hours."
+   ],
+   "bg": "lab",
+   "title": [
+    "UNDER 5 HOURS"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 5,
+    "decimals": 0,
+    "prefix": "<",
+    "suffix": " HRS",
+    "label": "to spot a new world",
+    "cue": "5",
+    "char": "B",
+    "emoji": "⏱️"
+   },
+   "emojis": [
+    "⚡"
+   ]
+  },
+  {
+   "lines": [
+    "It was not Planet 9. It was an icy world, 700 to 900 kilometers wide."
+   ],
+   "bg": "space",
+   "title": [
+    "NOT PLANET 9",
+    "SOMETHING ELSE"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "point",
+    "thing": "🪐",
+    "thingDo": "orbit",
+    "cue": "icy",
+    "then": "jump",
+    "thingThen": "spin",
+    "reveal": "🧊",
+    "expr": "wow",
+    "say": "Icy world"
+   },
+   "tag": {
+    "text": "700 TO 900 KM WIDE",
+    "cue": "900"
+   }
+  },
+  {
+   "lines": [
+    "Telescopes had photographed it since 2010. No one had spotted it."
+   ],
+   "bg": "night",
+   "title": [
+    "HIDDEN IN OLD PHOTOS"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "Old photos",
+      "emoji": "📷",
+      "cue": "Telescopes"
+     },
+     {
+      "text": "Since 2010",
+      "emoji": "📅",
+      "cue": "2010"
+     },
+     {
+      "text": "Not spotted",
+      "emoji": "👀",
+      "cue": "spotted"
+     }
+    ],
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "Another telescope's photos showed it too. A team at MIT found it as well."
+   ],
+   "bg": "desert",
+   "title": [
+    "DOUBLE CHECKED"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "look",
+    "thing": "🔭",
+    "thingDo": "spin",
+    "cue": "MIT",
+    "then": "cheer",
+    "thingThen": "bounce",
+    "reveal": "🪐",
+    "expr": "happy",
+    "say": "Confirmed!"
+   }
+  },
+  {
+   "lines": [
+    "It is still just a candidate. Old data may hide more worlds.",
+    "Would you ask an AI to hunt for one?"
+   ],
+   "bg": "rays",
+   "title": [
+    "WHAT ELSE IS HIDING?"
+   ],
+   "badge": "REAL",
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "B",
+     "expr": "smirk",
+     "say": "Would you?"
+    },
+    "right": {
+     "emoji": "🪐",
+     "say": "Find me!"
+    }
+   },
+   "tag": {
+    "text": "STILL A CANDIDATE",
+    "cue": "candidate"
+   }
+  }
+ ],
+ "chip": "THIS WEEK · DEC 11",
+ "made": {
+  "date": "2026-12-11",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 88970,
+  "output_tokens": 8870,
+  "searches": 5,
+  "estimated_cost_usd": 0.317
+ }
+}

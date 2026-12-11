@@ -1,0 +1,4 @@
+- A new dwarf planet, hidden in public data (Anthropic research post) https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data
+- Claude finds a possible dwarf planet in public NASA telescope data (The Next Web) https://thenextweb.com/news/claude-dwarf-planet-candidate-tess-anthropic
+- Telescopes Photographed a Possible Dwarf Planet for 16 Years Before AI Noticed It (Fstoppers) https://fstoppers.com/astrophotography/telescopes-photographed-possible-dwarf-planet-16-years-ai-noticed-it-905870
+- Claude AI discovered a possible dwarf planet hiding in public data in just 5 hours (Yahoo Tech) https://tech.yahoo.com/ai/claude/articles/claude-ai-discovered-possible-dwarf-110000462.html
