@@ -1,0 +1,275 @@
+{
+ "title": "30 People Came",
+ "slug": "2026-12-12-tyler-perry-30-people",
+ "series": "SUCCESS STORY",
+ "caption": "He spent 12,000 dollars on a play, and only 30 people came. 🎭 Years later, he owned a 330-acre film studio. Would you have kept going after a flop like that?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#story",
+  "#success",
+  "#didyouknow",
+  "#usa",
+  "#tylerperry",
+  "#atlanta",
+  "#hollywood"
+ ],
+ "sources": [
+  {
+   "title": "How Tyler Perry Built a Customer-Centric Empire",
+   "url": "https://trapital.co/2019/10/17/how-tyler-perry-built-a-customer-centric-empire"
+  },
+  {
+   "title": "tyler perry branches out (Baltimore Sun)",
+   "url": "https://www.baltimoresun.com/2008/09/07/tyler-perry-branches-out/"
+  },
+  {
+   "title": "Tyler Perry: From homeless to Hollywood; the life of a media mogul",
+   "url": "https://www.pulse.ng/articles/entertainment/movies/tyler-perry-biography-2025061113150489438"
+  },
+  {
+   "title": "ACTOR STORY: How Tyler Perry Went from Homeless to Hollywood Mogul",
+   "url": "https://actingmagazine.com/2019/02/actor-stories-tyler-perry/"
+  },
+  {
+   "title": "Tyler Perry Studios",
+   "url": "https://en.wikipedia.org/wiki/Tyler_Perry_Studios"
+  }
+ ],
+ "cast": {
+  "A": {
+   "name": "Tyler Perry",
+   "skin": "#8d5a3c",
+   "hair": "#17130f",
+   "cloth": "#3a5ea8",
+   "style": "short"
+  },
+  "B": {
+   "skin": "#e2b48c",
+   "hair": "#5a3b22",
+   "cloth": "#c9472e",
+   "style": "hood"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "At 22, Tyler Perry put all his savings into one play.",
+    "12,000 dollars."
+   ],
+   "bg": "room",
+   "title": [
+    "AT 22, HE BET",
+    "12,000 DOLLARS"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "type",
+    "thing": "🎭",
+    "thingDo": "float",
+    "cue": "savings",
+    "then": "think",
+    "reveal": "💵",
+    "expr": "worried"
+   },
+   "emojis": [
+    "🎭",
+    "💵"
+   ]
+  },
+  {
+   "lines": [
+    "He hoped 1,200 people would come.",
+    "Only 30 showed up."
+   ],
+   "bg": "night",
+   "title": [
+    "THE FIRST SHOW"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 30,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " PEOPLE",
+    "label": "came to his first show",
+    "cue": "30",
+    "char": "A",
+    "emoji": "😬"
+   },
+   "tag": {
+    "text": "ONLY 30 CAME",
+    "cue": "Only"
+   }
+  },
+  {
+   "lines": [
+    "He lost the money.",
+    "For months, he slept in his car."
+   ],
+   "bg": "city",
+   "title": [
+    "NO MONEY,",
+    "NO HOME"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "walk",
+    "thing": "🚗",
+    "cue": "slept",
+    "then": "sleep",
+    "expr": "worried"
+   },
+   "emojis": [
+    "🚗"
+   ]
+  },
+  {
+   "lines": [
+    "He rewrote scenes.",
+    "He fixed jokes.",
+    "He staged it again."
+   ],
+   "bg": "room",
+   "title": [
+    "HE DID NOT QUIT"
+   ],
+   "badge": "REAL",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "REWROTE SCENES",
+      "emoji": "✍️",
+      "cue": "scenes"
+     },
+     {
+      "text": "FIXED JOKES",
+      "emoji": "😂",
+      "cue": "jokes"
+     },
+     {
+      "text": "STAGED IT AGAIN",
+      "emoji": "🎭",
+      "cue": "again"
+     }
+    ],
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "Six years later, his play sold out.",
+    "Night after night."
+   ],
+   "bg": "rays",
+   "title": [
+    "THE TURNING POINT"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "jump",
+    "thing": "🎟️",
+    "thingDo": "bounce",
+    "cue": "sold",
+    "then": "cheer",
+    "reveal": "🎟️",
+    "expr": "happy",
+    "hold": "🎟️"
+   },
+   "emojis": [
+    "🎉",
+    "🎟️"
+   ]
+  },
+  {
+   "lines": [
+    "30 people became 9,000 seats in one weekend."
+   ],
+   "bg": "night",
+   "title": [
+    "FROM 30 TO 9,000"
+   ],
+   "badge": "REAL",
+   "layout": "versus",
+   "versus": {
+    "a": {
+     "label": "First weekend",
+     "value": 30,
+     "emoji": "😬",
+     "cue": "30"
+    },
+    "b": {
+     "label": "Years later",
+     "value": 9000,
+     "emoji": "🎟️",
+     "cue": "9,000"
+    },
+    "unit": "SEATS",
+    "char": "A"
+   }
+  },
+  {
+   "lines": [
+    "In 2019, at 50, he opened his own studio.",
+    "330 acres, with 12 sound stages."
+   ],
+   "bg": "city",
+   "title": [
+    "HIS OWN STUDIO"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 330,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " ACRES",
+    "label": "of his own film studio",
+    "cue": "330",
+    "char": "A",
+    "emoji": "🎬"
+   },
+   "tag": {
+    "text": "ONE OF THE BIGGEST IN THE US",
+    "cue": "studio"
+   }
+  },
+  {
+   "lines": [
+    "Would you keep going after only 30 people came?"
+   ],
+   "bg": "rays",
+   "title": [
+    "WOULD YOU?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "B",
+     "expr": "worried",
+     "say": "Would I?"
+    },
+    "right": {
+     "emoji": "🎬",
+     "say": "Keep going?"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-12",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 22400,
+  "output_tokens": 6247,
+  "searches": 1,
+  "estimated_cost_usd": 0.117
+ }
+}
