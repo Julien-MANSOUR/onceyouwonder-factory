@@ -1,0 +1,240 @@
+{
+ "title": "Fall Through The Earth",
+ "slug": "2026-12-12-fall-through-the-earth",
+ "series": "WHAT IF?",
+ "caption": "You could cross the whole planet in about 40 minutes, with no engine. 🌍 Physicists say gravity alone would do it, if a tunnel through Earth were possible. Would you jump in?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#whatif",
+  "#facts",
+  "#didyouknow",
+  "#usa",
+  "#physics",
+  "#gravity",
+  "#earth",
+  "#science"
+ ],
+ "sources": [
+  {
+   "title": "How Long Would It Take to Fall Through the Earth? (Live Science)",
+   "url": "https://www.livescience.com/50312-how-long-to-fall-through-earth.html"
+  },
+  {
+   "title": "Would you fall all the way through a theoretical hole in the earth? (Scientific American)",
+   "url": "https://www.scientificamerican.com/article/would-you-fall-all-the-wa/"
+  },
+  {
+   "title": "Gravity Tunnel Drag (arXiv)",
+   "url": "https://arxiv.org/pdf/1606.01852"
+  },
+  {
+   "title": "Gravity train (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gravity_train"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#c68642",
+   "hair": "#2a2019",
+   "cloth": "#2f6fb0",
+   "style": "hood"
+  },
+  "B": {
+   "skin": "#f1c27d",
+   "hair": "#8a4b2a",
+   "cloth": "#d1495b",
+   "style": "short"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "What if you jumped into a hole that goes straight through Earth?"
+   ],
+   "bg": "space",
+   "title": [
+    "WHAT IF YOU FELL",
+    "THROUGH EARTH?"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "🌍",
+    "char": "A",
+    "expr": "wow",
+    "say": "Whoa!",
+    "cue": "Earth"
+   },
+   "emojis": [
+    "🕳️"
+   ]
+  },
+  {
+   "lines": [
+    "In theory, the fall takes about 40 minutes.",
+    "No engine. Just gravity."
+   ],
+   "bg": "map",
+   "title": [
+    "THE TRIP TIME"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 40,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " MIN",
+    "label": "to reach the other side",
+    "cue": "40",
+    "char": "B",
+    "emoji": "⏱️"
+   }
+  },
+  {
+   "lines": [
+    "At the center, you would zoom past 8 kilometers per second.",
+    "That is about 17,895 miles per hour."
+   ],
+   "bg": "rays",
+   "title": [
+    "TOP SPEED",
+    "AT THE CENTER"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "fall",
+    "thing": "🌍",
+    "thingDo": "spin",
+    "cue": "8",
+    "then": "float",
+    "thingThen": "shake",
+    "reveal": "💨",
+    "expr": "worried",
+    "say": "Hold on!"
+   },
+   "tag": {
+    "text": "8 KM EVERY SECOND",
+    "cue": "hour"
+   }
+  },
+  {
+   "lines": [
+    "Halfway down, gravity flips.",
+    "Then you must grab the far edge, or fall back."
+   ],
+   "bg": "night",
+   "title": [
+    "HALFWAY,",
+    "GRAVITY FLIPS"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "float",
+    "thing": "🙃",
+    "thingDo": "spin",
+    "cue": "grab",
+    "then": "climb",
+    "thingThen": "bounce",
+    "reveal": "🧗",
+    "expr": "worried",
+    "say": "Grab it!"
+   },
+   "tag": {
+    "text": "UPSIDE DOWN",
+    "cue": "flips"
+   }
+  },
+  {
+   "lines": [
+    "A plane takes about 21 hours.",
+    "The fall takes 40 minutes."
+   ],
+   "bg": "city",
+   "title": [
+    "PLANE VS HOLE"
+   ],
+   "badge": "REAL",
+   "layout": "versus",
+   "versus": {
+    "a": {
+     "label": "Plane",
+     "value": 1260,
+     "emoji": "✈️",
+     "cue": "21"
+    },
+    "b": {
+     "label": "Fall",
+     "value": 40,
+     "emoji": "🕳️",
+     "cue": "40"
+    },
+    "unit": "MINUTES",
+    "char": "B"
+   }
+  },
+  {
+   "lines": [
+    "But no one can build it.",
+    "It would be 12,742 kilometers long, and the core is 6,000 degrees."
+   ],
+   "bg": "lab",
+   "title": [
+    "WHY NOT?"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "dig",
+    "thing": "🚧",
+    "thingDo": "shake",
+    "cue": "build",
+    "then": "hide",
+    "thingThen": "shake",
+    "reveal": "🔥",
+    "hold": "⛏️",
+    "expr": "worried",
+    "say": "Too deep!"
+   },
+   "tag": {
+    "text": "6,000 DEGREES",
+    "cue": "6,000"
+   }
+  },
+  {
+   "lines": [
+    "Would you jump in, or stay on top?"
+   ],
+   "bg": "room",
+   "title": [
+    "WOULD YOU JUMP?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "happy",
+     "say": "Jump in?"
+    },
+    "right": {
+     "emoji": "🌍",
+     "say": "Your move"
+    }
+   }
+  }
+ ],
+ "made": {
+  "date": "2026-12-12",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 35228,
+  "output_tokens": 8606,
+  "searches": 2,
+  "estimated_cost_usd": 0.177
+ }
+}
