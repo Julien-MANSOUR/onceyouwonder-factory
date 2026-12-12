@@ -1,0 +1,248 @@
+{
+ "title": "Artificial Sun Record",
+ "slug": "2026-12-12-artificial-sun-record",
+ "series": "THIS WEEK",
+ "caption": "A mini Sun just ran for 5.5 hours straight. ☀️ A company in Shanghai says its fusion machine beat a 23-year-old record, but outside experts haven't checked it yet. Would you trust power from a machine like this?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#news",
+  "#facts",
+  "#didyouknow",
+  "#fusion",
+  "#tokamak",
+  "#energy",
+  "#china"
+ ],
+ "sources": [
+  {
+   "title": "China's commercial \"artificial sun\" sets new world record - Xinhua",
+   "url": "https://english.news.cn/20261212/7450d8f990ea44b78e45c79c8464b478/c.html"
+  },
+  {
+   "title": "China sets world record for duration of plasma confinement in tokamak - TASS",
+   "url": "https://tass.com/science/2234113"
+  },
+  {
+   "title": "Energy Singularity's HH70 Sustains Plasma for 19,835 Seconds, Passing a 23-Year Record - Pandaily",
+   "url": "https://pandaily.com/energy-singularity-hh70-19835-second-plasma-run-record"
+  },
+  {
+   "title": "Energy Singularity's HH70 tokamak sustains plasma for 19,835 seconds - Good News Brief",
+   "url": "https://thegoodnewsbrief.com/stories/energy-singularity-s-hh70-tokamak-sustains-plasma-for-19-835-seconds-bre-svjduz"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#f1c27d",
+   "hair": "#3b2f2f",
+   "cloth": "#2f6fb0",
+   "style": "cap"
+  },
+  "B": {
+   "skin": "#a0674b",
+   "hair": "#111111",
+   "cloth": "#b5413b",
+   "style": "short",
+   "glasses": true
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "This week, a fusion machine in China ran for 5.5 hours, its company says."
+   ],
+   "bg": "rays",
+   "title": [
+    "AN ARTIFICIAL SUN",
+    "RAN FOR 5.5 HOURS"
+   ],
+   "badge": "THEORY",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "look",
+    "thing": "☀️",
+    "thingDo": "shake",
+    "cue": "5.5",
+    "then": "cheer",
+    "thingThen": "bounce",
+    "reveal": "⏱️",
+    "expr": "wow",
+    "say": "WOW"
+   },
+   "emojis": [
+    "🔥",
+    "⚡"
+   ]
+  },
+  {
+   "lines": [
+    "Its makers in Shanghai said it held plasma for 19,835 seconds."
+   ],
+   "bg": "city",
+   "title": [
+    "19,835 SECONDS",
+    "IN ONE RUN"
+   ],
+   "badge": "THEORY",
+   "layout": "number",
+   "number": {
+    "value": 19835,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "S",
+    "label": "one nonstop plasma run",
+    "cue": "19,835",
+    "char": "B",
+    "emoji": "⏱️"
+   },
+   "tag": {
+    "text": "ABOUT 5.5 HOURS",
+    "cue": "seconds"
+   }
+  },
+  {
+   "lines": [
+    "Plasma is gas so hot it melts walls.",
+    "So magnets hold it in the air."
+   ],
+   "bg": "lab",
+   "title": [
+    "HOW IT WORKS"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "point",
+    "thing": "🔥",
+    "thingDo": "float",
+    "cue": "magnets",
+    "then": "think",
+    "thingThen": "spin",
+    "reveal": "🧲",
+    "expr": "smirk",
+    "say": "NO WALLS"
+   }
+  },
+  {
+   "lines": [
+    "Japan's record was from 2003.",
+    "It stood for 23 years. Now it's beaten."
+   ],
+   "bg": "map",
+   "title": [
+    "A 23-YEAR RECORD",
+    "JUST FELL"
+   ],
+   "badge": "THEORY",
+   "layout": "versus",
+   "versus": {
+    "a": {
+     "label": "JAPAN 2003",
+     "value": 18974,
+     "emoji": "🇯🇵",
+     "cue": "2003"
+    },
+    "b": {
+     "label": "CHINA 2026",
+     "value": 19835,
+     "emoji": "🇨🇳",
+     "cue": "beaten"
+    },
+    "unit": "SECONDS",
+    "char": "A"
+   },
+   "tag": {
+    "text": "RECORD STOOD 23 YEARS",
+    "cue": "23"
+   }
+  },
+  {
+   "lines": [
+    "The company says it's the first private firm to set a record like this."
+   ],
+   "bg": "night",
+   "title": [
+    "FIRST FOR A COMPANY"
+   ],
+   "badge": "THEORY",
+   "layout": "list",
+   "list": {
+    "items": [
+     {
+      "text": "FIRST OF ITS KIND",
+      "emoji": "🥇",
+      "cue": "first"
+     },
+     {
+      "text": "PRIVATE COMPANY",
+      "emoji": "🏢",
+      "cue": "private"
+     }
+    ],
+    "char": "B"
+   }
+  },
+  {
+   "lines": [
+    "But outside experts haven't checked it yet.",
+    "So treat it as a claim for now."
+   ],
+   "bg": "room",
+   "title": [
+    "NOT CHECKED YET"
+   ],
+   "badge": "THEORY",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "think",
+    "thing": "🔬",
+    "thingDo": "float",
+    "cue": "checked",
+    "then": "look",
+    "thingThen": "spin",
+    "reveal": "❓",
+    "expr": "worried",
+    "say": "WAIT"
+   },
+   "tag": {
+    "text": "EXPERTS HAVE NOT CHECKED",
+    "cue": "claim"
+   }
+  },
+  {
+   "lines": [
+    "Would you trust power from a mini Sun?"
+   ],
+   "bg": "space",
+   "title": [
+    "WOULD YOU",
+    "TRUST IT?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "A",
+     "expr": "happy",
+     "say": "TRUST IT?"
+    },
+    "right": {
+     "emoji": "☀️",
+     "say": "MINI SUN"
+    }
+   }
+  }
+ ],
+ "chip": "THIS WEEK · DEC 12",
+ "made": {
+  "date": "2026-12-12",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 90185,
+  "output_tokens": 11171,
+  "searches": 5,
+  "estimated_cost_usd": 0.342
+ }
+}

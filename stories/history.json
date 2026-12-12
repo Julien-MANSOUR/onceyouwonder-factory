@@ -261,5 +261,12 @@
   "slug": "2026-12-12-tyler-perry-30-people",
   "series": "SUCCESS STORY",
   "cost_usd": 0.117
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Artificial Sun Record",
+  "slug": "2026-12-12-artificial-sun-record",
+  "series": "THIS WEEK",
+  "cost_usd": 0.342
  }
 ]
