@@ -1,0 +1,240 @@
+{
+ "title": "Edge Of The Solar System",
+ "slug": "2026-12-12-imap-solar-edge-mystery",
+ "series": "THIS WEEK",
+ "caption": "This week, NASA found two bright mystery clumps at the edge of our solar system. 🛰️ A new probe made the sharpest map yet of the Sun's bubble, and nobody can explain them. What do you think they are?",
+ "hashtags": [
+  "#onceyouwonder",
+  "#facts",
+  "#didyouknow",
+  "#usa",
+  "#news",
+  "#nasa",
+  "#space",
+  "#heliosphere"
+ ],
+ "sources": [
+  {
+   "title": "NASA Finds New Structures at Solar System's Edge - NASA Scientific Visualization Studio",
+   "url": "https://svs.gsfc.nasa.gov/15125/"
+  },
+  {
+   "title": "NASA Getting Clearer Look at Edge of Our Solar System - Newser",
+   "url": "https://newser.com/story/401482/nasa-getting-clearer-look-at-edge-of-our-solar-system.html"
+  },
+  {
+   "title": "IMAP reveals a scalloped edge around the solar system - Tracker-1",
+   "url": "https://www.tracker-one.space/en/news/imap-filament-heliosphere-festonnee"
+  },
+  {
+   "title": "NASA IMAP finds new solar boundary structures - The Daily Scout",
+   "url": "https://thedailyscout.com/s/WJZLQT2N2do"
+  }
+ ],
+ "cast": {
+  "A": {
+   "skin": "#f0c8a0",
+   "hair": "#5a3a22",
+   "cloth": "#5b6fd6",
+   "style": "hood",
+   "glasses": true
+  },
+  "B": {
+   "skin": "#a8693f",
+   "hair": "#1c1712",
+   "cloth": "#d9604c",
+   "style": "short"
+  }
+ },
+ "scenes": [
+  {
+   "lines": [
+    "This week, NASA found something strange at the edge of our solar system."
+   ],
+   "bg": "space",
+   "title": [
+    "NASA FOUND SOMETHING",
+    "WEIRD AT SPACE'S EDGE"
+   ],
+   "badge": "REAL",
+   "layout": "hero",
+   "hero": {
+    "emoji": "🛰️",
+    "char": "A",
+    "expr": "wow",
+    "say": "Whoa",
+    "cue": "NASA"
+   },
+   "emojis": [
+    "✨",
+    "🪐"
+   ]
+  },
+  {
+   "lines": [
+    "On Tuesday, the probe IMAP shared its first maps.",
+    "It floats a million miles from Earth."
+   ],
+   "bg": "night",
+   "title": [
+    "IMAP'S FIRST MAPS"
+   ],
+   "badge": "REAL",
+   "layout": "number",
+   "number": {
+    "value": 1,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "M MILES",
+    "label": "from Earth, toward the Sun",
+    "cue": "million",
+    "char": "B",
+    "emoji": "🛰️"
+   }
+  },
+  {
+   "lines": [
+    "The Sun blows a giant bubble around us.",
+    "It blocks harmful space radiation."
+   ],
+   "bg": "rays",
+   "title": [
+    "THE SUN'S BUBBLE"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "look",
+    "thing": "☀️",
+    "thingDo": "spin",
+    "cue": "bubble",
+    "then": "wave",
+    "thingThen": "grow",
+    "reveal": "🫧",
+    "expr": "happy",
+    "say": "Protected"
+   },
+   "tag": {
+    "text": "BLOCKS SPACE RADIATION",
+    "cue": "radiation"
+   }
+  },
+  {
+   "lines": [
+    "IMAP sees 10 times sharper than before.",
+    "Like putting on glasses."
+   ],
+   "bg": "lab",
+   "title": [
+    "10X SHARPER VIEW"
+   ],
+   "badge": "REAL",
+   "layout": "versus",
+   "versus": {
+    "a": {
+     "label": "Old maps",
+     "value": 1,
+     "emoji": "📷",
+     "cue": "before"
+    },
+    "b": {
+     "label": "IMAP",
+     "value": 10,
+     "emoji": "🔭",
+     "cue": "10"
+    },
+    "unit": "X SHARP",
+    "char": "B"
+   }
+  },
+  {
+   "lines": [
+    "It spotted a wispy filament.",
+    "It may be a vortex."
+   ],
+   "bg": "space",
+   "title": [
+    "A WISPY FILAMENT"
+   ],
+   "badge": "THEORY",
+   "layout": "act",
+   "act": {
+    "char": "B",
+    "do": "point",
+    "thing": "🌀",
+    "thingDo": "float",
+    "cue": "filament",
+    "then": "jump",
+    "thingThen": "spin",
+    "reveal": "🌀",
+    "expr": "wow",
+    "say": "A vortex?"
+   },
+   "tag": {
+    "text": "FIRST EVIDENCE, NOT PROOF",
+    "cue": "vortex"
+   }
+  },
+  {
+   "lines": [
+    "It found two bright clumps in the tail.",
+    "Nobody knows why yet."
+   ],
+   "bg": "map",
+   "title": [
+    "TWO MYSTERY CLUMPS"
+   ],
+   "badge": "REAL",
+   "layout": "act",
+   "act": {
+    "char": "A",
+    "do": "think",
+    "thing": "✨",
+    "thingDo": "float",
+    "cue": "clumps",
+    "then": "look",
+    "thingThen": "bounce",
+    "reveal": "❓",
+    "expr": "worried",
+    "say": "Why?"
+   },
+   "tag": {
+    "text": "SOURCE UNKNOWN",
+    "cue": "Nobody"
+   }
+  },
+  {
+   "lines": [
+    "Our Sun's bubble hides a mystery.",
+    "What do you think those clumps are?"
+   ],
+   "bg": "night",
+   "title": [
+    "WHAT ARE THEY?"
+   ],
+   "badge": null,
+   "layout": "talk",
+   "talk": {
+    "left": {
+     "char": "B",
+     "expr": "smirk",
+     "say": "Your guess?"
+    },
+    "right": {
+     "emoji": "🪐",
+     "say": "Mystery!"
+    }
+   }
+  }
+ ],
+ "chip": "THIS WEEK · DEC 12",
+ "made": {
+  "date": "2026-12-12",
+  "model": "claude-sonnet-5-5",
+  "input_tokens": 74744,
+  "output_tokens": 5255,
+  "searches": 4,
+  "estimated_cost_usd": 0.242
+ }
+}
